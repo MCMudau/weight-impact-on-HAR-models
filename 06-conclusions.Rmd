@@ -1,0 +1,7 @@
+\newpage
+
+\clearpage
+
+# Conclusions
+
+In summary, the forecasting evaluation provides robust evidence that WLS estimation using GARCH-derived weights substantially improves upon standard OLS-based HAR models. The consistent improvements across both MSE and QLIKE metrics confirm that addressing heteroskedasticity enhances forecast accuracy in economically meaningful ways. Furthermore, the choice of weighting scheme matters, models incorporating leverage effects through GJR-GARCH weights achieve the best forecasting performance, particularly under the QLIKE criterion, which emphasizes the avoidance of volatility underestimation. These findings have important practical implications for volatility forecasting in financial risk management, suggesting that practitioners should routinely employ WLS estimation with asymmetry-adjusted GARCH weights when modelling realized volatility dynamics. The heterogeneous propagation of volatility across time scales, combined with asymmetric responses to positive and negative shocks, requires estimation methods that can flexibly adapt to time-varying forecast error variances, a requirement that WLS with GJR-GARCH weights effectively satisfies.

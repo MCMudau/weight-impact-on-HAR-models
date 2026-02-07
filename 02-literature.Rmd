@@ -1,0 +1,55 @@
+---
+output:
+  word_document: default
+  html_document: default
+---
+\clearpage
+\newpage
+
+
+# Literature Review 
+
+Volatility forecasting is central to portfolio selection, risk management, and option pricing. This chapter surveys volatility models from foundational ARCH specifications to modern approaches incorporating heterogeneous market participants and high-frequency data, culminating in the HAR model and weighted estimation techniques that form the basis of our investigation.
+
+Volatility, measured as the standard deviation of asset returns, quantifies return dispersion around the mean. Accurate volatility forecasting is essential for portfolio selection, option pricing, risk management, and volatility-based trading strategies [@Sharma2015]. Recent literature has focused on developing a number of models to forecast volatility in financial asset returns. One of the earliest models being the Autoregressive Conditional Heteroskedasticity (ARCH) model, introduced by @Engle1982. It models conditional volatility as a function of past shocks (squared residuals), allowing the variance of returns to change over time in response to previous market movements. ARCH models make volatility conditional on past shocks. They naturally capture the volatility clustering observed in financial markets, where periods of high volatility tend to follow periods of high volatility and the same for low volatility.
+
+@Bollerslev1987 extended ARCH by allowing conditional variance to depend on both past shocks and lagged conditional variance. The resulting Generalised Autoregressive Conditional Heteroskedasticity (GARCH) model captures volatility persistence, the observation that shocks produce lasting effects on future volatility. 
+
+There is a characteristic of financial markets called volatility asymmetry, also known as the leverage effect. It describes how a negative shock in returns causes more volatility compared to a positive shock of the same magnitude. One of the downsides of the GARCH model is that it assumes that both positive and negative returns affect the conditional variance the same way, symmetrically, hence overlooking volatility asymmetry. This may lead to inaccurate forecasts for conditional volatility.
+
+
+
+A number of extensions to the standard GARCH model attempt to address its limitations. Due to the limited scope of this research, we will only consider two of them. The GJR-GARCH model [@Glosten1993] was introduced to account for volatility asymmetry. This effect is the empirical observation that negative market shocks increase future volatility more significantly than positive shocks of equivalent size [@black1976]. This asymmetric specification enhances forecast accuracy substantially in markets that display such volatility patterns [@nelson1991conditional; @ling2003asymptotic]. Furthermore, @Bali2008 tested the mean reversion rate in conditional volatility of futures returns using different GARCH specifications and found that the GJR-GARCH model exhibits a faster mean reversion rate compared to the standard GARCH model under all different distribution assumptions. This faster mean reversion suggests that the GJR-GARCH model captures volatility dynamics more efficiently, with shocks having a more realistic, shorter-lived impact on conditional volatility.This study also considers the AVGARCH model [@taylor1986modelling]. The AVGARCH model considers only the magnitude of a shock when forecasting conditional volatility, it tends to be more robust to large shocks compared to the GARCH model.
+
+Researchers estimate volatility through two complementary approaches: realised variance derived from high-frequency intraday data [@andersen2003modeling; @barndorff2002econometric] and conditional variance specifications from parametric models such as GARCH [@Bollerslev1987]. Although both approaches seek to estimate the same underlying measure of price variation, they operate under fundamentally different estimation philosophies.
+
+@Corsi2009 introduced a parsimonious volatility forecasting model, the Heterogeneous Autoregressive Model of Realized Variance (HAR). The HAR model is estimated using realized variance, which is estimated from intraday returns. The HAR model is based on the Heterogeneous Market Hypothesis (HMH) [@Muller1990]. The HMH states that volatility in returns is influenced by heterogeneity in market participants. As a consequence, three autoregressive parts, representing three groups of market participants are used. Each AR component isolates the volatility contribution of market participants distinguished by their decision-making timeframes: intraday traders, weekly position holders, and monthly investors. These participant classes exhibit varying degrees of responsiveness to price fluctuations, with reaction speeds inversely related to their investment horizons. 
+
+The standard HAR model is estimated using the Ordinary Least Squares (OLS) estimator. This estimates the parameters that show us the contribution of the different market participants to the daily volatility. @Vo2024 examines the forecasting performance of HAR-type models, specifically the HAR model and its extensions, on the S&P 500 index and other indices. They find that, among the three market components, volatility from the longer time horizon exerts a stronger influence on one-day-ahead volatility forecasts than volatility from the shorter horizons (day and week), thereby supporting the HMH. Due to the limited scope of this study, we do not consider the extensions.
+
+Standard OLS requires that residuals are independent, normally distributed, and homoscedastic. Realised variance exhibits volatility clustering, negative skewness, and fat tails that violate these assumptions, rendering OLS inefficient for HAR parameter estimation. Recognising these limitations, recent research explores alternative approaches. @Clements2021 investigate robust estimation methods that improve precision without extending the HAR model's functional form. These alternatives attempt to improve the HAR model without extending it. Transformations were used to transform the RV from the skewed distribution to follow an approximation of normal distribution but due to the scope of this research, we will not consider them. The other alternative that was investigated was using more precise estimation methods that are robust to heteroskedasticity, and one of these was the use of the Weighted Least Squares Estimator (WLS). @Romano2017 found that the use of the WLS is superior when estimating parameters, compared to the OLS for data that has heteroskedastic errors. This research focuses on comparing the different HAR models estimated with weights from different models of the General Autoregressive Conditional Heteroskedastic (GARCH) family of @Bollerslev1987.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

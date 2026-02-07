@@ -1,0 +1,11 @@
+\newpage
+\clearpage
+\thispagestyle{empty}
+
+# Abstract {-}
+
+This project examines the forecasting performance of Heterogeneous Autoregressive (HAR) models for realized volatility, focusing on the impact of alternative weighting schemes on forecast accuracy. The standard HAR model, which incorporates daily, weekly, and monthly volatility components, is widely employed in financial econometrics but suffers from heteroskedasticity in its residuals when estimated via Ordinary Least Squares (OLS). Diagnostic tests reveal significant heteroskedasticity and autocorrelation in OLS residuals, with residual plots exhibiting clear clustering patterns. These violations compromise estimation efficiency and the validity of statistical inference, motivating the adoption of Weighted Least Squares (WLS) estimation.
+We implement WLS estimation using conditional volatility estimates from three GARCH specifications as weighting schemes: standard GARCH (sGARCH), GJR-GARCH, and Asymmetric Variance GARCH (AVGARCH). The GJR-GARCH specification explicitly captures the leverage effect through its asymmetric gamma parameter, whereby negative returns generate higher subsequent volatility than positive returns. 
+Out-of-sample forecasting results demonstrate that all WLS-estimated models substantially outperform the OLS benchmark. Evaluated using Mean Squared Error (MSE) and Quasi-Likelihood (QLIKE) loss functions, the GJR-GARCH-weighted HAR model achieves the best performance, representing improvement in MSE over the standard model. The QLIKE metric, which asymmetrically penalizes volatility underforecasting, further confirms the robustness of these improvements.
+
+**Keywords:** Realized Volatility, HAR Model, Weighted Least Squares, GARCH, GJR-GARCH, Leverage Effect, Volatility Forecasting, QLIKE Loss, MSE.

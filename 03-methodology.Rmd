@@ -1,0 +1,173 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
+\newpage
+
+```{r echo=FALSE}
+
+
+
+library(knitr)
+
+```
+
+
+# Methodology
+
+This chapter details the empirical framework for investigating GARCH-weighted WLS estimation of the HAR model. We present the data source and realised variance calculation, then examine OLS assumptions and diagnostic tests before introducing weighted least squares and the GARCH specifications generating its weights. 
+
+## Data
+The Standard and Poor's 500 (S&P 500) is a stock market index that tracks the stock performance of 500 large companies listed in the United States. Returns from the S&P 500 index were used to estimate a series of realized volatility (RV) that will be used in this study. The data were sourced from the Oxford-Man Institute's Realized Library of Realized Variance. The dataset consists of 5,552 daily observations of RV, spanning from 2 February 2000 to 25 February 2022, where each daily RV measure is computed from returns sampled at 5-minute intervals.
+
+### Realized Variance
+
+The S&P 500 index price follows the diffusion $$dP_t=\mu_tdt+\sigma_tdW_t.$$ Integrated volatility (the unobserved daily target) is defined as 
+$$
+IV_t^{(d)}=\int^t_{t-1}\sigma^2(\omega)d\omega.
+$$
+
+
+Realised variance, computed from 5-minute intraday returns, provides a consistent estimator of integrated volatility [@barndorff2002econometric]. 
+
+Let $\ M\ = \\frac{1}{∆}$ be the sampling frequency, where $∆$ is the size of one period within day t, which is a return. The $i^{th}$ return for a single period in day t is given by
+$$r_{t,i}=P_{t-1+i\Delta}-P_{t-1+\left(i-1\right)\Delta},\ where\ i=1,2,\ldots,M.$$
+The summation of these returns within the active part of the day t will then give us the log return of an instrument for the day, given by
+$$r_t=\sum_{i=1}^{M}r_{t,i}.$$
+Daily realize variance : $$RV_t=\sum_{i=1}^{M}r_{t,i}^2.$$
+The higher the sampling frequency, the more accurate the RV is at estimating the Integrated volatility.The following subsections explore  relevant time series tests on RV.
+
+#### Test for Stationarity
+
+
+Before estimating the HAR model, the first thing to do is to check if the time series of RV is stationary. If a time series of RV is stationary, the unconditional mean and the unconditional variance are time invariant, (constant over time). The Augmented Dicky Fuller test @DickeyFuller1979 will be used in this study to test for stationarity in RV, where the null hypothesis suggests that the time series has a unit root and the alternative hypothesis states that the time series has no root. Having a unit root means its non-stationary.
+
+#### Normality Test
+
+To assess whether the realized volatility series follows a normal distribution, the Jarque-Bera test [@JARQUE1980] will be employed. This test evaluates normality by examining the skewness and kurtosis of the distribution, with the null hypothesis stating that the data is normally distributed. The test statistic is defined as 
+$$
+JB = \frac{n}{6}\left[S^2 + \frac{(K-3)^2}{4}\right].
+$$
+where n is the sample size, S is skewness, and K is kurtosis. Under the null hypothesis, the test statistic follows a chi-squared distribution with two degrees of freedom. Rejection of the null hypothesis indicates significant departures from normality, suggesting the presence of heavy tails or asymmetry in the realized volatility distribution.
+
+## HAR Model
+
+The HAR Model forecasts RV for a financial instrument. It is straightforward to estimate compared to other volatility forecasting models with long-memory properties, such as FIGARCH and ARFIMA, which use fractional differencing. The HAR Model can mimic these long-memory properties by incorporating volatility from different time horizons, defined as follows:
+$$
+RV_t=\beta_0+\beta_1RV_{t-1}^{\left(d\right)}+\beta_2RV_{t-1}^{\left(w\right)}+\beta_3RV_{t-1}^{\left(m\right)}+u_t,
+$$
+where  $u_t\sim N(0,\sigma^2_t)$, $RV_{t-1}^{(d)}=RV_{t-1}$, 
+$RV_{t-1}^{(w)}=\frac{1}{5}\sum_{i=1}^{5}{RV_{t-i}}$ and $RV_{t-1}^{(m)}=\frac{1}{22}\sum_{i=1}^{22}{RV_{t-i}}$,  represent RV observed the previous day, week and month respectively. .
+The HAR model is estimated using the Ordinary Least Squares method (OLS). With $\beta_j\ (j=0,1,2,3)$ represents the OLS coefficients to be estimated and tells us the impact each time horizon has on the conditional volatility.  
+
+## Ordinary Least Squares and Diagnostic Testing
+The benchmark HAR model used in this research will be estimated using the OLS. We estimate the parameters $\beta_j\ (j=0,1,2,3)$  by minimizing the sum of squares for error
+$$\min_{\beta_0,\beta_1,\beta_2,\beta_3}{\sum_{t=23}^{n}\left(RV_t-\beta_0-\beta_1RV_{t-1}^{\left(d\right)}-\beta_2RV_{t-1}^{\left(w\right)}-\beta_3RV_{t-1}^{\left(m\right)}\right)^2}.
+$$
+For OLS to be efficient, several assumptions must be met: there should be no pattern in the residuals of the fitted model, the error term should be normally and independently distributed, and should be homoskedastic [@wooldridge2016]. However, due to the characteristics of realized variance, such as volatility clustering, negative skewness, and fat tails caused by outliers, these OLS assumptions are often violated. These characteristics lead to non-normally distributed and heteroskedastic residuals in the fitted HAR model, rendering OLS inefficient as an estimator.
+
+### Autocorrelation Test
+
+To test for independence in the error term of the HAR model, we use the Ljung-Box test @LjungBox1978 to detect autocorrelations in the residuals of the fitted HAR model. This test uses a test statistic to determine whether the correlation between lags is significantly different from zero. The test statistic is given by:
+$$Q=n\left(n+2\right)\sum_{k=1}^{h}\frac{\widehat{\rho_k^2}}{n-k}
+$$
+Where
+$$
+Q\sim\chi^2\left(h\right)
+$$
+and
+$$\widehat{\rho_k}=\frac{\sum_{t=k+1}^{n}\left(X_t-\bar{X}\right)\left(X_{t-k}-\bar{X}\right)}{\sum_{t=1}^{n}\left(X_t-\bar{X}\right)^2},
+$$
+
+
+n is the sample size, h is the number of lags, $\widehat{\rho_k}$ is the autocorrelation of period $X_t$ and lag $k$ and $\bar{X}$ is the mean of all residuals.
+
+#### Normality Test
+
+Jarque-Bera test [@JARQUE1980] will also be employed to test for normality in the residuals.
+$$
+JB = \frac{n}{6}\left[S^2 + \frac{(K-3)^2}{4}\right].
+$$
+
+
+## Weighted Least Squares
+WLS improves estimation efficiency when errors exhibit heteroscedasticity (time-varying variance). The estimator assigns weights inversely proportional to estimated conditional variance: observations with high predicted variance receive lower weights (because these forecasts are less reliable), whilst observations with low predicted variance receive higher weights (because these are more stable). Misspecified GARCH models producing poorly calibrated weights can undermine WLS effectiveness. The WLS estimator is given by:
+$$\min_{\beta_0,\beta_1,\beta_2,\beta_3}{\sum_{t=23}^{n}{\ w_t\left(RV_t-\beta_0-\beta_1RV_{t-1}^{\left(d\right)}-\beta_2RV_{t-1}^{\left(w\right)}-\beta_3RV_{t-1}^{\left(m\right)}\right)}^2},
+$$
+Where $w_t=\frac{1}{\widehat{\sigma_t^2}}$  is the positive weight that is assigned to an individual observation and $\widehat{\sigma_t^2}$ is the conditional variance estimated by different variations of the GARCH model.
+
+## Garch Models
+
+GARCH models are widely used to model the time-varying volatility observed in financial return series. They extend the ARCH framework by allowing volatility to depend on both past shocks and past conditional variance. These models are important for accurately forecasting risk and capturing key features of financial market dynamics. This subsection presents the Standard GARCH, GJR-GARCH, and AVGARCH models used in this study.
+
+### Standard Garch Model
+The Standard GARCH model of @Bollerslev1987, (sGARCH) was designed to capture the time varying conditional variance in financial markets, an extension to the ARCH model of @Engle1982 that forecasts the conditional variance using only the lagged shocks from the previous period. The GARH model uses the squared values of both the shock and the conditional variance from the previous period, implying that the conditional variance is caused by both the previous period’s shock and persistence of the previous period’s conditional variance. The sGARCH model is defined as
+$$
+\sigma_t^2=\omega+\alpha\varepsilon_{t-1}^2+\beta\sigma_{t-1\ }^2,
+$$
+Where $\sigma_t^2$ is the forecasted conditional variance at time t. $\omega,\ \alpha,\ \beta$  are parameters to be estimated using the maximum likelihood estimator. $\varepsilon_{t-1}^2\ and\ \sigma_{t-1\ }^2$ are the magnitude of the shock and the persistence of the conditional variance from the previous period respectively, see figure \@ref(fig:garch-fig)
+
+```{r garch-fig, fig.ncol=3,fig.cap= 'How the Standard GARCH Model treats positive and negative news symmetrically', fig.align='center', echo=FALSE,out.width="85%"}
+include_graphics("curve_garch.png")
+ 
+```
+
+### GJR-Garch Model
+
+The GJR-GARCH Model of @Glosten1993 handles the leverage effect through the use of an indicator function. For a negative shock,the indicator function makes sure that conditional volatility is increased more compared to a negative shock.
+$$
+\sigma^2_t=\omega+\alpha\epsilon^2_{t-1}+\gamma I(\epsilon^2_{t-1}<0)+\beta\sigma^2_{t-1},
+$$
+
+where 
+$$
+I(\epsilon^2_{t-1}<0)=
+\begin{cases}
+1, & \text{if }  \epsilon^2_{t-1}<0,\\
+0, & \text{otherwise}.
+\end{cases}
+$$ 
+$\gamma$ is the asymmetry coefficient.
+If the shock from the previous period is positive (good news), the asymmetry coefficient has no effect on forecasting the conditional volatility.
+
+```{r gjr-fig, fig.ncol=3,fig.cap= 'How the GJR-GARCH Model treats positive and negative news asymmetrically', fig.align='center', echo=FALSE,out.width="85%"}
+include_graphics("curve_gjr.png")
+ 
+```
+
+
+
+### AVGarch Model
+
+The asymmetric volatility GARCH model is an extension of the standard GARCH model that distinguishes between the magnitude and the sign of a shock, see figure \@ref(fig:avgarch-fig). It is given by 
+$$\sigma_t^2=\omega+\alpha\left(\left|\varepsilon_{t-1}\right|-\gamma\varepsilon_{t-1}\right)^\delta+\beta\sigma_{t-1}^2,
+$$
+where $\delta = 1$.
+
+
+
+```{r avgarch-fig, fig.cap='How the AVGARCH Model reacts to positive and negative news', fig.align='center',echo=FALSE,out.width="85%"}
+################# ploting AVGARCH new impact curve
+include_graphics("curve_av.png")
+```
+
+
+
+
+## Loss Measures Used
+
+To measure the accuracy of our models we will make use of the following loss measures
+
+### The Mean Squares Error
+
+The Mean Squares Error (MSE) calculates the mean magnitude of each residual. Since it assumes the residuals are normally distributed it treats all underpredictions and over predictions the same. Since it also assumes homoskedasticity in errors, it overlooks the conditional variance within errors. Its given as follows
+$$\mathrm{MSE}=\frac{1}{T}\sum_{t=1}^{T}\left(RV_t-\widehat{RV_t}\right)^2$$
+Where $\widehat{RV_t}$ is the estimated conditional mean for RV, accurate forecasts have a smaller MSE.
+
+### Quasi Likelihood Loss Function
+
+The other loss measure that will be used is the Quasi Likelihood loss function (QLIKE) which does not make any distribution assumptions for the residuals. It only makes use of the specified mean and variance. The QLIKE loss functions accounts for the time variant variance by calculating each loss relative to the forecasted conditional variance and is given by
+$$QLIKE=\frac{1}{T}\sum^T_{t=1}\left(log(\widehat{RV}_t)+\frac{RV}{\widehat{RV}_t}\right)$$
+
+

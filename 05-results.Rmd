@@ -1,0 +1,120 @@
+
+\newpage
+
+\clearpage
+
+# Results
+
+This chapter presents the empirical results from estimating both the GARCH and HAR model frameworks used in analysing the dynamics of realized volatility. We begin by fitting several GARCH specifications to capture the time-varying nature of volatility and to generate conditional variance estimates used later as weighting schemes. The chapter then evaluates the performance of standard and weighted HAR models, these results provide a comprehensive understanding of the volatility process and its implications for forecasting accuracy.
+
+## Fitting GARCH Models
+
+Table \@ref(tab:garch-coefficients) presents the estimated coefficients for three GARCH model specifications, standard GARCH (sGARCH), GJR-GARCH, and AVGARCH.
+
+```{r garch-coefficients,echo=FALSE, tab.cap='Coefficients for different GARCH Model Specification'}
+
+coeffs<-readRDS("garch_coeffs1.rds")
+
+kable(coeffs,format = "pandoc")
+
+```
+
+All three models exhibit statistically significant parameters across their respective specifications, as evidenced by the p-values in Table 4.2 (all p < 0.001).
+
+```{r garch-coefficiet-pvalues,echo=FALSE, tab.cap='pvalues for the GARCH Model coefficients'}
+
+pvalues<-readRDS("garch_pvalue1.rds")
+
+kable(pvalues,format = "pandoc")
+
+```
+
+The omega coefficient, representing the constant term in the conditional variance equation, is relatively small across all models (ranging from 0.0010093 to 0.0014567), indicating a low baseline level of volatility. The alpha coefficients, 17 capturing the impact of past squared innovations (ARCH effect), are consistently significant and range from 0.0515314 to 0.0877111, suggesting that recent shocks have a modest but meaningful impact on current volatility. The beta coefficients are notably high across all specifications (0.9006961 to 0.9280188), indicating strong volatility persistence whereby past conditional variance heavily influences current volatility. A critical distinction among these models lies in their ability to capture asymmetric volatility responses, commonly known as the leverage. The GJR-GARCH model explicitly incorporates this feature through its gamma parameter ( -0.0171508, p < 0.001), which measures the additional impact of negative shocks on volatility. The negative and statistically significant gamma coefficient confirms the presence of a leverage effect in our RV series, indicating that negative returns amplify volatility more than positive returns. In contrast, the Standard GARCH model lacks this asymmetric component (Gamma = NA), potentially limiting its ability to fully capture the dynamics of realized volatility, particularly during market downturns or periods of financial stress. The AVGARCH model was estimated using the rugarch package [@-rugarch], which does not include an explicit asymmetry parameter gamma since asymmetry is captured through absolute shocks. The estimated parameters show significant persistence and sensitivity to past shocks in volatility. These findings align with theoretical expectations and confirm the model’s capability to capture asymmetric volatility dynamics. The conditional volatility estimates generated from these three GARCH specifications will serve as alternative weighting schemes for the Weighted Least Squares (WLS) estimation of HAR models in subsequent analysis. By using GARCH-derived conditional volatilities as weights, we aim to correct for the heteroskedasticity observed in the OLS residuals while accounting for time-varying volatility patterns.
+
+
+
+## Fitting HAR Models
+
+Rolling window estimation was used for one-day-ahead forecasts, with a window of 1000 observations. Following the HAR specification, we estimate three cascade components: $\beta_1$ (daily), $\beta_2$ (weekly), and $\beta_3$ (monthly), corresponding to approximately 1-day, 5-day, and 22-day aggregation periods respectively. Table \@ref(tab:har-coefficients) presents the estimated coefficients for the standard HAR model and three WLS-estimated HAR models weighted by GARCH-derived conditional volatilities.
+
+```{r har-coefficients,echo=FALSE, tab.cap='Coefficients for different HAR Models'}
+
+coeffs<-readRDS("har_coeffs1.rds")
+
+kable(coeffs,format = "pandoc")
+
+```
+
+The baseline OLS-estimated HAR model indicates that the daily component is the strongest and most statistically significant predictor of current volatility. As shown in Table \@ref(tab:har-coefficients), the Day coefficient is 0.57665, and Table \@ref(tab:har-coefficiet-pvalues) confirms that this effect is highly significant (p = 0). This suggests that the most recent day’s realized volatility overwhelmingly drives today’s volatility dynamics.
+
+```{r har-coefficiet-pvalues,echo=FALSE, tab.cap='pvalues for the HAR Model coefficients'}
+
+pvalues<-readRDS("har_pvalues1.rds")
+
+kable(pvalues,format = "pandoc")
+
+```
+
+The monthly component is also statistically significant (Month = 0.0086815, p = 0.0002369), suggesting that long-horizon investors contribute to volatility persistence, albeit with a considerably smaller magnitude. However, the weekly component fails to achieve statistical significance (Week = -0.0012773, p = 0.1302702), which is somewhat unexpected given the theoretical importance of intermediate-horizon traders in the HMH framework.
+
+
+## Results
+
+The most striking finding across both evaluation metrics is the consistent superiority of all WLS-estimated models over the standard OLS-based HAR model. Table \@ref(tab:mse) shows that the baseline HAR model produces an MSE of 0.1132069, which is the highest among all specifications.
+
+```{r mse,echo=FALSE, tab.cap='Model Comparison using MSE'}
+
+the_mse<-readRDS("mse_table1.rds")
+
+names<-c("HAR","HAR with AVGARCH weights","HAR with GARCH weights","HAR with GJR-GARCH weights")
+the_mse$Model<-names
+
+kable(the_mse,format = "pandoc")
+
+```
+
+In contrast, all three GARCH-weighted models achieve lower MSE values, These reductions represent improvements over the OLS benchmark. Similarly, Table \@ref(tab:qlike) demonstrates that the QLIKE loss function ranks the models in a comparable pattern, with the standard HAR model performing worst (QLIKE = -19.30442), while all weighted models exhibit superior performance, ranging from -19.22419 (AVGARCH) to -18.92604 (GJR-GARCH).
+
+```{r qlike,echo=FALSE, tab.cap='Model Comparison using QLIKE Loss '}
+
+the_qlike<-readRDS("qlike_table1.rds")
+names<-c("HAR","HAR with AVGARCH weights","HAR with GARCH weights","HAR with GJR-GARCH weights")
+the_qlike$Model<-names
+kable(the_qlike,format = "pandoc")
+
+```
+
+This systematic improvement across all weighted specifications confirms that addressing heteroskedasticity through WLS estimation yields tangible gains in forecasting accuracy. 
+
+Beyond the general improvement attributable to WLS estimation, the choice among alternative GARCH specifications for deriving weights also matters for forecasting performance, albeit more subtly. Table \@ref(tab:mse) and figure \@ref(fig:mse-fig)  reveals that the GJR-GARCH-weighted HAR model achieves the lowest MSE (0.1086456), followed closely by the standard GARCH-weighted model (0.1088292), with the AVGARCH-weighted model performing slightly worse (0.1099965). The superior performance of the GJR-GARCH weights is particularly noteworthy because this specification explicitly incorporates the leverage effect through its asymmetric gamma parameter, which was shown in Table \@ref(tab:garch-coefficients) to be negative and statistically significant (gamma = -0.0171508, p < 0.001).
+The leverage effect captures the empirical regularity that negative returns generate higher subsequent volatility than positive returns of equivalent magnitude. By incorporating this asymmetry into the conditional variance equation, GJR-GARCH produces weights that more accurately reflect the true time-varying error variance structure in the data. Periods following negative shocks receive appropriately larger weights in the WLS estimation, ensuring that the model parameters are calibrated to better handle downside volatility dynamics. 
+The two loss functions employed, MSE and QLIKE, evaluate forecast accuracy from fundamentally different perspectives, and their comparison provides additional insight into model performance. The MSE loss function penalizes forecast errors quadratically and symmetrically, meaning that overforecasting and underforecasting volatility by the same absolute amount receive equal penalties
+In contrast, the QLIKE loss function, derived from a Gaussian quasi-likelihood framework, is specifically designed for evaluating volatility forecasts and addresses several limitations of MSE. QLIKE defines an asymmetric penalty structure that more heavily penalizes underforecasting volatility than overforecasting.
+
+
+
+
+
+
+```{r mse-fig, fig.ncol=3,fig.cap= 'A Bar Graph showing performance of models under MSE', fig.align='left', echo=FALSE,out.width='85%'}
+include_graphics("mse_plot.png")
+ 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

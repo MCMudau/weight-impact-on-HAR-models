@@ -1,0 +1,66 @@
+
+\newpage
+
+\clearpage
+
+# Data Analysis
+
+This section presents the preliminary data analysis conducted to assess the statistical properties of the realized variance (RV) series and the residuals from the HAR model. We examine stationarity, autocorrelation, and distributional behaviour to ensure the validity of subsequent modelling steps. Diagnostic tests, including ADF, Ljung–Box, and normality tests, are applied to identify key time-series characteristics. The findings from these analyses guide the specification of both HAR and GARCH models used later in the study.
+
+## Data characteristics
+
+A time series of RV, estimated from returns sampled at 5-minute interval will be used in estimating our HAR Models. It is therefore appropriate to test for stationarity in RV before fitting our HAR Models. We test for stationarity because non-stationary time series can produce inaccurate regression results, making relationships look significant when they are not. Time series models assume stationarity to work correctly. Table \@ref(tab:anlaysis-results) shows a test statistic from the Augmented Dickey Fuller test to stationarity. Its p-value is 0.01 < 0.05, leading us to reject the null hypothesis and conclude the absence of a unit root in our RV time series. This confirms stationarity, ensuring that volatility shocks dissipate over time and preventing explosive or drifting behaviour. Table \@ref(tab:anlaysis-results) also presents the Q statistic for autocorrelations in the RV series, obtained from the Ljung-Box test. At both lag 5 and lag 10, the p-values (< 0.05) provide strong evidence against the null hypothesis of no autocorrelation, indicating the presence of serial correlation in the RV series.
+
+```{r anlaysis-results,echo=FALSE, tab.cap='Results from tests done on Realized variance'}
+
+results<-readRDS("analysis_results.rds")
+
+kable(results,format = "pandoc")
+
+```
+
+Table \@ref(tab:anlaysis-results) reveals significant autocorrelation in the realized variance series at lags 5 and 10, as evidenced by the Ljung-Box tests. This persistent temporal dependence is characteristic of financial volatility and motivates the use of autoregressive specifications like the HAR model. The Jarque-Bera test additionally rejects normality, with Figure \@ref(fig:rv-fig) illustrating the positive skewness of the RV distribution.
+
+```{r rv-fig, fig.ncol=3,fig.cap= 'A plot showing the distribution of Realized Variance', fig.align='left', echo=FALSE,out.width='85%'}
+include_graphics("rv_plot.png")
+ 
+```
+
+To fit the different GARCH model specifications, residuals from a HAR model estimated using OLS were used. Table \@ref(tab:residuals-results) shows evidence against normality with the p-value of the JB statistic < 0.05.
+
+```{r residuals-results,echo=FALSE, tab.cap='Results from tests done on HAR residuals'}
+
+results<-readRDS("residuals_results.rds")
+
+kable(results,format = "pandoc")
+
+```
+
+Autocorrelations at lag 5 and 10 also show the presence of autocorrelations in the HAR model residuals. Figure \@ref(fig:residuals-fig) shows a residuals plot from the OLS-estimated HAR model, revealing clear evidence of clustering and heteroskedasticity. This violates the homoskedasticity assumption required for efficient OLS estimation. The clustering pattern suggests that periods of high volatility tend to persist, while the heteroskedasticity indicates that the variance of forecast errors is non-constant across time. These characteristics are typical in financial volatility data and result in inefficient OLS estimates with biased standard errors, compromising the reliability of hypothesis tests.
+
+```{r residuals-fig, fig.ncol=3,fig.cap= 'A plot showing clustering in HAR Model residuals', fig.align='left', echo=FALSE,out.width='85%'}
+include_graphics("residuals.png")
+ 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

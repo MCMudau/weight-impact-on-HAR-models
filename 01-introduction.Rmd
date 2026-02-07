@@ -1,0 +1,19 @@
+\newpage
+
+\clearpage
+\mainmatter
+# Introduction
+
+Volatility, measured as the standard deviation of asset returns, quantifies the dispersion of returns around their mean and serves as a fundamental measure of financial market risk. Accurate volatility forecasting is essential across multiple domains.
+
+Engle's (1982) Autoregressive Conditional Heteroskedasticity (ARCH) model, which allowed variance to depend on past squared residuals, capturing volatility clustering, is one of the earliest volatility forecasting models. @Bollerslev1987 extended this with the Generalized ARCH (GARCH) model, incorporating lagged conditional variance terms. However, standard GARCH models treat positive and negative shocks symmetrically, contradicting the empirical leverage effect documented by @black1976, whereby negative returns generate substantially higher subsequent volatility than positive returns. Extensions such as the GJR-GARCH model of @Glosten1993 and the AVGARCH model of @taylor1986modelling address this asymmetry and have demonstrated superior forecasting performance.
+
+Advances in high-frequency data enabled construction of realized variance, calculated from intraday returns, which provides a model-free volatility measure. Building on the Heterogeneous Market Hypothesis, @Corsi2009 introduced the Heterogeneous Autoregressive (HAR) model, which regresses current realized volatility on daily, weekly, and monthly components representing different market participant horizons. Despite its simplicity, the HAR model effectively captures long-memory properties.
+
+Standard HAR estimation employs Ordinary Least Squares (OLS), but residuals typically exhibit heteroskedasticity, time-varying variance, as evidenced by clustering patterns. While OLS remains consistent under heteroskedasticity, it becomes inefficient, compromising forecasting accuracy. Weighted Least Squares (WLS) addresses this by assigning weights inversely proportional to conditional variance, with observations during stable periods receiving higher weights. @Romano2017 demonstrated that WLS substantially improves upon OLS when appropriate weights are available.
+
+This research investigates whether GARCH-derived conditional variance estimates can serve as effective weighting schemes for WLS estimation of HAR models, and which GARCH specification produces the most accurate forecasts. We systematically compare HAR models estimated via OLS against WLS using three GARCH specifications: standard GARCH, asymmetric GJR-GARCH, and AVGARCH. Our analysis uses S&P 500 realized variance data.
+
+The study proceeds as follows. Chapter 2 reviews volatility modelling evolution from ARCH through GARCH extensions to realized variance measures and the HAR framework. Chapter 3 presents the methodology: data construction, HAR model specification, OLS and WLS estimation procedures, the three GARCH specifications generating conditional variance weights, and loss functions (MSE and QLIKE) for evaluating forecasts. Chapter 4 examines data properties through stationarity, autocorrelation, and normality tests, revealing heteroskedasticity in HAR residuals that justifies WLS estimation. Chapter 5 reports empirical results, comparing out-of-sample forecasting accuracy across model specifications using rolling-window forecasts. Chapter 6 concludes by synthesizing findings and discussing implications for volatility forecasting practice. The Appendix contains all R code ensuring full reproducibility.
+
+\newpage

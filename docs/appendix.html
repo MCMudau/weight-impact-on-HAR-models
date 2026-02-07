@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Appendix | Honours Project</title>
+  <meta name="description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  <meta name="generator" content="bookdown 0.44 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Appendix | Honours Project" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Appendix | Honours Project" />
+  
+  <meta name="twitter:description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  
+
+<meta name="author" content="Muthusi Charles Mudau" />
+
+
+<meta name="date" content="2026-02-07" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="conclusions.html"/>
+
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">A Minimal Book Example</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="abstract.html"><a href="abstract.html"><i class="fa fa-check"></i>Abstract</a></li>
+<li class="chapter" data-level="" data-path="acknowledgements.html"><a href="acknowledgements.html"><i class="fa fa-check"></i>Acknowledgements</a></li>
+<li class="chapter" data-level="1" data-path="introduction.html"><a href="introduction.html"><i class="fa fa-check"></i><b>1</b> Introduction</a></li>
+<li class="chapter" data-level="2" data-path="literature-review.html"><a href="literature-review.html"><i class="fa fa-check"></i><b>2</b> Literature Review</a></li>
+<li class="chapter" data-level="3" data-path="methodology.html"><a href="methodology.html"><i class="fa fa-check"></i><b>3</b> Methodology</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="methodology.html"><a href="methodology.html#data"><i class="fa fa-check"></i><b>3.1</b> Data</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="methodology.html"><a href="methodology.html#realized-variance"><i class="fa fa-check"></i><b>3.1.1</b> Realized Variance</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="methodology.html"><a href="methodology.html#har-model"><i class="fa fa-check"></i><b>3.2</b> HAR Model</a></li>
+<li class="chapter" data-level="3.3" data-path="methodology.html"><a href="methodology.html#ordinary-least-squares-and-diagnostic-testing"><i class="fa fa-check"></i><b>3.3</b> Ordinary Least Squares and Diagnostic Testing</a>
+<ul>
+<li class="chapter" data-level="3.3.1" data-path="methodology.html"><a href="methodology.html#autocorrelation-test"><i class="fa fa-check"></i><b>3.3.1</b> Autocorrelation Test</a></li>
+</ul></li>
+<li class="chapter" data-level="3.4" data-path="methodology.html"><a href="methodology.html#weighted-least-squares"><i class="fa fa-check"></i><b>3.4</b> Weighted Least Squares</a></li>
+<li class="chapter" data-level="3.5" data-path="methodology.html"><a href="methodology.html#garch-models"><i class="fa fa-check"></i><b>3.5</b> Garch Models</a>
+<ul>
+<li class="chapter" data-level="3.5.1" data-path="methodology.html"><a href="methodology.html#standard-garch-model"><i class="fa fa-check"></i><b>3.5.1</b> Standard Garch Model</a></li>
+<li class="chapter" data-level="3.5.2" data-path="methodology.html"><a href="methodology.html#gjr-garch-model"><i class="fa fa-check"></i><b>3.5.2</b> GJR-Garch Model</a></li>
+<li class="chapter" data-level="3.5.3" data-path="methodology.html"><a href="methodology.html#avgarch-model"><i class="fa fa-check"></i><b>3.5.3</b> AVGarch Model</a></li>
+</ul></li>
+<li class="chapter" data-level="3.6" data-path="methodology.html"><a href="methodology.html#loss-measures-used"><i class="fa fa-check"></i><b>3.6</b> Loss Measures Used</a>
+<ul>
+<li class="chapter" data-level="3.6.1" data-path="methodology.html"><a href="methodology.html#the-mean-squares-error"><i class="fa fa-check"></i><b>3.6.1</b> The Mean Squares Error</a></li>
+<li class="chapter" data-level="3.6.2" data-path="methodology.html"><a href="methodology.html#quasi-likelihood-loss-function"><i class="fa fa-check"></i><b>3.6.2</b> Quasi Likelihood Loss Function</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="data-analysis.html"><a href="data-analysis.html"><i class="fa fa-check"></i><b>4</b> Data Analysis</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="data-analysis.html"><a href="data-analysis.html#data-characteristics"><i class="fa fa-check"></i><b>4.1</b> Data characteristics</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="results.html"><a href="results.html"><i class="fa fa-check"></i><b>5</b> Results</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="results.html"><a href="results.html#fitting-garch-models"><i class="fa fa-check"></i><b>5.1</b> Fitting GARCH Models</a></li>
+<li class="chapter" data-level="5.2" data-path="results.html"><a href="results.html#fitting-har-models"><i class="fa fa-check"></i><b>5.2</b> Fitting HAR Models</a></li>
+<li class="chapter" data-level="5.3" data-path="results.html"><a href="results.html#results-1"><i class="fa fa-check"></i><b>5.3</b> Results</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="conclusions.html"><a href="conclusions.html"><i class="fa fa-check"></i><b>6</b> Conclusions</a></li>
+<li class="chapter" data-level="" data-path="appendix.html"><a href="appendix.html"><i class="fa fa-check"></i>Appendix</a>
+<ul>
+<li class="chapter" data-level="" data-path="appendix.html"><a href="appendix.html#packages-used"><i class="fa fa-check"></i>Packages used</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Honours Project</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="appendix" class="section level1 unnumbered hasAnchor">
+<h1>Appendix<a href="appendix.html#appendix" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="appendix.html#cb1-1" tabindex="-1"></a>original_data<span class="ot">&lt;-</span><span class="fu">read.csv</span>(<span class="st">&quot;oxfordmanrealizedvolatilityindices.csv&quot;</span>)</span>
+<span id="cb1-2"><a href="appendix.html#cb1-2" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sprintf</span>(<span class="st">&quot;Loaded data frame unfiltered :</span><span class="sc">\n</span><span class="st">&quot;</span>))</span></code></pre></div>
+<pre><code>## Loaded data frame unfiltered :</code></pre>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="appendix.html#cb3-1" tabindex="-1"></a><span class="fu">glimpse</span>(original_data)</span></code></pre></div>
+<pre><code>## Rows: 157,581
+## Columns: 20
+## $ X             &lt;chr&gt; &quot;2000-01-03 00:00:00+00:00&quot;, &quot;2000-01-04 00:00:00+00:00&quot;…
+## $ Symbol        &lt;chr&gt; &quot;.AEX&quot;, &quot;.AEX&quot;, &quot;.AEX&quot;, &quot;.AEX&quot;, &quot;.AEX&quot;, &quot;.AEX&quot;, &quot;.AEX&quot;, …
+## $ rv5_ss        &lt;dbl&gt; 1.3017016378159243679e-04, 2.0130565333282922748e-04, 4.…
+## $ close_time    &lt;dbl&gt; 163015, 163016, 163016, 163002, 163016, 163017, 170656, …
+## $ rsv_ss        &lt;dbl&gt; 4.6414013525438906687e-05, 1.4690187799680059751e-04, 3.…
+## $ open_time     &lt;dbl&gt; 90101, 90416, 90016, 90016, 90046, 90146, 90033, 90101, …
+## $ rk_parzen     &lt;dbl&gt; 1.7899704806649243067e-04, 4.2252725850420872269e-04, 3.…
+## $ rv5           &lt;dbl&gt; 1.3017016378159243679e-04, 2.0130565333282922748e-04, 4.…
+## $ rv10_ss       &lt;dbl&gt; 1.7788978332567548690e-04, 2.6050070924335072499e-04, 7.…
+## $ bv            &lt;dbl&gt; 1.0042761173061694625e-04, 2.0703689373144262722e-04, 3.…
+## $ close_price   &lt;dbl&gt; 675.44000000000005457, 642.25000000000000000, 632.309999…
+## $ rv10          &lt;dbl&gt; 1.7788978332567548690e-04, 2.6050070924335072499e-04, 7.…
+## $ open_price    &lt;dbl&gt; 675.66999999999995907, 664.20000000000004547, 633.370000…
+## $ rk_twoscale   &lt;dbl&gt; 1.0251694718873554540e-04, 1.9872005227912251340e-04, 3.…
+## $ medrv         &lt;dbl&gt; 4.9780459314635107943e-05, 7.5194692638667665237e-05, 1.…
+## $ bv_ss         &lt;dbl&gt; 1.0042761173061695980e-04, 2.0703689373144262722e-04, 3.…
+## $ open_to_close &lt;dbl&gt; -0.0003404608095882721841, -0.0336056729526532649288, -0…
+## $ nobs          &lt;dbl&gt; 1795, 1785, 1801, 1799, 1798, 1794, 1795, 1797, 1801, 17…
+## $ rsv           &lt;dbl&gt; 4.6414013525438906687e-05, 1.4690187799680059751e-04, 3.…
+## $ rk_th2        &lt;dbl&gt; 1.0161900613831257277e-04, 2.0050497227363833948e-04, 3.…</code></pre>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="appendix.html#cb5-1" tabindex="-1"></a> grouped_count<span class="ot">&lt;-</span>original_data <span class="sc">%&gt;%</span> </span>
+<span id="cb5-2"><a href="appendix.html#cb5-2" tabindex="-1"></a>   <span class="fu">group_by</span>(Symbol) <span class="sc">%&gt;%</span> </span>
+<span id="cb5-3"><a href="appendix.html#cb5-3" tabindex="-1"></a>   <span class="fu">count</span>()</span>
+<span id="cb5-4"><a href="appendix.html#cb5-4" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="appendix.html#cb5-5" tabindex="-1"></a> s_and_p_count<span class="ot">&lt;-</span>grouped_count <span class="sc">%&gt;%</span> </span>
+<span id="cb5-6"><a href="appendix.html#cb5-6" tabindex="-1"></a>   <span class="fu">filter</span>(Symbol<span class="sc">==</span><span class="st">&quot;.SPX&quot;</span>)</span>
+<span id="cb5-7"><a href="appendix.html#cb5-7" tabindex="-1"></a> </span>
+<span id="cb5-8"><a href="appendix.html#cb5-8" tabindex="-1"></a> s_and_p_data<span class="ot">&lt;-</span>original_data <span class="sc">%&gt;%</span> </span>
+<span id="cb5-9"><a href="appendix.html#cb5-9" tabindex="-1"></a>   <span class="fu">filter</span>(Symbol<span class="sc">==</span><span class="st">&quot;.SPX&quot;</span>)</span>
+<span id="cb5-10"><a href="appendix.html#cb5-10" tabindex="-1"></a></span>
+<span id="cb5-11"><a href="appendix.html#cb5-11" tabindex="-1"></a>rv<span class="ot">&lt;-</span>s_and_p_data <span class="sc">%&gt;%</span> </span>
+<span id="cb5-12"><a href="appendix.html#cb5-12" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">select</span>(X, open_to_close, rv5)</span>
+<span id="cb5-13"><a href="appendix.html#cb5-13" tabindex="-1"></a></span>
+<span id="cb5-14"><a href="appendix.html#cb5-14" tabindex="-1"></a></span>
+<span id="cb5-15"><a href="appendix.html#cb5-15" tabindex="-1"></a></span>
+<span id="cb5-16"><a href="appendix.html#cb5-16" tabindex="-1"></a>rv_with_date<span class="ot">&lt;-</span>rv <span class="sc">%&gt;%</span> </span>
+<span id="cb5-17"><a href="appendix.html#cb5-17" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb5-18"><a href="appendix.html#cb5-18" tabindex="-1"></a>    <span class="at">clean_date=</span><span class="fu">ymd_hms</span>(X,<span class="at">tz=</span><span class="st">&quot;UTC&quot;</span>))</span>
+<span id="cb5-19"><a href="appendix.html#cb5-19" tabindex="-1"></a>  </span>
+<span id="cb5-20"><a href="appendix.html#cb5-20" tabindex="-1"></a>rv_arranged<span class="ot">&lt;-</span>rv_with_date <span class="sc">%&gt;%</span> </span>
+<span id="cb5-21"><a href="appendix.html#cb5-21" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">select</span>(clean_date,open_to_close,rv5)</span>
+<span id="cb5-22"><a href="appendix.html#cb5-22" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sprintf</span>(<span class="st">&quot;Filtered dataframe :</span><span class="sc">\n</span><span class="st">&quot;</span>))</span></code></pre></div>
+<pre><code>## Filtered dataframe :</code></pre>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="appendix.html#cb7-1" tabindex="-1"></a>first<span class="ot">&lt;-</span><span class="fu">head</span>(rv_arranged,<span class="dv">1</span>)</span>
+<span id="cb7-2"><a href="appendix.html#cb7-2" tabindex="-1"></a>last<span class="ot">&lt;-</span><span class="fu">tail</span>(rv_arranged,<span class="dv">1</span>)</span>
+<span id="cb7-3"><a href="appendix.html#cb7-3" tabindex="-1"></a></span>
+<span id="cb7-4"><a href="appendix.html#cb7-4" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sprintf</span>(<span class="st">&quot;From :%s</span><span class="sc">\n</span><span class="st">&quot;</span>,first<span class="sc">$</span>clean_date))</span></code></pre></div>
+<pre><code>## From :2000-01-03</code></pre>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="appendix.html#cb9-1" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sprintf</span>(<span class="st">&quot;To :%s</span><span class="sc">\n</span><span class="st">&quot;</span>,last<span class="sc">$</span>clean_date))</span></code></pre></div>
+<pre><code>## To :2022-02-25</code></pre>
+<div class="sourceCode" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="appendix.html#cb11-1" tabindex="-1"></a><span class="fu">glimpse</span>(rv_arranged)</span></code></pre></div>
+<pre><code>## Rows: 5,552
+## Columns: 3
+## $ clean_date    &lt;dttm&gt; 2000-01-03, 2000-01-04, 2000-01-05, 2000-01-06, 2000-01…
+## $ open_to_close &lt;dbl&gt; -0.0116017640689269896370, -0.0351016718317254117210, 0.…
+## $ rv5           &lt;dbl&gt; 1.4081484365645712399e-04, 2.2413115151427462314e-04, 3.…</code></pre>
+<div class="sourceCode" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="appendix.html#cb13-1" tabindex="-1"></a><span class="do">##--------test for stationarity</span></span>
+<span id="cb13-2"><a href="appendix.html#cb13-2" tabindex="-1"></a></span>
+<span id="cb13-3"><a href="appendix.html#cb13-3" tabindex="-1"></a>stationarity_results<span class="ot">&lt;-</span><span class="fu">adf.test</span>(rv_arranged<span class="sc">$</span>rv5)</span>
+<span id="cb13-4"><a href="appendix.html#cb13-4" tabindex="-1"></a>stationarity_stat<span class="ot">&lt;-</span>stationarity_results<span class="sc">$</span>statistic</span>
+<span id="cb13-5"><a href="appendix.html#cb13-5" tabindex="-1"></a>stationarity_pvalue<span class="ot">&lt;-</span>stationarity_results<span class="sc">$</span>p.value</span>
+<span id="cb13-6"><a href="appendix.html#cb13-6" tabindex="-1"></a></span>
+<span id="cb13-7"><a href="appendix.html#cb13-7" tabindex="-1"></a><span class="do">##--------------test for normality</span></span>
+<span id="cb13-8"><a href="appendix.html#cb13-8" tabindex="-1"></a>normality_results<span class="ot">&lt;-</span><span class="fu">jarque.bera.test</span>(rv_arranged<span class="sc">$</span>rv5)</span>
+<span id="cb13-9"><a href="appendix.html#cb13-9" tabindex="-1"></a>normality_stat<span class="ot">&lt;-</span>normality_results<span class="sc">$</span>statistic</span>
+<span id="cb13-10"><a href="appendix.html#cb13-10" tabindex="-1"></a>normality_pvalue<span class="ot">&lt;-</span>normality_results<span class="sc">$</span>p.value</span>
+<span id="cb13-11"><a href="appendix.html#cb13-11" tabindex="-1"></a></span>
+<span id="cb13-12"><a href="appendix.html#cb13-12" tabindex="-1"></a><span class="do">## pvalue is less than 0.05, reject normality</span></span>
+<span id="cb13-13"><a href="appendix.html#cb13-13" tabindex="-1"></a><span class="do">##--------------</span></span>
+<span id="cb13-14"><a href="appendix.html#cb13-14" tabindex="-1"></a></span>
+<span id="cb13-15"><a href="appendix.html#cb13-15" tabindex="-1"></a><span class="do">##-------------</span></span>
+<span id="cb13-16"><a href="appendix.html#cb13-16" tabindex="-1"></a><span class="co"># Ljung-Box test</span></span>
+<span id="cb13-17"><a href="appendix.html#cb13-17" tabindex="-1"></a>correlation_5_results<span class="ot">&lt;-</span><span class="fu">Box.test</span>(rv_arranged<span class="sc">$</span>rv5, <span class="at">lag =</span> <span class="dv">5</span>, <span class="at">type =</span> <span class="st">&quot;Ljung-Box&quot;</span>)</span>
+<span id="cb13-18"><a href="appendix.html#cb13-18" tabindex="-1"></a>cor_5_pvalue<span class="ot">&lt;-</span>correlation_5_results<span class="sc">$</span>p.value</span>
+<span id="cb13-19"><a href="appendix.html#cb13-19" tabindex="-1"></a>cor_5_stat<span class="ot">&lt;-</span>correlation_5_results<span class="sc">$</span>statistic</span>
+<span id="cb13-20"><a href="appendix.html#cb13-20" tabindex="-1"></a></span>
+<span id="cb13-21"><a href="appendix.html#cb13-21" tabindex="-1"></a>correlation_10_results<span class="ot">&lt;-</span><span class="fu">Box.test</span>(rv_arranged<span class="sc">$</span>rv5, <span class="at">lag =</span> <span class="dv">10</span>, <span class="at">type =</span> <span class="st">&quot;Ljung-Box&quot;</span>)</span>
+<span id="cb13-22"><a href="appendix.html#cb13-22" tabindex="-1"></a>cor_10_pvalue<span class="ot">&lt;-</span>correlation_10_results<span class="sc">$</span>p.value</span>
+<span id="cb13-23"><a href="appendix.html#cb13-23" tabindex="-1"></a>cor_10_stat<span class="ot">&lt;-</span>correlation_10_results<span class="sc">$</span>statistic</span>
+<span id="cb13-24"><a href="appendix.html#cb13-24" tabindex="-1"></a></span>
+<span id="cb13-25"><a href="appendix.html#cb13-25" tabindex="-1"></a>data_analysis_frame<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb13-26"><a href="appendix.html#cb13-26" tabindex="-1"></a>  <span class="at">Test=</span><span class="fu">c</span>(<span class="st">&quot;Stationarity&quot;</span>,<span class="st">&quot;Normality&quot;</span>,<span class="st">&quot;Autocorrelation (5)&quot;</span>,<span class="st">&quot;Autocorrelation (10)&quot;</span>),</span>
+<span id="cb13-27"><a href="appendix.html#cb13-27" tabindex="-1"></a>  <span class="at">Statistic=</span><span class="fu">c</span>(stationarity_stat,normality_stat,cor_5_stat,cor_10_stat),</span>
+<span id="cb13-28"><a href="appendix.html#cb13-28" tabindex="-1"></a>  <span class="at">Pvalue=</span><span class="fu">c</span>(stationarity_pvalue,normality_pvalue,cor_5_pvalue,cor_10_pvalue),</span>
+<span id="cb13-29"><a href="appendix.html#cb13-29" tabindex="-1"></a>  <span class="at">conclusions=</span><span class="fu">c</span>(<span class="st">&quot;&lt; 0.05&quot;</span>,<span class="st">&quot;&lt; 0.05&quot;</span>,<span class="st">&quot;&lt; 0.05&quot;</span>,<span class="st">&quot;&lt; 0.05&quot;</span>)</span>
+<span id="cb13-30"><a href="appendix.html#cb13-30" tabindex="-1"></a>)</span>
+<span id="cb13-31"><a href="appendix.html#cb13-31" tabindex="-1"></a>data_analysis_frame</span></code></pre></div>
+<pre><code>##                   Test                  Statistic                  Pvalue
+## 1         Stationarity -9.1839979580614556909e+00 0.010000000000000000208
+## 2            Normality  9.5212245774905793390e+06 0.000000000000000000000
+## 3  Autocorrelation (5)  1.0944989102976118376e+04 0.000000000000000000000
+## 4 Autocorrelation (10)  1.7754521867470073633e+04 0.000000000000000000000
+##   conclusions
+## 1      &lt; 0.05
+## 2      &lt; 0.05
+## 3      &lt; 0.05
+## 4      &lt; 0.05</code></pre>
+<div class="sourceCode" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="appendix.html#cb15-1" tabindex="-1"></a><span class="do">##-------------</span></span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb16-1"><a href="appendix.html#cb16-1" tabindex="-1"></a>expectations<span class="ot">&lt;-</span><span class="cf">function</span>(df,c,<span class="at">a=</span><span class="dv">5</span>){</span>
+<span id="cb16-2"><a href="appendix.html#cb16-2" tabindex="-1"></a>  </span>
+<span id="cb16-3"><a href="appendix.html#cb16-3" tabindex="-1"></a>  </span>
+<span id="cb16-4"><a href="appendix.html#cb16-4" tabindex="-1"></a>  <span class="co">#df is the target data frame</span></span>
+<span id="cb16-5"><a href="appendix.html#cb16-5" tabindex="-1"></a>  <span class="co">#a is the horizon, 5 or 22</span></span>
+<span id="cb16-6"><a href="appendix.html#cb16-6" tabindex="-1"></a>  <span class="co">#c is the column of interest</span></span>
+<span id="cb16-7"><a href="appendix.html#cb16-7" tabindex="-1"></a>  <span class="co"># note this method returns a vector of averages for a horizon</span></span>
+<span id="cb16-8"><a href="appendix.html#cb16-8" tabindex="-1"></a>  post_avg_vector<span class="ot">=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(df))</span>
+<span id="cb16-9"><a href="appendix.html#cb16-9" tabindex="-1"></a>  </span>
+<span id="cb16-10"><a href="appendix.html#cb16-10" tabindex="-1"></a>  <span class="cf">for</span>(i <span class="cf">in</span> a<span class="sc">:</span><span class="fu">nrow</span>(df)){</span>
+<span id="cb16-11"><a href="appendix.html#cb16-11" tabindex="-1"></a>    <span class="cf">if</span>(a<span class="sc">==</span><span class="dv">5</span><span class="sc">|</span>a<span class="sc">==</span><span class="dv">22</span>){</span>
+<span id="cb16-12"><a href="appendix.html#cb16-12" tabindex="-1"></a>      </span>
+<span id="cb16-13"><a href="appendix.html#cb16-13" tabindex="-1"></a>      column_of_interest<span class="ot">&lt;-</span>df <span class="sc">%&gt;%</span></span>
+<span id="cb16-14"><a href="appendix.html#cb16-14" tabindex="-1"></a>        <span class="fu">select</span>(c)</span>
+<span id="cb16-15"><a href="appendix.html#cb16-15" tabindex="-1"></a>      </span>
+<span id="cb16-16"><a href="appendix.html#cb16-16" tabindex="-1"></a>     </span>
+<span id="cb16-17"><a href="appendix.html#cb16-17" tabindex="-1"></a>      </span>
+<span id="cb16-18"><a href="appendix.html#cb16-18" tabindex="-1"></a>      avg<span class="ot">&lt;-</span><span class="fu">mean</span>(column_of_interest[(i<span class="sc">-</span>a)<span class="sc">:</span>i,])</span>
+<span id="cb16-19"><a href="appendix.html#cb16-19" tabindex="-1"></a>      post_avg_vector[i]<span class="ot">=</span>avg</span>
+<span id="cb16-20"><a href="appendix.html#cb16-20" tabindex="-1"></a>      </span>
+<span id="cb16-21"><a href="appendix.html#cb16-21" tabindex="-1"></a>      <span class="co">#cat(sprintf(&quot;average for t_%s = %s \n&quot;,i,avg))</span></span>
+<span id="cb16-22"><a href="appendix.html#cb16-22" tabindex="-1"></a>      </span>
+<span id="cb16-23"><a href="appendix.html#cb16-23" tabindex="-1"></a>    }</span>
+<span id="cb16-24"><a href="appendix.html#cb16-24" tabindex="-1"></a>  }</span>
+<span id="cb16-25"><a href="appendix.html#cb16-25" tabindex="-1"></a>  <span class="fu">return</span>(post_avg_vector)</span>
+<span id="cb16-26"><a href="appendix.html#cb16-26" tabindex="-1"></a> </span>
+<span id="cb16-27"><a href="appendix.html#cb16-27" tabindex="-1"></a>  </span>
+<span id="cb16-28"><a href="appendix.html#cb16-28" tabindex="-1"></a>  </span>
+<span id="cb16-29"><a href="appendix.html#cb16-29" tabindex="-1"></a>}</span>
+<span id="cb16-30"><a href="appendix.html#cb16-30" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">print</span>(<span class="st">&quot;Making 7 and 22 day features .....</span><span class="sc">\n</span><span class="st">&quot;</span>))</span></code></pre></div>
+<pre><code>## [1] &quot;Making 7 and 22 day features .....\n&quot;
+## Making 7 and 22 day features .....</code></pre>
+<div class="sourceCode" id="cb18"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb18-1"><a href="appendix.html#cb18-1" tabindex="-1"></a>final_rv_data<span class="ot">&lt;-</span>rv_arranged <span class="sc">%&gt;%</span> </span>
+<span id="cb18-2"><a href="appendix.html#cb18-2" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb18-3"><a href="appendix.html#cb18-3" tabindex="-1"></a>    <span class="at">RVw=</span><span class="fu">expectations</span>(rv_arranged,<span class="dv">2</span>,<span class="at">a=</span><span class="dv">5</span>),</span>
+<span id="cb18-4"><a href="appendix.html#cb18-4" tabindex="-1"></a>    </span>
+<span id="cb18-5"><a href="appendix.html#cb18-5" tabindex="-1"></a>    <span class="at">RVm=</span><span class="fu">expectations</span>(rv_arranged,<span class="dv">2</span>,<span class="at">a=</span><span class="dv">22</span>)</span>
+<span id="cb18-6"><a href="appendix.html#cb18-6" tabindex="-1"></a>  ) </span>
+<span id="cb18-7"><a href="appendix.html#cb18-7" tabindex="-1"></a></span>
+<span id="cb18-8"><a href="appendix.html#cb18-8" tabindex="-1"></a><span class="fu">glimpse</span>(final_rv_data)</span></code></pre></div>
+<pre><code>## Rows: 5,552
+## Columns: 5
+## $ clean_date    &lt;dttm&gt; 2000-01-03, 2000-01-04, 2000-01-05, 2000-01-06, 2000-01…
+## $ open_to_close &lt;dbl&gt; -0.0116017640689269896370, -0.0351016718317254117210, 0.…
+## $ rv5           &lt;dbl&gt; 1.4081484365645712399e-04, 2.2413115151427462314e-04, 3.…
+## $ RVw           &lt;dbl&gt; 0.00000000000000000000000, 0.00000000000000000000000, 0.…
+## $ RVm           &lt;dbl&gt; 0.00000000000000000000000, 0.00000000000000000000000, 0.…</code></pre>
+<div class="sourceCode" id="cb20"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb20-1"><a href="appendix.html#cb20-1" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">6</span>)</span>
+<span id="cb20-2"><a href="appendix.html#cb20-2" tabindex="-1"></a><span class="do">##### ploting the distributio of Realized variance</span></span>
+<span id="cb20-3"><a href="appendix.html#cb20-3" tabindex="-1"></a>returns<span class="ot">&lt;-</span><span class="fu">data.frame</span>(<span class="at">r=</span>final_rv_data<span class="sc">$</span>rv5)</span>
+<span id="cb20-4"><a href="appendix.html#cb20-4" tabindex="-1"></a>lower<span class="ot">&lt;-</span><span class="fu">quantile</span>(returns<span class="sc">$</span>r,<span class="fl">0.25</span>)<span class="sc">-</span><span class="dv">2</span><span class="sc">*</span><span class="fu">IQR</span>(returns<span class="sc">$</span>r)</span>
+<span id="cb20-5"><a href="appendix.html#cb20-5" tabindex="-1"></a>upper<span class="ot">&lt;-</span><span class="fu">quantile</span>(returns<span class="sc">$</span>r,<span class="fl">0.975</span>)<span class="sc">-</span><span class="dv">2</span><span class="sc">*</span><span class="fu">IQR</span>(returns<span class="sc">$</span>r)</span>
+<span id="cb20-6"><a href="appendix.html#cb20-6" tabindex="-1"></a>rv_distribution<span class="ot">&lt;-</span><span class="fu">ggplot</span>(</span>
+<span id="cb20-7"><a href="appendix.html#cb20-7" tabindex="-1"></a>  returns,</span>
+<span id="cb20-8"><a href="appendix.html#cb20-8" tabindex="-1"></a>  <span class="fu">aes</span>(<span class="at">x=</span>r))<span class="sc">+</span></span>
+<span id="cb20-9"><a href="appendix.html#cb20-9" tabindex="-1"></a>  <span class="fu">geom_density</span>(<span class="fu">aes</span>(<span class="at">y=</span><span class="fu">after_stat</span>(density)),<span class="at">colour=</span><span class="st">&quot;darkred&quot;</span>,<span class="at">linewidth=</span><span class="fl">0.8</span>)<span class="sc">+</span></span>
+<span id="cb20-10"><a href="appendix.html#cb20-10" tabindex="-1"></a>  <span class="fu">xlim</span>(<span class="dv">0</span>,<span class="fl">0.00025</span>)<span class="sc">+</span></span>
+<span id="cb20-11"><a href="appendix.html#cb20-11" tabindex="-1"></a></span>
+<span id="cb20-12"><a href="appendix.html#cb20-12" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(<span class="fu">aes</span>(<span class="at">y=</span><span class="fu">after_stat</span>(density)),</span>
+<span id="cb20-13"><a href="appendix.html#cb20-13" tabindex="-1"></a>                 <span class="at">bins =</span><span class="dv">50</span>,<span class="at">fill=</span><span class="st">&quot;skyblue&quot;</span>,<span class="at">alpha=</span><span class="fl">0.6</span>,<span class="at">color=</span><span class="st">&quot;black&quot;</span>)<span class="sc">+</span></span>
+<span id="cb20-14"><a href="appendix.html#cb20-14" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x=</span><span class="st">&quot;Realized Variance&quot;</span>,<span class="at">y=</span><span class="st">&quot;Density&quot;</span>,<span class="at">caption =</span> <span class="st">&quot;Source :Author&quot;</span>)<span class="sc">+</span></span>
+<span id="cb20-15"><a href="appendix.html#cb20-15" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()<span class="sc">+</span></span>
+<span id="cb20-16"><a href="appendix.html#cb20-16" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.caption=</span><span class="fu">element_text</span>(<span class="at">h=</span><span class="fl">0.5</span>))</span>
+<span id="cb20-17"><a href="appendix.html#cb20-17" tabindex="-1"></a>  </span>
+<span id="cb20-18"><a href="appendix.html#cb20-18" tabindex="-1"></a>  </span>
+<span id="cb20-19"><a href="appendix.html#cb20-19" tabindex="-1"></a>rv_distribution</span></code></pre></div>
+<p><img src="_main_files/figure-html/Data%20Exploration-1.png" width="672" /></p>
+<div class="sourceCode" id="cb21"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb21-1"><a href="appendix.html#cb21-1" tabindex="-1"></a><span class="do">######## ploting Garch news impact curve for different GARCH Models</span></span>
+<span id="cb21-2"><a href="appendix.html#cb21-2" tabindex="-1"></a><span class="do">#### coefficients obtained from : https://vlab.stern.nyu.edu/docs/volatility/GJR-GARCH</span></span>
+<span id="cb21-3"><a href="appendix.html#cb21-3" tabindex="-1"></a><span class="co">#GJR-GARCH=============</span></span>
+<span id="cb21-4"><a href="appendix.html#cb21-4" tabindex="-1"></a></span>
+<span id="cb21-5"><a href="appendix.html#cb21-5" tabindex="-1"></a>omega_g <span class="ot">&lt;-</span> <span class="fl">0.090</span></span>
+<span id="cb21-6"><a href="appendix.html#cb21-6" tabindex="-1"></a>alpha_g <span class="ot">&lt;-</span> <span class="fl">0.050</span></span>
+<span id="cb21-7"><a href="appendix.html#cb21-7" tabindex="-1"></a>gamma_g <span class="ot">&lt;-</span> <span class="fl">0.080</span></span>
+<span id="cb21-8"><a href="appendix.html#cb21-8" tabindex="-1"></a></span>
+<span id="cb21-9"><a href="appendix.html#cb21-9" tabindex="-1"></a>shocks_g<span class="ot">&lt;-</span><span class="fu">seq</span>(<span class="sc">-</span><span class="fl">0.4</span>,<span class="fl">0.4</span>,<span class="at">length.out=</span><span class="dv">100</span>)  </span>
+<span id="cb21-10"><a href="appendix.html#cb21-10" tabindex="-1"></a></span>
+<span id="cb21-11"><a href="appendix.html#cb21-11" tabindex="-1"></a>sigma_2_gj<span class="ot">&lt;-</span>omega_g<span class="sc">+</span> alpha_g<span class="sc">*</span>shocks_g<span class="sc">^</span><span class="dv">2</span><span class="sc">+</span> gamma_g<span class="sc">*</span><span class="fu">ifelse</span>(shocks_g<span class="sc">&lt;</span><span class="dv">0</span>,<span class="dv">1</span>,<span class="dv">0</span>)<span class="sc">*</span>shocks_g<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb21-12"><a href="appendix.html#cb21-12" tabindex="-1"></a></span>
+<span id="cb21-13"><a href="appendix.html#cb21-13" tabindex="-1"></a>gjr_garch_data<span class="ot">&lt;-</span><span class="fu">data.frame</span>(<span class="at">x=</span>shocks_g,<span class="at">y=</span>sigma_2_gj)</span>
+<span id="cb21-14"><a href="appendix.html#cb21-14" tabindex="-1"></a></span>
+<span id="cb21-15"><a href="appendix.html#cb21-15" tabindex="-1"></a></span>
+<span id="cb21-16"><a href="appendix.html#cb21-16" tabindex="-1"></a>pos  <span class="ot">&lt;-</span> gjr_garch_data[gjr_garch_data<span class="sc">$</span>x <span class="sc">&gt;=</span> <span class="dv">0</span>, ]</span>
+<span id="cb21-17"><a href="appendix.html#cb21-17" tabindex="-1"></a>neg  <span class="ot">&lt;-</span> gjr_garch_data[gjr_garch_data<span class="sc">$</span>x <span class="sc">&lt;</span> <span class="dv">0</span>, ]</span>
+<span id="cb21-18"><a href="appendix.html#cb21-18" tabindex="-1"></a></span>
+<span id="cb21-19"><a href="appendix.html#cb21-19" tabindex="-1"></a></span>
+<span id="cb21-20"><a href="appendix.html#cb21-20" tabindex="-1"></a><span class="fu">plot</span>(gjr_garch_data<span class="sc">$</span>x, gjr_garch_data<span class="sc">$</span>y, <span class="at">type=</span><span class="st">&quot;n&quot;</span>,</span>
+<span id="cb21-21"><a href="appendix.html#cb21-21" tabindex="-1"></a>     <span class="at">xlab=</span><span class="st">&quot;Absolute Shock&quot;</span>, <span class="at">ylab=</span><span class="st">&quot;Conditional Variance&quot;</span>,</span>
+<span id="cb21-22"><a href="appendix.html#cb21-22" tabindex="-1"></a>    </span>
+<span id="cb21-23"><a href="appendix.html#cb21-23" tabindex="-1"></a>     )</span>
+<span id="cb21-24"><a href="appendix.html#cb21-24" tabindex="-1"></a></span>
+<span id="cb21-25"><a href="appendix.html#cb21-25" tabindex="-1"></a><span class="fu">title</span>(<span class="st">&quot;News Impact Curve - GJR-GARCH&quot;</span>)</span>
+<span id="cb21-26"><a href="appendix.html#cb21-26" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">&quot;Source: Author&quot;</span>, <span class="at">side =</span> <span class="dv">1</span>, <span class="at">line =</span> <span class="dv">4</span>, <span class="at">adj =</span> <span class="fl">0.5</span>)</span>
+<span id="cb21-27"><a href="appendix.html#cb21-27" tabindex="-1"></a></span>
+<span id="cb21-28"><a href="appendix.html#cb21-28" tabindex="-1"></a><span class="co"># continuous line for positive shocks</span></span>
+<span id="cb21-29"><a href="appendix.html#cb21-29" tabindex="-1"></a><span class="fu">lines</span>(pos<span class="sc">$</span>x, pos<span class="sc">$</span>y, <span class="at">col=</span><span class="st">&quot;blue&quot;</span>, <span class="at">lwd=</span><span class="dv">2</span>)</span>
+<span id="cb21-30"><a href="appendix.html#cb21-30" tabindex="-1"></a></span>
+<span id="cb21-31"><a href="appendix.html#cb21-31" tabindex="-1"></a><span class="co"># dashed blue line for negative shocks</span></span>
+<span id="cb21-32"><a href="appendix.html#cb21-32" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">abs</span>(neg<span class="sc">$</span>x), neg<span class="sc">$</span>y, <span class="at">col=</span><span class="st">&quot;darkred&quot;</span>, <span class="at">lwd=</span><span class="dv">2</span>)</span>
+<span id="cb21-33"><a href="appendix.html#cb21-33" tabindex="-1"></a></span>
+<span id="cb21-34"><a href="appendix.html#cb21-34" tabindex="-1"></a><span class="fu">legend</span>(<span class="st">&quot;topleft&quot;</span>, </span>
+<span id="cb21-35"><a href="appendix.html#cb21-35" tabindex="-1"></a>       <span class="at">legend =</span> <span class="fu">c</span>(<span class="st">&quot;Negative shocks&quot;</span>, <span class="st">&quot;Positive shocks&quot;</span>),</span>
+<span id="cb21-36"><a href="appendix.html#cb21-36" tabindex="-1"></a>       <span class="at">col =</span> <span class="fu">c</span>(<span class="st">&quot;darkred&quot;</span>, <span class="st">&quot;blue&quot;</span>), </span>
+<span id="cb21-37"><a href="appendix.html#cb21-37" tabindex="-1"></a>       <span class="at">lwd =</span> <span class="dv">2</span>)</span></code></pre></div>
+<p><img src="_main_files/figure-html/Data%20Exploration-2.png" width="672" /></p>
+<div class="sourceCode" id="cb22"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb22-1"><a href="appendix.html#cb22-1" tabindex="-1"></a><span class="co">#=======================</span></span>
+<span id="cb22-2"><a href="appendix.html#cb22-2" tabindex="-1"></a></span>
+<span id="cb22-3"><a href="appendix.html#cb22-3" tabindex="-1"></a><span class="co"># GARCH(1,1) News Impact Curve</span></span>
+<span id="cb22-4"><a href="appendix.html#cb22-4" tabindex="-1"></a></span>
+<span id="cb22-5"><a href="appendix.html#cb22-5" tabindex="-1"></a></span>
+<span id="cb22-6"><a href="appendix.html#cb22-6" tabindex="-1"></a>omega <span class="ot">&lt;-</span> <span class="fl">0.01</span></span>
+<span id="cb22-7"><a href="appendix.html#cb22-7" tabindex="-1"></a>alpha <span class="ot">&lt;-</span> <span class="fl">0.0973</span></span>
+<span id="cb22-8"><a href="appendix.html#cb22-8" tabindex="-1"></a>beta  <span class="ot">&lt;-</span> <span class="fl">0.895</span></span>
+<span id="cb22-9"><a href="appendix.html#cb22-9" tabindex="-1"></a></span>
+<span id="cb22-10"><a href="appendix.html#cb22-10" tabindex="-1"></a><span class="co"># Create sequence of shocks</span></span>
+<span id="cb22-11"><a href="appendix.html#cb22-11" tabindex="-1"></a>eps <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="fl">0.4</span>, <span class="fl">0.4</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
+<span id="cb22-12"><a href="appendix.html#cb22-12" tabindex="-1"></a></span>
+<span id="cb22-13"><a href="appendix.html#cb22-13" tabindex="-1"></a><span class="co"># Compute conditional variance</span></span>
+<span id="cb22-14"><a href="appendix.html#cb22-14" tabindex="-1"></a>sigma2 <span class="ot">&lt;-</span> omega <span class="sc">+</span> alpha <span class="sc">*</span> eps<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb22-15"><a href="appendix.html#cb22-15" tabindex="-1"></a></span>
+<span id="cb22-16"><a href="appendix.html#cb22-16" tabindex="-1"></a></span>
+<span id="cb22-17"><a href="appendix.html#cb22-17" tabindex="-1"></a>neg_idx <span class="ot">&lt;-</span> eps <span class="sc">&lt;</span> <span class="dv">0</span></span>
+<span id="cb22-18"><a href="appendix.html#cb22-18" tabindex="-1"></a>pos_idx <span class="ot">&lt;-</span> eps <span class="sc">&gt;=</span> <span class="dv">0</span></span>
+<span id="cb22-19"><a href="appendix.html#cb22-19" tabindex="-1"></a></span>
+<span id="cb22-20"><a href="appendix.html#cb22-20" tabindex="-1"></a></span>
+<span id="cb22-21"><a href="appendix.html#cb22-21" tabindex="-1"></a><span class="co"># Plot</span></span>
+<span id="cb22-22"><a href="appendix.html#cb22-22" tabindex="-1"></a><span class="fu">plot</span>(<span class="fu">abs</span>(eps), sigma2, <span class="at">type =</span> <span class="st">&quot;n&quot;</span>, </span>
+<span id="cb22-23"><a href="appendix.html#cb22-23" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">&quot;News Impact Curve - GARCH&quot;</span>,</span>
+<span id="cb22-24"><a href="appendix.html#cb22-24" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">&quot; Absolute Shock&quot;</span>,</span>
+<span id="cb22-25"><a href="appendix.html#cb22-25" tabindex="-1"></a>     <span class="at">ylab =</span> <span class="st">&quot;Conditional Variance&quot;</span></span>
+<span id="cb22-26"><a href="appendix.html#cb22-26" tabindex="-1"></a>     )</span>
+<span id="cb22-27"><a href="appendix.html#cb22-27" tabindex="-1"></a></span>
+<span id="cb22-28"><a href="appendix.html#cb22-28" tabindex="-1"></a></span>
+<span id="cb22-29"><a href="appendix.html#cb22-29" tabindex="-1"></a></span>
+<span id="cb22-30"><a href="appendix.html#cb22-30" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">&quot;Source: Author&quot;</span>, <span class="at">side =</span> <span class="dv">1</span>, <span class="at">line =</span> <span class="dv">4</span>, <span class="at">adj =</span> <span class="fl">0.5</span>)</span>
+<span id="cb22-31"><a href="appendix.html#cb22-31" tabindex="-1"></a></span>
+<span id="cb22-32"><a href="appendix.html#cb22-32" tabindex="-1"></a></span>
+<span id="cb22-33"><a href="appendix.html#cb22-33" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">abs</span>(eps[pos_idx]), sigma2[pos_idx], <span class="at">col =</span> <span class="st">&quot;black&quot;</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">lty =</span> <span class="dv">1</span>)</span>
+<span id="cb22-34"><a href="appendix.html#cb22-34" tabindex="-1"></a></span>
+<span id="cb22-35"><a href="appendix.html#cb22-35" tabindex="-1"></a></span>
+<span id="cb22-36"><a href="appendix.html#cb22-36" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">abs</span>(eps[neg_idx]), sigma2[neg_idx], <span class="at">col =</span> <span class="st">&quot;darkred&quot;</span>, <span class="at">lwd =</span> <span class="dv">6</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb22-37"><a href="appendix.html#cb22-37" tabindex="-1"></a></span>
+<span id="cb22-38"><a href="appendix.html#cb22-38" tabindex="-1"></a><span class="fu">legend</span>(<span class="st">&quot;topleft&quot;</span>, </span>
+<span id="cb22-39"><a href="appendix.html#cb22-39" tabindex="-1"></a>       <span class="at">legend =</span> <span class="fu">c</span>(<span class="st">&quot;Positive Shocks&quot;</span>, <span class="st">&quot;Negative Shocks&quot;</span>),</span>
+<span id="cb22-40"><a href="appendix.html#cb22-40" tabindex="-1"></a>       <span class="at">col =</span> <span class="fu">c</span>(<span class="st">&quot;black&quot;</span>, <span class="st">&quot;darkred&quot;</span>), </span>
+<span id="cb22-41"><a href="appendix.html#cb22-41" tabindex="-1"></a>       <span class="at">lwd =</span> <span class="dv">2</span>,</span>
+<span id="cb22-42"><a href="appendix.html#cb22-42" tabindex="-1"></a>       <span class="at">lty =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>))  </span></code></pre></div>
+<p><img src="_main_files/figure-html/Data%20Exploration-3.png" width="672" /></p>
+<div class="sourceCode" id="cb23"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb23-1"><a href="appendix.html#cb23-1" tabindex="-1"></a><span class="co">#----------------------------------------------------------</span></span>
+<span id="cb23-2"><a href="appendix.html#cb23-2" tabindex="-1"></a><span class="co"># AVGARCH News Impact Curve</span></span>
+<span id="cb23-3"><a href="appendix.html#cb23-3" tabindex="-1"></a>omega <span class="ot">&lt;-</span> <span class="fl">0.00507</span></span>
+<span id="cb23-4"><a href="appendix.html#cb23-4" tabindex="-1"></a>alpha <span class="ot">&lt;-</span> <span class="fl">0.0996</span></span>
+<span id="cb23-5"><a href="appendix.html#cb23-5" tabindex="-1"></a>beta  <span class="ot">&lt;-</span> <span class="fl">0.918</span></span>
+<span id="cb23-6"><a href="appendix.html#cb23-6" tabindex="-1"></a>gamma <span class="ot">&lt;-</span> <span class="fl">0.269</span></span>
+<span id="cb23-7"><a href="appendix.html#cb23-7" tabindex="-1"></a></span>
+<span id="cb23-8"><a href="appendix.html#cb23-8" tabindex="-1"></a>shocks <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="fl">0.4</span>, <span class="fl">0.4</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
+<span id="cb23-9"><a href="appendix.html#cb23-9" tabindex="-1"></a></span>
+<span id="cb23-10"><a href="appendix.html#cb23-10" tabindex="-1"></a><span class="co"># Compute volatility</span></span>
+<span id="cb23-11"><a href="appendix.html#cb23-11" tabindex="-1"></a>sigma_av <span class="ot">&lt;-</span> omega <span class="sc">+</span> alpha <span class="sc">*</span> (<span class="fu">abs</span>(shocks) <span class="sc">-</span> gamma <span class="sc">*</span> shocks)</span>
+<span id="cb23-12"><a href="appendix.html#cb23-12" tabindex="-1"></a></span>
+<span id="cb23-13"><a href="appendix.html#cb23-13" tabindex="-1"></a><span class="co"># Separate negative and positive shocks</span></span>
+<span id="cb23-14"><a href="appendix.html#cb23-14" tabindex="-1"></a>neg_idx <span class="ot">&lt;-</span> shocks <span class="sc">&lt;</span> <span class="dv">0</span></span>
+<span id="cb23-15"><a href="appendix.html#cb23-15" tabindex="-1"></a>pos_idx <span class="ot">&lt;-</span> shocks <span class="sc">&gt;=</span> <span class="dv">0</span></span>
+<span id="cb23-16"><a href="appendix.html#cb23-16" tabindex="-1"></a></span>
+<span id="cb23-17"><a href="appendix.html#cb23-17" tabindex="-1"></a></span>
+<span id="cb23-18"><a href="appendix.html#cb23-18" tabindex="-1"></a><span class="co"># Plot</span></span>
+<span id="cb23-19"><a href="appendix.html#cb23-19" tabindex="-1"></a><span class="fu">plot</span>(shocks, sigma_av, <span class="at">type =</span> <span class="st">&quot;n&quot;</span>,</span>
+<span id="cb23-20"><a href="appendix.html#cb23-20" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">&quot;News Impact Curve - AVGARCH&quot;</span>,</span>
+<span id="cb23-21"><a href="appendix.html#cb23-21" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">&quot; Absolute Shock&quot;</span>,</span>
+<span id="cb23-22"><a href="appendix.html#cb23-22" tabindex="-1"></a>     <span class="at">ylab =</span> <span class="st">&quot;Conditional Variance&quot;</span>)</span>
+<span id="cb23-23"><a href="appendix.html#cb23-23" tabindex="-1"></a></span>
+<span id="cb23-24"><a href="appendix.html#cb23-24" tabindex="-1"></a></span>
+<span id="cb23-25"><a href="appendix.html#cb23-25" tabindex="-1"></a></span>
+<span id="cb23-26"><a href="appendix.html#cb23-26" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">&quot;Source: Author&quot;</span>, <span class="at">side =</span> <span class="dv">1</span>, <span class="at">line =</span> <span class="dv">4</span>, <span class="at">adj =</span> <span class="fl">0.5</span>)</span>
+<span id="cb23-27"><a href="appendix.html#cb23-27" tabindex="-1"></a></span>
+<span id="cb23-28"><a href="appendix.html#cb23-28" tabindex="-1"></a><span class="co"># negative shocks in blue</span></span>
+<span id="cb23-29"><a href="appendix.html#cb23-29" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">abs</span>(shocks[neg_idx]), sigma_av[neg_idx], <span class="at">col =</span> <span class="st">&quot;darkred&quot;</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span>
+<span id="cb23-30"><a href="appendix.html#cb23-30" tabindex="-1"></a></span>
+<span id="cb23-31"><a href="appendix.html#cb23-31" tabindex="-1"></a><span class="co"># positive shocks in red</span></span>
+<span id="cb23-32"><a href="appendix.html#cb23-32" tabindex="-1"></a><span class="fu">lines</span>(shocks[pos_idx], sigma_av[pos_idx], <span class="at">col =</span> <span class="st">&quot;blue&quot;</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span>
+<span id="cb23-33"><a href="appendix.html#cb23-33" tabindex="-1"></a></span>
+<span id="cb23-34"><a href="appendix.html#cb23-34" tabindex="-1"></a></span>
+<span id="cb23-35"><a href="appendix.html#cb23-35" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">v =</span> <span class="dv">0</span>, <span class="at">lty =</span> <span class="dv">2</span>, <span class="at">col =</span> <span class="st">&quot;gray50&quot;</span>)</span>
+<span id="cb23-36"><a href="appendix.html#cb23-36" tabindex="-1"></a></span>
+<span id="cb23-37"><a href="appendix.html#cb23-37" tabindex="-1"></a></span>
+<span id="cb23-38"><a href="appendix.html#cb23-38" tabindex="-1"></a><span class="fu">legend</span>(<span class="st">&quot;topleft&quot;</span>, </span>
+<span id="cb23-39"><a href="appendix.html#cb23-39" tabindex="-1"></a>       <span class="at">legend =</span> <span class="fu">c</span>(<span class="st">&quot;Negative shocks&quot;</span>, <span class="st">&quot;Positive shocks&quot;</span>),</span>
+<span id="cb23-40"><a href="appendix.html#cb23-40" tabindex="-1"></a>       <span class="at">col =</span> <span class="fu">c</span>(<span class="st">&quot;darkred&quot;</span>, <span class="st">&quot;blue&quot;</span>), </span>
+<span id="cb23-41"><a href="appendix.html#cb23-41" tabindex="-1"></a>       <span class="at">lwd =</span> <span class="dv">2</span>)</span></code></pre></div>
+<p><img src="_main_files/figure-html/Data%20Exploration-4.png" width="672" /></p>
+<div class="sourceCode" id="cb24"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb24-1"><a href="appendix.html#cb24-1" tabindex="-1"></a><span class="co">#-----------------------------------------------</span></span></code></pre></div>
+<div class="sourceCode" id="cb25"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb25-1"><a href="appendix.html#cb25-1" tabindex="-1"></a>final_rv_data<span class="ot">&lt;-</span>final_rv_data <span class="sc">%&gt;%</span> </span>
+<span id="cb25-2"><a href="appendix.html#cb25-2" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb25-3"><a href="appendix.html#cb25-3" tabindex="-1"></a>    <span class="at">RVd=</span><span class="fu">lag</span>(rv5,<span class="dv">1</span>)</span>
+<span id="cb25-4"><a href="appendix.html#cb25-4" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb25-5"><a href="appendix.html#cb25-5" tabindex="-1"></a>  <span class="fu">select</span>(clean_date,open_to_close,RVm,RVw,RVd,rv5) <span class="sc">%&gt;%</span> </span>
+<span id="cb25-6"><a href="appendix.html#cb25-6" tabindex="-1"></a>  <span class="fu">filter</span>(RVm<span class="sc">&gt;</span><span class="dv">0</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb25-7"><a href="appendix.html#cb25-7" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>)</span>
+<span id="cb25-8"><a href="appendix.html#cb25-8" tabindex="-1"></a></span>
+<span id="cb25-9"><a href="appendix.html#cb25-9" tabindex="-1"></a></span>
+<span id="cb25-10"><a href="appendix.html#cb25-10" tabindex="-1"></a>get_residuals<span class="ot">&lt;-</span><span class="cf">function</span>(my_data,window_size){</span>
+<span id="cb25-11"><a href="appendix.html#cb25-11" tabindex="-1"></a>  <span class="co">#this function takes in a dataframe and spits out residuals from a fitted</span></span>
+<span id="cb25-12"><a href="appendix.html#cb25-12" tabindex="-1"></a>  <span class="co">#har model, estimated with the ols estimator</span></span>
+<span id="cb25-13"><a href="appendix.html#cb25-13" tabindex="-1"></a>  </span>
+<span id="cb25-14"><a href="appendix.html#cb25-14" tabindex="-1"></a>  data_splits<span class="ot">&lt;-</span><span class="fu">rolling_origin</span>(</span>
+<span id="cb25-15"><a href="appendix.html#cb25-15" tabindex="-1"></a>    my_data,</span>
+<span id="cb25-16"><a href="appendix.html#cb25-16" tabindex="-1"></a>    <span class="at">initial=</span>window_size,</span>
+<span id="cb25-17"><a href="appendix.html#cb25-17" tabindex="-1"></a>    <span class="at">assess =</span> <span class="dv">1</span>,</span>
+<span id="cb25-18"><a href="appendix.html#cb25-18" tabindex="-1"></a>    <span class="at">cumulative =</span> <span class="cn">FALSE</span></span>
+<span id="cb25-19"><a href="appendix.html#cb25-19" tabindex="-1"></a>    )</span>
+<span id="cb25-20"><a href="appendix.html#cb25-20" tabindex="-1"></a>  </span>
+<span id="cb25-21"><a href="appendix.html#cb25-21" tabindex="-1"></a>  digest_splits<span class="ot">&lt;-</span><span class="fu">map_df</span>(data_splits<span class="sc">$</span>splits,<span class="cf">function</span>(s){</span>
+<span id="cb25-22"><a href="appendix.html#cb25-22" tabindex="-1"></a>  training<span class="ot">&lt;-</span><span class="fu">analysis</span>(s)</span>
+<span id="cb25-23"><a href="appendix.html#cb25-23" tabindex="-1"></a>  testing<span class="ot">&lt;-</span><span class="fu">assessment</span>(s)</span>
+<span id="cb25-24"><a href="appendix.html#cb25-24" tabindex="-1"></a>  </span>
+<span id="cb25-25"><a href="appendix.html#cb25-25" tabindex="-1"></a>  my_model<span class="ot">&lt;-</span><span class="fu">lm</span>(rv5<span class="sc">~</span>RVd<span class="sc">+</span>RVw<span class="sc">+</span>RVm,<span class="at">data =</span> training)</span>
+<span id="cb25-26"><a href="appendix.html#cb25-26" tabindex="-1"></a>  </span>
+<span id="cb25-27"><a href="appendix.html#cb25-27" tabindex="-1"></a>  expected_variance<span class="ot">&lt;-</span><span class="fu">predict</span>(my_model,<span class="at">newdata=</span>testing)</span>
+<span id="cb25-28"><a href="appendix.html#cb25-28" tabindex="-1"></a>  the_residual<span class="ot">&lt;-</span>testing<span class="sc">$</span>rv5<span class="sc">-</span>expected_variance</span>
+<span id="cb25-29"><a href="appendix.html#cb25-29" tabindex="-1"></a>  </span>
+<span id="cb25-30"><a href="appendix.html#cb25-30" tabindex="-1"></a>  results<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb25-31"><a href="appendix.html#cb25-31" tabindex="-1"></a>    <span class="at">period=</span>testing<span class="sc">$</span>clean_date,</span>
+<span id="cb25-32"><a href="appendix.html#cb25-32" tabindex="-1"></a>    <span class="at">forecast=</span>expected_variance,</span>
+<span id="cb25-33"><a href="appendix.html#cb25-33" tabindex="-1"></a>    <span class="at">true=</span>testing<span class="sc">$</span>rv5,</span>
+<span id="cb25-34"><a href="appendix.html#cb25-34" tabindex="-1"></a>    <span class="at">residuals=</span>the_residual</span>
+<span id="cb25-35"><a href="appendix.html#cb25-35" tabindex="-1"></a>  )</span>
+<span id="cb25-36"><a href="appendix.html#cb25-36" tabindex="-1"></a>  </span>
+<span id="cb25-37"><a href="appendix.html#cb25-37" tabindex="-1"></a>  <span class="fu">return</span>(results)</span>
+<span id="cb25-38"><a href="appendix.html#cb25-38" tabindex="-1"></a>})</span>
+<span id="cb25-39"><a href="appendix.html#cb25-39" tabindex="-1"></a>  </span>
+<span id="cb25-40"><a href="appendix.html#cb25-40" tabindex="-1"></a>  <span class="fu">return</span>(digest_splits)</span>
+<span id="cb25-41"><a href="appendix.html#cb25-41" tabindex="-1"></a>  </span>
+<span id="cb25-42"><a href="appendix.html#cb25-42" tabindex="-1"></a>}</span>
+<span id="cb25-43"><a href="appendix.html#cb25-43" tabindex="-1"></a></span>
+<span id="cb25-44"><a href="appendix.html#cb25-44" tabindex="-1"></a>har_residuals<span class="ot">&lt;-</span><span class="fu">get_residuals</span>(final_rv_data,<span class="dv">1000</span>)</span>
+<span id="cb25-45"><a href="appendix.html#cb25-45" tabindex="-1"></a></span>
+<span id="cb25-46"><a href="appendix.html#cb25-46" tabindex="-1"></a></span>
+<span id="cb25-47"><a href="appendix.html#cb25-47" tabindex="-1"></a>res<span class="ot">&lt;-</span><span class="fu">ggplot</span>(har_residuals[<span class="dv">1</span><span class="sc">:</span><span class="dv">1000</span>,],<span class="fu">aes</span>(<span class="at">x=</span>period,<span class="at">y=</span>residuals,<span class="fu">ylim</span>()))<span class="sc">+</span></span>
+<span id="cb25-48"><a href="appendix.html#cb25-48" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">color=</span><span class="st">&quot;darkred&quot;</span>)<span class="sc">+</span></span>
+<span id="cb25-49"><a href="appendix.html#cb25-49" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">color=</span><span class="st">&quot;blue&quot;</span>,<span class="at">size=</span><span class="fl">0.1</span>)<span class="sc">+</span><span class="fu">theme_minimal</span>()<span class="sc">+</span></span>
+<span id="cb25-50"><a href="appendix.html#cb25-50" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">caption =</span> <span class="st">&quot;Source :Author&quot;</span>)<span class="sc">+</span></span>
+<span id="cb25-51"><a href="appendix.html#cb25-51" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.caption=</span><span class="fu">element_text</span>(<span class="at">h=</span><span class="fl">0.5</span>))</span>
+<span id="cb25-52"><a href="appendix.html#cb25-52" tabindex="-1"></a><span class="do">#######################</span></span>
+<span id="cb25-53"><a href="appendix.html#cb25-53" tabindex="-1"></a>res</span></code></pre></div>
+<p><img src="_main_files/figure-html/Getting%20residuals%20from%20a%20HAR%20model-1.png" width="672" /></p>
+<div class="sourceCode" id="cb26"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb26-1"><a href="appendix.html#cb26-1" tabindex="-1"></a><span class="do">##--------------test for normality in Residuals</span></span>
+<span id="cb26-2"><a href="appendix.html#cb26-2" tabindex="-1"></a>normality_results<span class="ot">&lt;-</span><span class="fu">jarque.bera.test</span>(har_residuals<span class="sc">$</span>residuals)</span>
+<span id="cb26-3"><a href="appendix.html#cb26-3" tabindex="-1"></a>normality_stat<span class="ot">&lt;-</span>normality_results<span class="sc">$</span>statistic</span>
+<span id="cb26-4"><a href="appendix.html#cb26-4" tabindex="-1"></a>normality_pvalue<span class="ot">&lt;-</span>normality_results<span class="sc">$</span>p.value</span>
+<span id="cb26-5"><a href="appendix.html#cb26-5" tabindex="-1"></a></span>
+<span id="cb26-6"><a href="appendix.html#cb26-6" tabindex="-1"></a><span class="do">## </span></span>
+<span id="cb26-7"><a href="appendix.html#cb26-7" tabindex="-1"></a><span class="do">##--------------</span></span>
+<span id="cb26-8"><a href="appendix.html#cb26-8" tabindex="-1"></a></span>
+<span id="cb26-9"><a href="appendix.html#cb26-9" tabindex="-1"></a><span class="do">##-------------</span></span>
+<span id="cb26-10"><a href="appendix.html#cb26-10" tabindex="-1"></a><span class="co"># Ljung-Box test in residuals</span></span>
+<span id="cb26-11"><a href="appendix.html#cb26-11" tabindex="-1"></a>correlation_5_results<span class="ot">&lt;-</span><span class="fu">Box.test</span>(har_residuals<span class="sc">$</span>residuals, <span class="at">lag =</span> <span class="dv">5</span>, <span class="at">type =</span> <span class="st">&quot;Ljung-Box&quot;</span>)</span>
+<span id="cb26-12"><a href="appendix.html#cb26-12" tabindex="-1"></a>cor_5_pvalue<span class="ot">&lt;-</span>correlation_5_results<span class="sc">$</span>p.value</span>
+<span id="cb26-13"><a href="appendix.html#cb26-13" tabindex="-1"></a>cor_5_stat<span class="ot">&lt;-</span>correlation_5_results<span class="sc">$</span>statistic</span>
+<span id="cb26-14"><a href="appendix.html#cb26-14" tabindex="-1"></a></span>
+<span id="cb26-15"><a href="appendix.html#cb26-15" tabindex="-1"></a>correlation_10_results<span class="ot">&lt;-</span><span class="fu">Box.test</span>(har_residuals<span class="sc">$</span>residuals, <span class="at">lag =</span> <span class="dv">10</span>, <span class="at">type =</span> <span class="st">&quot;Ljung-Box&quot;</span>)</span>
+<span id="cb26-16"><a href="appendix.html#cb26-16" tabindex="-1"></a>cor_10_pvalue<span class="ot">&lt;-</span>correlation_10_results<span class="sc">$</span>p.value</span>
+<span id="cb26-17"><a href="appendix.html#cb26-17" tabindex="-1"></a>cor_10_stat<span class="ot">&lt;-</span>correlation_10_results<span class="sc">$</span>statistic</span>
+<span id="cb26-18"><a href="appendix.html#cb26-18" tabindex="-1"></a></span>
+<span id="cb26-19"><a href="appendix.html#cb26-19" tabindex="-1"></a>data_analysis_frame<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb26-20"><a href="appendix.html#cb26-20" tabindex="-1"></a>  <span class="at">Test=</span><span class="fu">c</span>(<span class="st">&quot;Normality&quot;</span>,<span class="st">&quot;Autocorrelation (5)&quot;</span>,<span class="st">&quot;Autocorrelation (10)&quot;</span>),</span>
+<span id="cb26-21"><a href="appendix.html#cb26-21" tabindex="-1"></a>  <span class="at">Statistic=</span><span class="fu">c</span>(normality_stat,cor_5_stat,cor_10_stat),</span>
+<span id="cb26-22"><a href="appendix.html#cb26-22" tabindex="-1"></a>  <span class="at">Pvalue=</span><span class="fu">c</span>(normality_pvalue,cor_5_pvalue,cor_10_pvalue),</span>
+<span id="cb26-23"><a href="appendix.html#cb26-23" tabindex="-1"></a>  <span class="at">conclusions=</span><span class="fu">c</span>(<span class="st">&quot;&lt; 0.05&quot;</span>,<span class="st">&quot;&lt; 0.05&quot;</span>,<span class="st">&quot;&lt; 0.05&quot;</span>)</span>
+<span id="cb26-24"><a href="appendix.html#cb26-24" tabindex="-1"></a>)</span>
+<span id="cb26-25"><a href="appendix.html#cb26-25" tabindex="-1"></a>data_analysis_frame</span></code></pre></div>
+<pre><code>##                   Test  Statistic Pvalue conclusions
+## 1            Normality 285386.714      0      &lt; 0.05
+## 2  Autocorrelation (5)    167.433      0      &lt; 0.05
+## 3 Autocorrelation (10)    286.697      0      &lt; 0.05</code></pre>
+<div class="sourceCode" id="cb28"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb28-1"><a href="appendix.html#cb28-1" tabindex="-1"></a><span class="do">###################################</span></span>
+<span id="cb28-2"><a href="appendix.html#cb28-2" tabindex="-1"></a>garch_coefficients<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-3"><a href="appendix.html#cb28-3" tabindex="-1"></a>  <span class="at">Model=</span><span class="fu">character</span>(<span class="dv">3</span>),</span>
+<span id="cb28-4"><a href="appendix.html#cb28-4" tabindex="-1"></a>  <span class="at">Omega=</span><span class="fu">numeric</span>(<span class="dv">3</span>),</span>
+<span id="cb28-5"><a href="appendix.html#cb28-5" tabindex="-1"></a>  <span class="at">Alpha=</span><span class="fu">numeric</span>(<span class="dv">3</span>),</span>
+<span id="cb28-6"><a href="appendix.html#cb28-6" tabindex="-1"></a>  <span class="at">Beta=</span><span class="fu">numeric</span>(<span class="dv">3</span>),</span>
+<span id="cb28-7"><a href="appendix.html#cb28-7" tabindex="-1"></a>  <span class="at">Gamma=</span><span class="fu">numeric</span>(<span class="dv">3</span>)</span>
+<span id="cb28-8"><a href="appendix.html#cb28-8" tabindex="-1"></a>)</span>
+<span id="cb28-9"><a href="appendix.html#cb28-9" tabindex="-1"></a></span>
+<span id="cb28-10"><a href="appendix.html#cb28-10" tabindex="-1"></a>garch_pvalues<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-11"><a href="appendix.html#cb28-11" tabindex="-1"></a>  <span class="at">Model=</span><span class="fu">character</span>(<span class="dv">3</span>),</span>
+<span id="cb28-12"><a href="appendix.html#cb28-12" tabindex="-1"></a>  <span class="at">Omega=</span><span class="fu">character</span>(<span class="dv">3</span>),</span>
+<span id="cb28-13"><a href="appendix.html#cb28-13" tabindex="-1"></a>  <span class="at">Alpha=</span><span class="fu">character</span>(<span class="dv">3</span>),</span>
+<span id="cb28-14"><a href="appendix.html#cb28-14" tabindex="-1"></a>  <span class="at">Beta=</span><span class="fu">character</span>(<span class="dv">3</span>),</span>
+<span id="cb28-15"><a href="appendix.html#cb28-15" tabindex="-1"></a>  <span class="at">Gamma=</span><span class="fu">character</span>(<span class="dv">3</span>)</span>
+<span id="cb28-16"><a href="appendix.html#cb28-16" tabindex="-1"></a>)</span>
+<span id="cb28-17"><a href="appendix.html#cb28-17" tabindex="-1"></a></span>
+<span id="cb28-18"><a href="appendix.html#cb28-18" tabindex="-1"></a>get_garch_coefficients<span class="ot">&lt;-</span><span class="cf">function</span>(fit,model_name,model_index){</span>
+<span id="cb28-19"><a href="appendix.html#cb28-19" tabindex="-1"></a>  </span>
+<span id="cb28-20"><a href="appendix.html#cb28-20" tabindex="-1"></a>  <span class="co"># function to extract model coefficients</span></span>
+<span id="cb28-21"><a href="appendix.html#cb28-21" tabindex="-1"></a>  </span>
+<span id="cb28-22"><a href="appendix.html#cb28-22" tabindex="-1"></a>  omega  <span class="ot">&lt;-</span> <span class="fu">coef</span>(fit)[<span class="st">&quot;omega&quot;</span>]</span>
+<span id="cb28-23"><a href="appendix.html#cb28-23" tabindex="-1"></a>  alpha1 <span class="ot">&lt;-</span> <span class="fu">coef</span>(fit)[<span class="st">&quot;alpha1&quot;</span>]</span>
+<span id="cb28-24"><a href="appendix.html#cb28-24" tabindex="-1"></a>  beta1  <span class="ot">&lt;-</span> <span class="fu">coef</span>(fit)[<span class="st">&quot;beta1&quot;</span>]</span>
+<span id="cb28-25"><a href="appendix.html#cb28-25" tabindex="-1"></a>  gamma1 <span class="ot">&lt;-</span> <span class="fu">coef</span>(fit)[<span class="st">&quot;gamma1&quot;</span>]   </span>
+<span id="cb28-26"><a href="appendix.html#cb28-26" tabindex="-1"></a>  mu     <span class="ot">&lt;-</span> <span class="fu">coef</span>(fit)[<span class="st">&quot;mu&quot;</span>]</span>
+<span id="cb28-27"><a href="appendix.html#cb28-27" tabindex="-1"></a>  </span>
+<span id="cb28-28"><a href="appendix.html#cb28-28" tabindex="-1"></a></span>
+<span id="cb28-29"><a href="appendix.html#cb28-29" tabindex="-1"></a>  p<span class="ot">&lt;-</span>fit<span class="sc">@</span>fit<span class="sc">$</span>matcoef</span>
+<span id="cb28-30"><a href="appendix.html#cb28-30" tabindex="-1"></a>  </span>
+<span id="cb28-31"><a href="appendix.html#cb28-31" tabindex="-1"></a>  p[, <span class="st">&quot;Pr(&gt;|t|)&quot;</span>] <span class="ot">&lt;-</span> <span class="fu">format.pval</span>(p[, <span class="st">&quot;Pr(&gt;|t|)&quot;</span>], </span>
+<span id="cb28-32"><a href="appendix.html#cb28-32" tabindex="-1"></a>                                          <span class="at">digits =</span> <span class="dv">3</span>, </span>
+<span id="cb28-33"><a href="appendix.html#cb28-33" tabindex="-1"></a>                                          <span class="at">eps =</span> <span class="fl">0.001</span>)</span>
+<span id="cb28-34"><a href="appendix.html#cb28-34" tabindex="-1"></a>  </span>
+<span id="cb28-35"><a href="appendix.html#cb28-35" tabindex="-1"></a>  <span class="cf">if</span>(<span class="fu">nrow</span>(p)<span class="sc">==</span><span class="dv">5</span>){</span>
+<span id="cb28-36"><a href="appendix.html#cb28-36" tabindex="-1"></a>     pvalues<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-37"><a href="appendix.html#cb28-37" tabindex="-1"></a>    <span class="at">Model=</span>model_name,</span>
+<span id="cb28-38"><a href="appendix.html#cb28-38" tabindex="-1"></a>    <span class="at">Omega=</span>p[<span class="dv">2</span>,<span class="dv">4</span>],</span>
+<span id="cb28-39"><a href="appendix.html#cb28-39" tabindex="-1"></a>    <span class="at">Alpha=</span>p[<span class="dv">3</span>,<span class="dv">4</span>],</span>
+<span id="cb28-40"><a href="appendix.html#cb28-40" tabindex="-1"></a>    <span class="at">Beta=</span>p[<span class="dv">4</span>,<span class="dv">4</span>],</span>
+<span id="cb28-41"><a href="appendix.html#cb28-41" tabindex="-1"></a>    <span class="at">Gamma=</span>p[<span class="dv">5</span>,<span class="dv">4</span>]</span>
+<span id="cb28-42"><a href="appendix.html#cb28-42" tabindex="-1"></a>  )</span>
+<span id="cb28-43"><a href="appendix.html#cb28-43" tabindex="-1"></a>    </span>
+<span id="cb28-44"><a href="appendix.html#cb28-44" tabindex="-1"></a>    garch_pvalues[model_index,]<span class="ot">&lt;&lt;-</span>pvalues</span>
+<span id="cb28-45"><a href="appendix.html#cb28-45" tabindex="-1"></a>    </span>
+<span id="cb28-46"><a href="appendix.html#cb28-46" tabindex="-1"></a>   </span>
+<span id="cb28-47"><a href="appendix.html#cb28-47" tabindex="-1"></a>    </span>
+<span id="cb28-48"><a href="appendix.html#cb28-48" tabindex="-1"></a>  }<span class="cf">else</span>{</span>
+<span id="cb28-49"><a href="appendix.html#cb28-49" tabindex="-1"></a>    pvalues<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-50"><a href="appendix.html#cb28-50" tabindex="-1"></a>    <span class="at">Model=</span>model_name,</span>
+<span id="cb28-51"><a href="appendix.html#cb28-51" tabindex="-1"></a>    <span class="at">Omega=</span>p[<span class="dv">2</span>,<span class="dv">4</span>],</span>
+<span id="cb28-52"><a href="appendix.html#cb28-52" tabindex="-1"></a>    <span class="at">Alpha=</span>p[<span class="dv">3</span>,<span class="dv">4</span>],</span>
+<span id="cb28-53"><a href="appendix.html#cb28-53" tabindex="-1"></a>    <span class="at">Beta=</span>p[<span class="dv">4</span>,<span class="dv">4</span>],</span>
+<span id="cb28-54"><a href="appendix.html#cb28-54" tabindex="-1"></a>    <span class="at">Gamma=</span><span class="st">&quot;NULL&quot;</span></span>
+<span id="cb28-55"><a href="appendix.html#cb28-55" tabindex="-1"></a>  )</span>
+<span id="cb28-56"><a href="appendix.html#cb28-56" tabindex="-1"></a>    garch_pvalues[model_index,]<span class="ot">&lt;&lt;-</span>pvalues</span>
+<span id="cb28-57"><a href="appendix.html#cb28-57" tabindex="-1"></a>  }</span>
+<span id="cb28-58"><a href="appendix.html#cb28-58" tabindex="-1"></a>  </span>
+<span id="cb28-59"><a href="appendix.html#cb28-59" tabindex="-1"></a>  </span>
+<span id="cb28-60"><a href="appendix.html#cb28-60" tabindex="-1"></a>  </span>
+<span id="cb28-61"><a href="appendix.html#cb28-61" tabindex="-1"></a>  coefficients<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-62"><a href="appendix.html#cb28-62" tabindex="-1"></a>  <span class="at">Model=</span>model_name,</span>
+<span id="cb28-63"><a href="appendix.html#cb28-63" tabindex="-1"></a>  <span class="at">Omega=</span>omega,</span>
+<span id="cb28-64"><a href="appendix.html#cb28-64" tabindex="-1"></a>  <span class="at">Alpha=</span>alpha1,</span>
+<span id="cb28-65"><a href="appendix.html#cb28-65" tabindex="-1"></a>  <span class="at">Beta=</span>beta1,</span>
+<span id="cb28-66"><a href="appendix.html#cb28-66" tabindex="-1"></a>  <span class="at">Gamma=</span>gamma1</span>
+<span id="cb28-67"><a href="appendix.html#cb28-67" tabindex="-1"></a>  )</span>
+<span id="cb28-68"><a href="appendix.html#cb28-68" tabindex="-1"></a>  <span class="fu">return</span>(coefficients)</span>
+<span id="cb28-69"><a href="appendix.html#cb28-69" tabindex="-1"></a>  </span>
+<span id="cb28-70"><a href="appendix.html#cb28-70" tabindex="-1"></a>}</span>
+<span id="cb28-71"><a href="appendix.html#cb28-71" tabindex="-1"></a><span class="do">###################################</span></span>
+<span id="cb28-72"><a href="appendix.html#cb28-72" tabindex="-1"></a>get_garch_model_fits<span class="ot">&lt;-</span><span class="cf">function</span>(olsResiduals){</span>
+<span id="cb28-73"><a href="appendix.html#cb28-73" tabindex="-1"></a> <span class="co">#this method returns a matrix of conditional variances,</span></span>
+<span id="cb28-74"><a href="appendix.html#cb28-74" tabindex="-1"></a>  <span class="co"># each garch model takes a column of residuals</span></span>
+<span id="cb28-75"><a href="appendix.html#cb28-75" tabindex="-1"></a>  standardized_residuals<span class="ot">&lt;-</span><span class="fu">scale</span>(olsResiduals)</span>
+<span id="cb28-76"><a href="appendix.html#cb28-76" tabindex="-1"></a>  </span>
+<span id="cb28-77"><a href="appendix.html#cb28-77" tabindex="-1"></a> </span>
+<span id="cb28-78"><a href="appendix.html#cb28-78" tabindex="-1"></a>  </span>
+<span id="cb28-79"><a href="appendix.html#cb28-79" tabindex="-1"></a>  sGARCH<span class="ot">&lt;-</span><span class="fu">ugarchfit</span>(</span>
+<span id="cb28-80"><a href="appendix.html#cb28-80" tabindex="-1"></a>    <span class="at">spec=</span><span class="fu">ugarchspec</span>(</span>
+<span id="cb28-81"><a href="appendix.html#cb28-81" tabindex="-1"></a>      <span class="at">variance.model =</span> <span class="fu">list</span>(<span class="at">model=</span><span class="st">&quot;sGARCH&quot;</span>,<span class="at">garchOrder=</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>)),</span>
+<span id="cb28-82"><a href="appendix.html#cb28-82" tabindex="-1"></a>      <span class="at">mean.model =</span> <span class="fu">list</span>(<span class="at">armaOrder=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">0</span>)),</span>
+<span id="cb28-83"><a href="appendix.html#cb28-83" tabindex="-1"></a>      <span class="at">distribution.model =</span> <span class="st">&quot;norm&quot;</span></span>
+<span id="cb28-84"><a href="appendix.html#cb28-84" tabindex="-1"></a>    ),</span>
+<span id="cb28-85"><a href="appendix.html#cb28-85" tabindex="-1"></a>    <span class="at">data=</span>standardized_residuals,</span>
+<span id="cb28-86"><a href="appendix.html#cb28-86" tabindex="-1"></a>    <span class="at">solver =</span> <span class="st">&quot;hybrid&quot;</span></span>
+<span id="cb28-87"><a href="appendix.html#cb28-87" tabindex="-1"></a>  )</span>
+<span id="cb28-88"><a href="appendix.html#cb28-88" tabindex="-1"></a></span>
+<span id="cb28-89"><a href="appendix.html#cb28-89" tabindex="-1"></a>  garch_coefficients<span class="ot">&lt;-</span><span class="fu">rbind</span>( garch_coefficients[<span class="dv">1</span>,]<span class="ot">&lt;&lt;-</span><span class="fu">get_garch_coefficients</span>(sGARCH,<span class="st">&quot;sGARCH&quot;</span>,<span class="dv">1</span>))</span>
+<span id="cb28-90"><a href="appendix.html#cb28-90" tabindex="-1"></a>  </span>
+<span id="cb28-91"><a href="appendix.html#cb28-91" tabindex="-1"></a>  GJR_GARCH<span class="ot">&lt;-</span><span class="fu">ugarchfit</span>(</span>
+<span id="cb28-92"><a href="appendix.html#cb28-92" tabindex="-1"></a>    <span class="at">spec=</span><span class="fu">ugarchspec</span>(</span>
+<span id="cb28-93"><a href="appendix.html#cb28-93" tabindex="-1"></a>      <span class="at">variance.model =</span> <span class="fu">list</span>(<span class="at">model=</span><span class="st">&quot;gjrGARCH&quot;</span>,<span class="at">garchOrder=</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>)),</span>
+<span id="cb28-94"><a href="appendix.html#cb28-94" tabindex="-1"></a>      <span class="at">mean.model =</span> <span class="fu">list</span>(<span class="at">armaOrder=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">0</span>)),</span>
+<span id="cb28-95"><a href="appendix.html#cb28-95" tabindex="-1"></a>      <span class="at">distribution.model =</span> <span class="st">&quot;norm&quot;</span></span>
+<span id="cb28-96"><a href="appendix.html#cb28-96" tabindex="-1"></a>    ),</span>
+<span id="cb28-97"><a href="appendix.html#cb28-97" tabindex="-1"></a>    <span class="at">data=</span>standardized_residuals,</span>
+<span id="cb28-98"><a href="appendix.html#cb28-98" tabindex="-1"></a>    <span class="at">solver =</span> <span class="st">&quot;hybrid&quot;</span></span>
+<span id="cb28-99"><a href="appendix.html#cb28-99" tabindex="-1"></a>  )</span>
+<span id="cb28-100"><a href="appendix.html#cb28-100" tabindex="-1"></a>  </span>
+<span id="cb28-101"><a href="appendix.html#cb28-101" tabindex="-1"></a>   garch_coefficients[<span class="dv">2</span>,]<span class="ot">&lt;&lt;-</span><span class="fu">get_garch_coefficients</span>(GJR_GARCH,<span class="st">&quot;GJR-GARCH&quot;</span>,<span class="dv">2</span>)</span>
+<span id="cb28-102"><a href="appendix.html#cb28-102" tabindex="-1"></a>   </span>
+<span id="cb28-103"><a href="appendix.html#cb28-103" tabindex="-1"></a>  AVGARCH<span class="ot">&lt;-</span><span class="fu">ugarchfit</span>(</span>
+<span id="cb28-104"><a href="appendix.html#cb28-104" tabindex="-1"></a>    <span class="at">spec=</span><span class="fu">ugarchspec</span>(</span>
+<span id="cb28-105"><a href="appendix.html#cb28-105" tabindex="-1"></a>      <span class="at">variance.model =</span> <span class="fu">list</span>(<span class="at">model=</span><span class="st">&quot;fGARCH&quot;</span>,<span class="at">garchOrder=</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>),<span class="at">submodel=</span><span class="st">&quot;AVGARCH&quot;</span>),</span>
+<span id="cb28-106"><a href="appendix.html#cb28-106" tabindex="-1"></a>      </span>
+<span id="cb28-107"><a href="appendix.html#cb28-107" tabindex="-1"></a>      <span class="at">mean.model =</span> <span class="fu">list</span>(<span class="at">armaOrder=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">0</span>)),</span>
+<span id="cb28-108"><a href="appendix.html#cb28-108" tabindex="-1"></a>      <span class="at">distribution.model =</span> <span class="st">&quot;norm&quot;</span></span>
+<span id="cb28-109"><a href="appendix.html#cb28-109" tabindex="-1"></a>    ),</span>
+<span id="cb28-110"><a href="appendix.html#cb28-110" tabindex="-1"></a>    <span class="at">data=</span>standardized_residuals,</span>
+<span id="cb28-111"><a href="appendix.html#cb28-111" tabindex="-1"></a>    <span class="at">solver =</span> <span class="st">&quot;hybrid&quot;</span></span>
+<span id="cb28-112"><a href="appendix.html#cb28-112" tabindex="-1"></a>  )</span>
+<span id="cb28-113"><a href="appendix.html#cb28-113" tabindex="-1"></a>  </span>
+<span id="cb28-114"><a href="appendix.html#cb28-114" tabindex="-1"></a>   garch_coefficients[<span class="dv">3</span>,]<span class="ot">&lt;&lt;-</span><span class="fu">get_garch_coefficients</span>(AVGARCH,<span class="st">&quot;AVGARCH&quot;</span>,<span class="dv">3</span>)</span>
+<span id="cb28-115"><a href="appendix.html#cb28-115" tabindex="-1"></a>  </span>
+<span id="cb28-116"><a href="appendix.html#cb28-116" tabindex="-1"></a>  avgarch_vars<span class="ot">&lt;-</span><span class="fu">sigma</span>(AVGARCH)<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb28-117"><a href="appendix.html#cb28-117" tabindex="-1"></a>  </span>
+<span id="cb28-118"><a href="appendix.html#cb28-118" tabindex="-1"></a>  GJR_GARCH_vars<span class="ot">&lt;-</span><span class="fu">sigma</span>(GJR_GARCH)<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb28-119"><a href="appendix.html#cb28-119" tabindex="-1"></a>  </span>
+<span id="cb28-120"><a href="appendix.html#cb28-120" tabindex="-1"></a>  sGARCH_vars<span class="ot">&lt;-</span><span class="fu">sigma</span>(sGARCH)<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb28-121"><a href="appendix.html#cb28-121" tabindex="-1"></a>  </span>
+<span id="cb28-122"><a href="appendix.html#cb28-122" tabindex="-1"></a>  </span>
+<span id="cb28-123"><a href="appendix.html#cb28-123" tabindex="-1"></a>  all_data<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb28-124"><a href="appendix.html#cb28-124" tabindex="-1"></a>    <span class="at">Weight_sGARCH=</span>sGARCH_vars,</span>
+<span id="cb28-125"><a href="appendix.html#cb28-125" tabindex="-1"></a>    <span class="at">Weight_GJR_GARCH=</span>GJR_GARCH_vars,</span>
+<span id="cb28-126"><a href="appendix.html#cb28-126" tabindex="-1"></a>    <span class="at">Weight_AVGARCH=</span>avgarch_vars</span>
+<span id="cb28-127"><a href="appendix.html#cb28-127" tabindex="-1"></a>   </span>
+<span id="cb28-128"><a href="appendix.html#cb28-128" tabindex="-1"></a>  ) </span>
+<span id="cb28-129"><a href="appendix.html#cb28-129" tabindex="-1"></a>  <span class="fu">return</span>(all_data)</span>
+<span id="cb28-130"><a href="appendix.html#cb28-130" tabindex="-1"></a>}</span>
+<span id="cb28-131"><a href="appendix.html#cb28-131" tabindex="-1"></a><span class="do">##############################</span></span>
+<span id="cb28-132"><a href="appendix.html#cb28-132" tabindex="-1"></a></span>
+<span id="cb28-133"><a href="appendix.html#cb28-133" tabindex="-1"></a><span class="do">#############################</span></span>
+<span id="cb28-134"><a href="appendix.html#cb28-134" tabindex="-1"></a></span>
+<span id="cb28-135"><a href="appendix.html#cb28-135" tabindex="-1"></a><span class="fu">row.names</span>(garch_coefficients)<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>)</span>
+<span id="cb28-136"><a href="appendix.html#cb28-136" tabindex="-1"></a>garch_weights<span class="ot">&lt;-</span><span class="fu">get_garch_model_fits</span>(har_residuals<span class="sc">$</span>residuals)</span>
+<span id="cb28-137"><a href="appendix.html#cb28-137" tabindex="-1"></a></span>
+<span id="cb28-138"><a href="appendix.html#cb28-138" tabindex="-1"></a></span>
+<span id="cb28-139"><a href="appendix.html#cb28-139" tabindex="-1"></a></span>
+<span id="cb28-140"><a href="appendix.html#cb28-140" tabindex="-1"></a>garch_coefficients </span></code></pre></div>
+<pre><code>##       Model      Omega     Alpha     Beta      Gamma
+## 1    sGARCH 0.00100929 0.0515314 0.900696         NA
+## 2 GJR-GARCH 0.00145666 0.0753436 0.919545 -0.0171508
+## 3   AVGARCH 0.00108854 0.0877111 0.928019         NA</code></pre>
+<div class="sourceCode" id="cb30"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb30-1"><a href="appendix.html#cb30-1" tabindex="-1"></a><span class="co"># converting all garch forecasts to 1/sig^2</span></span>
+<span id="cb30-2"><a href="appendix.html#cb30-2" tabindex="-1"></a></span>
+<span id="cb30-3"><a href="appendix.html#cb30-3" tabindex="-1"></a>garch_weights<span class="ot">&lt;-</span>garch_weights <span class="sc">%&gt;%</span> </span>
+<span id="cb30-4"><a href="appendix.html#cb30-4" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb30-5"><a href="appendix.html#cb30-5" tabindex="-1"></a>    <span class="at">Weight_sGARCH=</span><span class="dv">1</span><span class="sc">/</span>Weight_sGARCH,</span>
+<span id="cb30-6"><a href="appendix.html#cb30-6" tabindex="-1"></a>    <span class="at">Weight_GJR_GARCH=</span><span class="dv">1</span><span class="sc">/</span>Weight_GJR_GARCH,</span>
+<span id="cb30-7"><a href="appendix.html#cb30-7" tabindex="-1"></a>    <span class="at">Weight_AVGARCH=</span><span class="dv">1</span><span class="sc">/</span>Weight_AVGARCH</span>
+<span id="cb30-8"><a href="appendix.html#cb30-8" tabindex="-1"></a>  )</span>
+<span id="cb30-9"><a href="appendix.html#cb30-9" tabindex="-1"></a></span>
+<span id="cb30-10"><a href="appendix.html#cb30-10" tabindex="-1"></a>garch_weights <span class="sc">%&gt;%</span> </span>
+<span id="cb30-11"><a href="appendix.html#cb30-11" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb30-12"><a href="appendix.html#cb30-12" tabindex="-1"></a>    <span class="fu">across</span>(<span class="fu">everything</span>(),<span class="sc">~</span><span class="fu">mean</span>(.))</span>
+<span id="cb30-13"><a href="appendix.html#cb30-13" tabindex="-1"></a>  )</span></code></pre></div>
+<pre><code>##   Weight_sGARCH Weight_GJR_GARCH Weight_AVGARCH
+## 1       10.0738          5.95002        4.29262</code></pre>
+<div class="sourceCode" id="cb32"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb32-1"><a href="appendix.html#cb32-1" tabindex="-1"></a><span class="co"># since we used first 1000 observations for training, we dont have forecsats for them, remove them</span></span>
+<span id="cb32-2"><a href="appendix.html#cb32-2" tabindex="-1"></a></span>
+<span id="cb32-3"><a href="appendix.html#cb32-3" tabindex="-1"></a>final_rv_data_2<span class="ot">&lt;-</span>final_rv_data[<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">1000</span>),]</span>
+<span id="cb32-4"><a href="appendix.html#cb32-4" tabindex="-1"></a>data<span class="ot">&lt;-</span><span class="fu">cbind</span>(</span>
+<span id="cb32-5"><a href="appendix.html#cb32-5" tabindex="-1"></a>  <span class="at">date=</span>final_rv_data_2<span class="sc">$</span>clean_date,</span>
+<span id="cb32-6"><a href="appendix.html#cb32-6" tabindex="-1"></a>  garch_weights,</span>
+<span id="cb32-7"><a href="appendix.html#cb32-7" tabindex="-1"></a>  <span class="at">DayRV=</span>final_rv_data_2<span class="sc">$</span>rv5,</span>
+<span id="cb32-8"><a href="appendix.html#cb32-8" tabindex="-1"></a>  <span class="at">DayRV_t_1=</span>final_rv_data_2<span class="sc">$</span>RVd,</span>
+<span id="cb32-9"><a href="appendix.html#cb32-9" tabindex="-1"></a>  <span class="at">WeekRV=</span>final_rv_data_2<span class="sc">$</span>RVw,</span>
+<span id="cb32-10"><a href="appendix.html#cb32-10" tabindex="-1"></a>  <span class="at">MonthRV=</span>final_rv_data_2<span class="sc">$</span>RVm</span>
+<span id="cb32-11"><a href="appendix.html#cb32-11" tabindex="-1"></a>  )</span>
+<span id="cb32-12"><a href="appendix.html#cb32-12" tabindex="-1"></a></span>
+<span id="cb32-13"><a href="appendix.html#cb32-13" tabindex="-1"></a></span>
+<span id="cb32-14"><a href="appendix.html#cb32-14" tabindex="-1"></a><span class="fu">glimpse</span>(data)</span></code></pre></div>
+<pre><code>## Rows: 2,260
+## Columns: 8
+## $ date             &lt;dttm&gt; 2007-05-20 23:00:00, 2007-05-21 23:00:00, 2007-05-22…
+## $ Weight_sGARCH    &lt;dbl&gt; 1.00044, 1.09879, 1.21206, 1.34366, 1.48258, 1.62746,…
+## $ Weight_GJR_GARCH &lt;dbl&gt; 1.00044, 1.07468, 1.16012, 1.25911, 1.35797, 1.45922,…
+## $ Weight_AVGARCH   &lt;dbl&gt; 3.93557, 3.83730, 3.82941, 3.99507, 4.40873, 4.33988,…
+## $ DayRV            &lt;dbl&gt; 1.47223e-05, 1.91419e-05, 3.06145e-05, 5.35174e-05, 3…
+## $ DayRV_t_1        &lt;dbl&gt; 2.09594e-05, 1.47223e-05, 1.91419e-05, 3.06145e-05, 5…
+## $ WeekRV           &lt;dbl&gt; 0.002083739, 0.002231585, 0.002135798, -0.000920133, …
+## $ MonthRV          &lt;dbl&gt; 1.50729e-03, 1.52734e-03, 1.06092e-03, 7.35036e-04, 9…</code></pre>
+<div class="sourceCode" id="cb34"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb34-1"><a href="appendix.html#cb34-1" tabindex="-1"></a><span class="do">## place holders for predictions</span></span>
+<span id="cb34-2"><a href="appendix.html#cb34-2" tabindex="-1"></a>all_predictions<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-3"><a href="appendix.html#cb34-3" tabindex="-1"></a>  <span class="at">Har_no_weights=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-4"><a href="appendix.html#cb34-4" tabindex="-1"></a>  <span class="at">Har_sGARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-5"><a href="appendix.html#cb34-5" tabindex="-1"></a>  <span class="at">Har_GJR_GARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-6"><a href="appendix.html#cb34-6" tabindex="-1"></a>  <span class="at">Har_AVGARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-7"><a href="appendix.html#cb34-7" tabindex="-1"></a>  <span class="at">p_val_Har=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-8"><a href="appendix.html#cb34-8" tabindex="-1"></a>  <span class="at">p_val_Har_sGARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-9"><a href="appendix.html#cb34-9" tabindex="-1"></a>  <span class="at">p_val_Har_beta_t_e_GARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data)),</span>
+<span id="cb34-10"><a href="appendix.html#cb34-10" tabindex="-1"></a>  <span class="at">p_val_Har_AVGARCH=</span><span class="fu">numeric</span>(<span class="fu">nrow</span>(data))</span>
+<span id="cb34-11"><a href="appendix.html#cb34-11" tabindex="-1"></a>  </span>
+<span id="cb34-12"><a href="appendix.html#cb34-12" tabindex="-1"></a>)</span>
+<span id="cb34-13"><a href="appendix.html#cb34-13" tabindex="-1"></a><span class="do">##</span></span>
+<span id="cb34-14"><a href="appendix.html#cb34-14" tabindex="-1"></a><span class="do">##_function to extract parameters from the first split</span></span>
+<span id="cb34-15"><a href="appendix.html#cb34-15" tabindex="-1"></a></span>
+<span id="cb34-16"><a href="appendix.html#cb34-16" tabindex="-1"></a>har_coeffs<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-17"><a href="appendix.html#cb34-17" tabindex="-1"></a>  <span class="at">Model=</span><span class="fu">character</span>(<span class="dv">4</span>),</span>
+<span id="cb34-18"><a href="appendix.html#cb34-18" tabindex="-1"></a>  <span class="at">Intercept=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-19"><a href="appendix.html#cb34-19" tabindex="-1"></a>  <span class="at">Day=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-20"><a href="appendix.html#cb34-20" tabindex="-1"></a>  <span class="at">Week=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-21"><a href="appendix.html#cb34-21" tabindex="-1"></a>  <span class="at">Month=</span><span class="fu">numeric</span>(<span class="dv">4</span>)</span>
+<span id="cb34-22"><a href="appendix.html#cb34-22" tabindex="-1"></a>)</span>
+<span id="cb34-23"><a href="appendix.html#cb34-23" tabindex="-1"></a></span>
+<span id="cb34-24"><a href="appendix.html#cb34-24" tabindex="-1"></a>har_pvalues<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-25"><a href="appendix.html#cb34-25" tabindex="-1"></a>   <span class="at">Model=</span><span class="fu">character</span>(<span class="dv">4</span>),</span>
+<span id="cb34-26"><a href="appendix.html#cb34-26" tabindex="-1"></a>  <span class="at">Intercept=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-27"><a href="appendix.html#cb34-27" tabindex="-1"></a>  <span class="at">Day=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-28"><a href="appendix.html#cb34-28" tabindex="-1"></a>  <span class="at">Week=</span><span class="fu">numeric</span>(<span class="dv">4</span>),</span>
+<span id="cb34-29"><a href="appendix.html#cb34-29" tabindex="-1"></a>  <span class="at">Month=</span><span class="fu">numeric</span>(<span class="dv">4</span>)</span>
+<span id="cb34-30"><a href="appendix.html#cb34-30" tabindex="-1"></a>)</span>
+<span id="cb34-31"><a href="appendix.html#cb34-31" tabindex="-1"></a></span>
+<span id="cb34-32"><a href="appendix.html#cb34-32" tabindex="-1"></a>get_har_coeffs<span class="ot">&lt;-</span><span class="cf">function</span>(model,model_name){</span>
+<span id="cb34-33"><a href="appendix.html#cb34-33" tabindex="-1"></a>  </span>
+<span id="cb34-34"><a href="appendix.html#cb34-34" tabindex="-1"></a>  </span>
+<span id="cb34-35"><a href="appendix.html#cb34-35" tabindex="-1"></a>  coeffs<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-36"><a href="appendix.html#cb34-36" tabindex="-1"></a>  <span class="at">Model=</span>model_name,</span>
+<span id="cb34-37"><a href="appendix.html#cb34-37" tabindex="-1"></a>  <span class="at">Intercept=</span><span class="fu">coef</span>(model)[<span class="dv">1</span>],</span>
+<span id="cb34-38"><a href="appendix.html#cb34-38" tabindex="-1"></a>  <span class="at">Day=</span><span class="fu">coef</span>(model)[<span class="dv">2</span>],</span>
+<span id="cb34-39"><a href="appendix.html#cb34-39" tabindex="-1"></a>  <span class="at">Week=</span><span class="fu">coef</span>(model)[<span class="dv">3</span>],</span>
+<span id="cb34-40"><a href="appendix.html#cb34-40" tabindex="-1"></a>  <span class="at">Month=</span><span class="fu">coef</span>(model)[<span class="dv">4</span>])</span>
+<span id="cb34-41"><a href="appendix.html#cb34-41" tabindex="-1"></a>  </span>
+<span id="cb34-42"><a href="appendix.html#cb34-42" tabindex="-1"></a>    </span>
+<span id="cb34-43"><a href="appendix.html#cb34-43" tabindex="-1"></a>     </span>
+<span id="cb34-44"><a href="appendix.html#cb34-44" tabindex="-1"></a>  pvalues<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-45"><a href="appendix.html#cb34-45" tabindex="-1"></a>   <span class="at">Model=</span>model_name,</span>
+<span id="cb34-46"><a href="appendix.html#cb34-46" tabindex="-1"></a>  <span class="at">Intercept=</span><span class="fu">summary</span>(model)<span class="sc">$</span>coefficients[<span class="dv">1</span>,<span class="dv">4</span>],</span>
+<span id="cb34-47"><a href="appendix.html#cb34-47" tabindex="-1"></a>  <span class="at">Day=</span><span class="fu">summary</span>(model)<span class="sc">$</span>coefficients[<span class="dv">2</span>,<span class="dv">4</span>],</span>
+<span id="cb34-48"><a href="appendix.html#cb34-48" tabindex="-1"></a>  <span class="at">Week=</span><span class="fu">summary</span>(model)<span class="sc">$</span>coefficients[<span class="dv">3</span>,<span class="dv">4</span>],</span>
+<span id="cb34-49"><a href="appendix.html#cb34-49" tabindex="-1"></a>  <span class="at">Month=</span><span class="fu">summary</span>(model)<span class="sc">$</span>coefficients[<span class="dv">4</span>,<span class="dv">4</span>]</span>
+<span id="cb34-50"><a href="appendix.html#cb34-50" tabindex="-1"></a>)</span>
+<span id="cb34-51"><a href="appendix.html#cb34-51" tabindex="-1"></a>  </span>
+<span id="cb34-52"><a href="appendix.html#cb34-52" tabindex="-1"></a> results<span class="ot">&lt;-</span><span class="fu">list</span>(<span class="at">coeffs=</span>coeffs,<span class="at">pvalues=</span>pvalues)</span>
+<span id="cb34-53"><a href="appendix.html#cb34-53" tabindex="-1"></a>  </span>
+<span id="cb34-54"><a href="appendix.html#cb34-54" tabindex="-1"></a></span>
+<span id="cb34-55"><a href="appendix.html#cb34-55" tabindex="-1"></a>  <span class="fu">return</span>(results)</span>
+<span id="cb34-56"><a href="appendix.html#cb34-56" tabindex="-1"></a></span>
+<span id="cb34-57"><a href="appendix.html#cb34-57" tabindex="-1"></a>}</span>
+<span id="cb34-58"><a href="appendix.html#cb34-58" tabindex="-1"></a></span>
+<span id="cb34-59"><a href="appendix.html#cb34-59" tabindex="-1"></a></span>
+<span id="cb34-60"><a href="appendix.html#cb34-60" tabindex="-1"></a></span>
+<span id="cb34-61"><a href="appendix.html#cb34-61" tabindex="-1"></a>fit_models_for_coeffs<span class="ot">&lt;-</span><span class="cf">function</span>(current_window){</span>
+<span id="cb34-62"><a href="appendix.html#cb34-62" tabindex="-1"></a>  </span>
+<span id="cb34-63"><a href="appendix.html#cb34-63" tabindex="-1"></a>  <span class="co"># extracts coefficients and their pvalues from the current window</span></span>
+<span id="cb34-64"><a href="appendix.html#cb34-64" tabindex="-1"></a>  training<span class="ot">&lt;-</span><span class="fu">analysis</span>(current_window)</span>
+<span id="cb34-65"><a href="appendix.html#cb34-65" tabindex="-1"></a>  testing<span class="ot">&lt;-</span><span class="fu">assessment</span>(current_window)</span>
+<span id="cb34-66"><a href="appendix.html#cb34-66" tabindex="-1"></a>  </span>
+<span id="cb34-67"><a href="appendix.html#cb34-67" tabindex="-1"></a>  har_model<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training)</span>
+<span id="cb34-68"><a href="appendix.html#cb34-68" tabindex="-1"></a>  </span>
+<span id="cb34-69"><a href="appendix.html#cb34-69" tabindex="-1"></a>  results_har<span class="ot">&lt;-</span><span class="fu">get_har_coeffs</span>(har_model,<span class="st">&quot;HAR&quot;</span>)</span>
+<span id="cb34-70"><a href="appendix.html#cb34-70" tabindex="-1"></a>  </span>
+<span id="cb34-71"><a href="appendix.html#cb34-71" tabindex="-1"></a>  har_coeffs[<span class="dv">1</span>,]<span class="ot">&lt;&lt;-</span>results_har<span class="sc">$</span>coeffs</span>
+<span id="cb34-72"><a href="appendix.html#cb34-72" tabindex="-1"></a>  har_pvalues[<span class="dv">1</span>,]<span class="ot">&lt;&lt;-</span>results_har<span class="sc">$</span>pvalues</span>
+<span id="cb34-73"><a href="appendix.html#cb34-73" tabindex="-1"></a>  </span>
+<span id="cb34-74"><a href="appendix.html#cb34-74" tabindex="-1"></a>    </span>
+<span id="cb34-75"><a href="appendix.html#cb34-75" tabindex="-1"></a>  har_garch<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_sGARCH)</span>
+<span id="cb34-76"><a href="appendix.html#cb34-76" tabindex="-1"></a>  </span>
+<span id="cb34-77"><a href="appendix.html#cb34-77" tabindex="-1"></a>  results_har_garch<span class="ot">&lt;-</span><span class="fu">get_har_coeffs</span>(har_garch,<span class="st">&quot;HAR with GARCH weights&quot;</span>)</span>
+<span id="cb34-78"><a href="appendix.html#cb34-78" tabindex="-1"></a>  har_coeffs[<span class="dv">2</span>,]<span class="ot">&lt;&lt;-</span>results_har_garch<span class="sc">$</span>coeffs</span>
+<span id="cb34-79"><a href="appendix.html#cb34-79" tabindex="-1"></a>  har_pvalues[<span class="dv">2</span>,]<span class="ot">&lt;&lt;-</span>results_har_garch<span class="sc">$</span>pvalues</span>
+<span id="cb34-80"><a href="appendix.html#cb34-80" tabindex="-1"></a>  </span>
+<span id="cb34-81"><a href="appendix.html#cb34-81" tabindex="-1"></a>  </span>
+<span id="cb34-82"><a href="appendix.html#cb34-82" tabindex="-1"></a>  </span>
+<span id="cb34-83"><a href="appendix.html#cb34-83" tabindex="-1"></a>  har_GJR_GARCH<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_GJR_GARCH)</span>
+<span id="cb34-84"><a href="appendix.html#cb34-84" tabindex="-1"></a>  </span>
+<span id="cb34-85"><a href="appendix.html#cb34-85" tabindex="-1"></a>  results_gjr_garch<span class="ot">&lt;-</span><span class="fu">get_har_coeffs</span>(har_GJR_GARCH,<span class="st">&quot;HAR with GJR-GARCH weights&quot;</span>)</span>
+<span id="cb34-86"><a href="appendix.html#cb34-86" tabindex="-1"></a>  har_coeffs[<span class="dv">3</span>,]<span class="ot">&lt;&lt;-</span>results_gjr_garch<span class="sc">$</span>coeffs</span>
+<span id="cb34-87"><a href="appendix.html#cb34-87" tabindex="-1"></a>  har_pvalues[<span class="dv">3</span>,]<span class="ot">&lt;&lt;-</span>results_gjr_garch<span class="sc">$</span>pvalues</span>
+<span id="cb34-88"><a href="appendix.html#cb34-88" tabindex="-1"></a>  </span>
+<span id="cb34-89"><a href="appendix.html#cb34-89" tabindex="-1"></a> </span>
+<span id="cb34-90"><a href="appendix.html#cb34-90" tabindex="-1"></a>  </span>
+<span id="cb34-91"><a href="appendix.html#cb34-91" tabindex="-1"></a>  har_AVGARCH<span class="ot">=</span><span class="fu">lm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_AVGARCH)</span>
+<span id="cb34-92"><a href="appendix.html#cb34-92" tabindex="-1"></a>  </span>
+<span id="cb34-93"><a href="appendix.html#cb34-93" tabindex="-1"></a>  results_av_garch<span class="ot">&lt;-</span><span class="fu">get_har_coeffs</span>(har_AVGARCH,<span class="st">&quot;HAR with AVGARCH weights&quot;</span>)</span>
+<span id="cb34-94"><a href="appendix.html#cb34-94" tabindex="-1"></a>  har_coeffs[<span class="dv">4</span>,]<span class="ot">&lt;&lt;-</span>results_av_garch<span class="sc">$</span>coeffs</span>
+<span id="cb34-95"><a href="appendix.html#cb34-95" tabindex="-1"></a>  har_pvalues[<span class="dv">4</span>,]<span class="ot">&lt;&lt;-</span>results_av_garch<span class="sc">$</span>pvalues</span>
+<span id="cb34-96"><a href="appendix.html#cb34-96" tabindex="-1"></a>  </span>
+<span id="cb34-97"><a href="appendix.html#cb34-97" tabindex="-1"></a>  </span>
+<span id="cb34-98"><a href="appendix.html#cb34-98" tabindex="-1"></a>  </span>
+<span id="cb34-99"><a href="appendix.html#cb34-99" tabindex="-1"></a>  </span>
+<span id="cb34-100"><a href="appendix.html#cb34-100" tabindex="-1"></a></span>
+<span id="cb34-101"><a href="appendix.html#cb34-101" tabindex="-1"></a> </span>
+<span id="cb34-102"><a href="appendix.html#cb34-102" tabindex="-1"></a>  </span>
+<span id="cb34-103"><a href="appendix.html#cb34-103" tabindex="-1"></a>}</span>
+<span id="cb34-104"><a href="appendix.html#cb34-104" tabindex="-1"></a></span>
+<span id="cb34-105"><a href="appendix.html#cb34-105" tabindex="-1"></a><span class="do">##</span></span>
+<span id="cb34-106"><a href="appendix.html#cb34-106" tabindex="-1"></a></span>
+<span id="cb34-107"><a href="appendix.html#cb34-107" tabindex="-1"></a>predict_all_har_models<span class="ot">&lt;-</span><span class="cf">function</span>(data,window_size){</span>
+<span id="cb34-108"><a href="appendix.html#cb34-108" tabindex="-1"></a></span>
+<span id="cb34-109"><a href="appendix.html#cb34-109" tabindex="-1"></a>  the_splits<span class="ot">&lt;-</span><span class="fu">rolling_origin</span>(data,<span class="at">initial=</span>window_size,<span class="at">assess =</span> <span class="dv">1</span>,<span class="at">cumulative =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb34-110"><a href="appendix.html#cb34-110" tabindex="-1"></a>  </span>
+<span id="cb34-111"><a href="appendix.html#cb34-111" tabindex="-1"></a>  first_window<span class="ot">&lt;-</span>the_splits<span class="sc">$</span>splits[[<span class="dv">1</span>]]</span>
+<span id="cb34-112"><a href="appendix.html#cb34-112" tabindex="-1"></a>  </span>
+<span id="cb34-113"><a href="appendix.html#cb34-113" tabindex="-1"></a>  <span class="fu">fit_models_for_coeffs</span>(first_window)</span>
+<span id="cb34-114"><a href="appendix.html#cb34-114" tabindex="-1"></a>  </span>
+<span id="cb34-115"><a href="appendix.html#cb34-115" tabindex="-1"></a></span>
+<span id="cb34-116"><a href="appendix.html#cb34-116" tabindex="-1"></a>  </span>
+<span id="cb34-117"><a href="appendix.html#cb34-117" tabindex="-1"></a>  </span>
+<span id="cb34-118"><a href="appendix.html#cb34-118" tabindex="-1"></a>  <span class="co"># from each split, return one day ahead forecast and residual</span></span>
+<span id="cb34-119"><a href="appendix.html#cb34-119" tabindex="-1"></a>  out_put<span class="ot">&lt;-</span><span class="fu">map_df</span>(the_splits<span class="sc">$</span>splits,<span class="cf">function</span>(split){</span>
+<span id="cb34-120"><a href="appendix.html#cb34-120" tabindex="-1"></a>    training<span class="ot">&lt;-</span><span class="fu">analysis</span>(split)</span>
+<span id="cb34-121"><a href="appendix.html#cb34-121" tabindex="-1"></a>    testing<span class="ot">&lt;-</span><span class="fu">assessment</span>(split)</span>
+<span id="cb34-122"><a href="appendix.html#cb34-122" tabindex="-1"></a>    </span>
+<span id="cb34-123"><a href="appendix.html#cb34-123" tabindex="-1"></a>  har_model<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training)</span>
+<span id="cb34-124"><a href="appendix.html#cb34-124" tabindex="-1"></a>     </span>
+<span id="cb34-125"><a href="appendix.html#cb34-125" tabindex="-1"></a>  har_garch<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_sGARCH)</span>
+<span id="cb34-126"><a href="appendix.html#cb34-126" tabindex="-1"></a>  </span>
+<span id="cb34-127"><a href="appendix.html#cb34-127" tabindex="-1"></a>  har_GJR_GARCH<span class="ot">=</span><span class="fu">glm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_GJR_GARCH)</span>
+<span id="cb34-128"><a href="appendix.html#cb34-128" tabindex="-1"></a>  </span>
+<span id="cb34-129"><a href="appendix.html#cb34-129" tabindex="-1"></a>  har_AVGARCH<span class="ot">=</span><span class="fu">lm</span>(DayRV<span class="sc">~</span>DayRV_t_1<span class="sc">+</span>WeekRV<span class="sc">+</span>MonthRV,<span class="at">data=</span>training,<span class="at">weights =</span> Weight_AVGARCH)</span>
+<span id="cb34-130"><a href="appendix.html#cb34-130" tabindex="-1"></a>  </span>
+<span id="cb34-131"><a href="appendix.html#cb34-131" tabindex="-1"></a>  </span>
+<span id="cb34-132"><a href="appendix.html#cb34-132" tabindex="-1"></a> </span>
+<span id="cb34-133"><a href="appendix.html#cb34-133" tabindex="-1"></a></span>
+<span id="cb34-134"><a href="appendix.html#cb34-134" tabindex="-1"></a>  preds<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb34-135"><a href="appendix.html#cb34-135" tabindex="-1"></a>    <span class="at">Har_no_weights=</span><span class="fu">predict</span>(har_model,<span class="at">newdata =</span> testing),</span>
+<span id="cb34-136"><a href="appendix.html#cb34-136" tabindex="-1"></a>    </span>
+<span id="cb34-137"><a href="appendix.html#cb34-137" tabindex="-1"></a>    <span class="at">Har_sGARCH=</span><span class="fu">predict</span>(har_garch,<span class="at">newdata =</span> testing),</span>
+<span id="cb34-138"><a href="appendix.html#cb34-138" tabindex="-1"></a>    </span>
+<span id="cb34-139"><a href="appendix.html#cb34-139" tabindex="-1"></a>    <span class="at">har_GJR_GARCH=</span><span class="fu">predict</span>(har_GJR_GARCH,<span class="at">newdata =</span> testing),</span>
+<span id="cb34-140"><a href="appendix.html#cb34-140" tabindex="-1"></a>    </span>
+<span id="cb34-141"><a href="appendix.html#cb34-141" tabindex="-1"></a>    <span class="at">Har_AVGARCH=</span><span class="fu">predict</span>(har_AVGARCH,<span class="at">newdata =</span> testing)</span>
+<span id="cb34-142"><a href="appendix.html#cb34-142" tabindex="-1"></a>  )</span>
+<span id="cb34-143"><a href="appendix.html#cb34-143" tabindex="-1"></a>  </span>
+<span id="cb34-144"><a href="appendix.html#cb34-144" tabindex="-1"></a>  </span>
+<span id="cb34-145"><a href="appendix.html#cb34-145" tabindex="-1"></a>  <span class="fu">return</span>(preds)</span>
+<span id="cb34-146"><a href="appendix.html#cb34-146" tabindex="-1"></a>  </span>
+<span id="cb34-147"><a href="appendix.html#cb34-147" tabindex="-1"></a>  })</span>
+<span id="cb34-148"><a href="appendix.html#cb34-148" tabindex="-1"></a> <span class="fu">return</span>(out_put)</span>
+<span id="cb34-149"><a href="appendix.html#cb34-149" tabindex="-1"></a>  </span>
+<span id="cb34-150"><a href="appendix.html#cb34-150" tabindex="-1"></a>}</span>
+<span id="cb34-151"><a href="appendix.html#cb34-151" tabindex="-1"></a>window_size<span class="ot">=</span><span class="dv">1000</span></span>
+<span id="cb34-152"><a href="appendix.html#cb34-152" tabindex="-1"></a></span>
+<span id="cb34-153"><a href="appendix.html#cb34-153" tabindex="-1"></a>all_predictions<span class="ot">&lt;-</span><span class="fu">predict_all_har_models</span>(data,window_size)</span>
+<span id="cb34-154"><a href="appendix.html#cb34-154" tabindex="-1"></a></span>
+<span id="cb34-155"><a href="appendix.html#cb34-155" tabindex="-1"></a></span>
+<span id="cb34-156"><a href="appendix.html#cb34-156" tabindex="-1"></a><span class="fu">glimpse</span>(all_predictions)</span></code></pre></div>
+<pre><code>## Rows: 1,260
+## Columns: 4
+## $ Har_no_weights &lt;dbl&gt; 4.57584e-05, 5.41839e-05, 4.25755e-05, 3.73279e-05, 3.6…
+## $ Har_sGARCH     &lt;dbl&gt; 4.32320e-05, 4.92870e-05, 3.96904e-05, 3.69063e-05, 3.5…
+## $ har_GJR_GARCH  &lt;dbl&gt; 4.29529e-05, 4.90587e-05, 3.93981e-05, 3.66396e-05, 3.5…
+## $ Har_AVGARCH    &lt;dbl&gt; 4.48647e-05, 5.18651e-05, 4.15530e-05, 3.84634e-05, 3.6…</code></pre>
+<div class="sourceCode" id="cb36"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb36-1"><a href="appendix.html#cb36-1" tabindex="-1"></a>har_coeffs</span></code></pre></div>
+<pre><code>##                        Model   Intercept      Day        Week      Month
+## 1                        HAR 2.41712e-05 0.555896 -0.00127730 0.00868147
+## 2     HAR with GARCH weights 3.25427e-05 0.463791 -0.00305415 0.00112747
+## 3 HAR with GJR-GARCH weights 3.23327e-05 0.466644 -0.00313510 0.00106887
+## 4   HAR with AVGARCH weights 3.17173e-05 0.501193 -0.00304614 0.00288313</code></pre>
+<div class="sourceCode" id="cb38"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb38-1"><a href="appendix.html#cb38-1" tabindex="-1"></a>har_pvalues</span></code></pre></div>
+<pre><code>##                        Model   Intercept         Day        Week       Month
+## 1                        HAR 5.92635e-08 2.68111e-86 1.30270e-01 0.000236882
+## 2     HAR with GARCH weights 2.77477e-24 9.79983e-51 4.19950e-07 0.538043799
+## 3 HAR with GJR-GARCH weights 1.15479e-23 4.16171e-52 2.53338e-07 0.566910195
+## 4   HAR with AVGARCH weights 8.41280e-21 4.32443e-68 1.14156e-06 0.146092271</code></pre>
+<div class="sourceCode" id="cb40"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb40-1"><a href="appendix.html#cb40-1" tabindex="-1"></a><span class="co"># get y from original data and get predictions from all_predictions put in one frame</span></span>
+<span id="cb40-2"><a href="appendix.html#cb40-2" tabindex="-1"></a></span>
+<span id="cb40-3"><a href="appendix.html#cb40-3" tabindex="-1"></a>combined<span class="ot">&lt;-</span><span class="fu">data.frame</span>(</span>
+<span id="cb40-4"><a href="appendix.html#cb40-4" tabindex="-1"></a>  <span class="at">RV=</span>data<span class="sc">$</span>DayRV[<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">1000</span>)],</span>
+<span id="cb40-5"><a href="appendix.html#cb40-5" tabindex="-1"></a>  <span class="at">RV_hat_har=</span>all_predictions<span class="sc">$</span>Har_no_weights,</span>
+<span id="cb40-6"><a href="appendix.html#cb40-6" tabindex="-1"></a>  <span class="at">RV_hat_har_sGARCH=</span>all_predictions<span class="sc">$</span>Har_sGARCH,</span>
+<span id="cb40-7"><a href="appendix.html#cb40-7" tabindex="-1"></a>  <span class="at">RV_hat_har_GJR_GARCH=</span>all_predictions<span class="sc">$</span>har_GJR_GARCH,</span>
+<span id="cb40-8"><a href="appendix.html#cb40-8" tabindex="-1"></a>  <span class="at">RV_hat_har_AV=</span>all_predictions<span class="sc">$</span>Har_AVGARCH</span>
+<span id="cb40-9"><a href="appendix.html#cb40-9" tabindex="-1"></a>)</span>
+<span id="cb40-10"><a href="appendix.html#cb40-10" tabindex="-1"></a></span>
+<span id="cb40-11"><a href="appendix.html#cb40-11" tabindex="-1"></a><span class="co"># get residual^2 for each</span></span>
+<span id="cb40-12"><a href="appendix.html#cb40-12" tabindex="-1"></a>all_residuals<span class="ot">&lt;-</span>combined <span class="sc">%&gt;%</span> </span>
+<span id="cb40-13"><a href="appendix.html#cb40-13" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb40-14"><a href="appendix.html#cb40-14" tabindex="-1"></a>    <span class="at">RV_hat_har=</span>(RV_hat_har<span class="sc">-</span>RV)<span class="sc">^</span><span class="dv">2</span>,</span>
+<span id="cb40-15"><a href="appendix.html#cb40-15" tabindex="-1"></a>    <span class="at">RV_hat_har_sGARCH=</span>(RV_hat_har_sGARCH<span class="sc">-</span>RV)<span class="sc">^</span><span class="dv">2</span>,</span>
+<span id="cb40-16"><a href="appendix.html#cb40-16" tabindex="-1"></a>    <span class="at">RV_hat_har_GJR_GARCH=</span>(RV_hat_har_GJR_GARCH<span class="sc">-</span>RV)<span class="sc">^</span><span class="dv">2</span>,</span>
+<span id="cb40-17"><a href="appendix.html#cb40-17" tabindex="-1"></a>    <span class="at">RV_hat_har_AV=</span>(RV_hat_har_AV<span class="sc">-</span>RV)<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb40-18"><a href="appendix.html#cb40-18" tabindex="-1"></a>    </span>
+<span id="cb40-19"><a href="appendix.html#cb40-19" tabindex="-1"></a>  )</span>
+<span id="cb40-20"><a href="appendix.html#cb40-20" tabindex="-1"></a></span>
+<span id="cb40-21"><a href="appendix.html#cb40-21" tabindex="-1"></a></span>
+<span id="cb40-22"><a href="appendix.html#cb40-22" tabindex="-1"></a><span class="co">#get mse</span></span>
+<span id="cb40-23"><a href="appendix.html#cb40-23" tabindex="-1"></a>mse<span class="ot">&lt;-</span>all_residuals <span class="sc">%&gt;%</span> </span>
+<span id="cb40-24"><a href="appendix.html#cb40-24" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb40-25"><a href="appendix.html#cb40-25" tabindex="-1"></a>    <span class="fu">across</span>(<span class="fu">everything</span>(),<span class="sc">~</span><span class="fu">mean</span>(.))</span>
+<span id="cb40-26"><a href="appendix.html#cb40-26" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb40-27"><a href="appendix.html#cb40-27" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(</span>
+<span id="cb40-28"><a href="appendix.html#cb40-28" tabindex="-1"></a>    <span class="fu">everything</span>(),<span class="at">names_to =</span><span class="st">&quot;Model&quot;</span>,<span class="at">values_to =</span> <span class="st">&quot;MSE&quot;</span></span>
+<span id="cb40-29"><a href="appendix.html#cb40-29" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb40-30"><a href="appendix.html#cb40-30" tabindex="-1"></a>  <span class="fu">slice</span>(<span class="sc">-</span><span class="dv">1</span>,)</span>
+<span id="cb40-31"><a href="appendix.html#cb40-31" tabindex="-1"></a><span class="fu">rownames</span>(mse)<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="st">&quot;HAR&quot;</span>,<span class="st">&quot;HAR GARCH&quot;</span>,<span class="st">&quot;HAR GJR-GARCH&quot;</span>, <span class="st">&quot;HAR AV&quot;</span>)</span>
+<span id="cb40-32"><a href="appendix.html#cb40-32" tabindex="-1"></a><span class="co">#mse</span></span>
+<span id="cb40-33"><a href="appendix.html#cb40-33" tabindex="-1"></a></span>
+<span id="cb40-34"><a href="appendix.html#cb40-34" tabindex="-1"></a>ordered_mse<span class="ot">&lt;-</span>mse <span class="sc">%&gt;%</span> </span>
+<span id="cb40-35"><a href="appendix.html#cb40-35" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(MSE))</span>
+<span id="cb40-36"><a href="appendix.html#cb40-36" tabindex="-1"></a> </span>
+<span id="cb40-37"><a href="appendix.html#cb40-37" tabindex="-1"></a></span>
+<span id="cb40-38"><a href="appendix.html#cb40-38" tabindex="-1"></a>calc_qlike_val<span class="ot">&lt;-</span><span class="cf">function</span>(true_RV,pred_RV){</span>
+<span id="cb40-39"><a href="appendix.html#cb40-39" tabindex="-1"></a>  val<span class="ot">&lt;-</span><span class="fu">log</span>(pred_RV)<span class="sc">+</span>((true_RV)<span class="sc">/</span>(pred_RV))</span>
+<span id="cb40-40"><a href="appendix.html#cb40-40" tabindex="-1"></a>  </span>
+<span id="cb40-41"><a href="appendix.html#cb40-41" tabindex="-1"></a>  <span class="fu">return</span>(val)</span>
+<span id="cb40-42"><a href="appendix.html#cb40-42" tabindex="-1"></a>}</span>
+<span id="cb40-43"><a href="appendix.html#cb40-43" tabindex="-1"></a></span>
+<span id="cb40-44"><a href="appendix.html#cb40-44" tabindex="-1"></a>true_RV<span class="ot">&lt;-</span>data<span class="sc">$</span>DayRV[<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">1000</span>)]</span>
+<span id="cb40-45"><a href="appendix.html#cb40-45" tabindex="-1"></a>pred_har<span class="ot">&lt;-</span>all_predictions<span class="sc">$</span>Har_no_weights</span>
+<span id="cb40-46"><a href="appendix.html#cb40-46" tabindex="-1"></a>pred_har_sGARCH<span class="ot">&lt;-</span>all_predictions<span class="sc">$</span>Har_sGARCH</span>
+<span id="cb40-47"><a href="appendix.html#cb40-47" tabindex="-1"></a>pred_har_GJR<span class="ot">&lt;-</span>all_predictions<span class="sc">$</span>har_GJR_GARCH</span>
+<span id="cb40-48"><a href="appendix.html#cb40-48" tabindex="-1"></a>pred_har_AV<span class="ot">&lt;-</span>all_predictions<span class="sc">$</span>Har_AVGARCH</span>
+<span id="cb40-49"><a href="appendix.html#cb40-49" tabindex="-1"></a></span>
+<span id="cb40-50"><a href="appendix.html#cb40-50" tabindex="-1"></a><span class="co">#log(pred_har)+(true_RV/pred_har)</span></span>
+<span id="cb40-51"><a href="appendix.html#cb40-51" tabindex="-1"></a></span>
+<span id="cb40-52"><a href="appendix.html#cb40-52" tabindex="-1"></a></span>
+<span id="cb40-53"><a href="appendix.html#cb40-53" tabindex="-1"></a>qlike_data<span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb40-54"><a href="appendix.html#cb40-54" tabindex="-1"></a>   <span class="at">q_RV_hat_har=</span><span class="fu">LossVol</span>(<span class="at">realized=</span>true_RV,<span class="at">evaluated =</span>  pred_har, <span class="at">which =</span> <span class="st">&quot;QLIKE&quot;</span>),</span>
+<span id="cb40-55"><a href="appendix.html#cb40-55" tabindex="-1"></a>   <span class="at">q_RV_hat_har_sGARCH=</span><span class="fu">LossVol</span>(<span class="at">realized=</span>true_RV,<span class="at">evaluated =</span>pred_har_sGARCH, <span class="at">which =</span> <span class="st">&quot;QLIKE&quot;</span>),</span>
+<span id="cb40-56"><a href="appendix.html#cb40-56" tabindex="-1"></a>   <span class="at">q_RV_hat_har_GJR=</span><span class="fu">LossVol</span>(<span class="at">realized=</span>true_RV,<span class="at">evaluated =</span>pred_har_GJR, <span class="at">which =</span> <span class="st">&quot;QLIKE&quot;</span>),</span>
+<span id="cb40-57"><a href="appendix.html#cb40-57" tabindex="-1"></a>   <span class="at">q_RV_hat_har_AV=</span><span class="fu">LossVol</span>(<span class="at">realized=</span>true_RV,<span class="at">evaluated =</span>pred_har_AV, <span class="at">which =</span> <span class="st">&quot;QLIKE&quot;</span>)</span>
+<span id="cb40-58"><a href="appendix.html#cb40-58" tabindex="-1"></a>)</span>
+<span id="cb40-59"><a href="appendix.html#cb40-59" tabindex="-1"></a></span>
+<span id="cb40-60"><a href="appendix.html#cb40-60" tabindex="-1"></a>qlike<span class="ot">&lt;-</span>qlike_data <span class="sc">%&gt;%</span> </span>
+<span id="cb40-61"><a href="appendix.html#cb40-61" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb40-62"><a href="appendix.html#cb40-62" tabindex="-1"></a>    <span class="fu">across</span>(<span class="fu">everything</span>(),<span class="sc">~</span><span class="fu">mean</span>(.))</span>
+<span id="cb40-63"><a href="appendix.html#cb40-63" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb40-64"><a href="appendix.html#cb40-64" tabindex="-1"></a>  <span class="fu">pivot_longer</span>(</span>
+<span id="cb40-65"><a href="appendix.html#cb40-65" tabindex="-1"></a>    <span class="fu">everything</span>(),<span class="at">names_to =</span> <span class="st">&quot;Model&quot;</span>,<span class="at">values_to =</span> <span class="st">&quot;QLIKE&quot;</span></span>
+<span id="cb40-66"><a href="appendix.html#cb40-66" tabindex="-1"></a>  )</span>
+<span id="cb40-67"><a href="appendix.html#cb40-67" tabindex="-1"></a></span>
+<span id="cb40-68"><a href="appendix.html#cb40-68" tabindex="-1"></a></span>
+<span id="cb40-69"><a href="appendix.html#cb40-69" tabindex="-1"></a>ordered_qlike<span class="ot">&lt;-</span>qlike <span class="sc">%&gt;%</span> </span>
+<span id="cb40-70"><a href="appendix.html#cb40-70" tabindex="-1"></a>  <span class="fu">arrange</span>((QLIKE))</span>
+<span id="cb40-71"><a href="appendix.html#cb40-71" tabindex="-1"></a></span>
+<span id="cb40-72"><a href="appendix.html#cb40-72" tabindex="-1"></a></span>
+<span id="cb40-73"><a href="appendix.html#cb40-73" tabindex="-1"></a></span>
+<span id="cb40-74"><a href="appendix.html#cb40-74" tabindex="-1"></a></span>
+<span id="cb40-75"><a href="appendix.html#cb40-75" tabindex="-1"></a></span>
+<span id="cb40-76"><a href="appendix.html#cb40-76" tabindex="-1"></a></span>
+<span id="cb40-77"><a href="appendix.html#cb40-77" tabindex="-1"></a>scale_factor<span class="ot">&lt;-</span><span class="dv">100000000</span> </span>
+<span id="cb40-78"><a href="appendix.html#cb40-78" tabindex="-1"></a>ordered_mse <span class="sc">%&gt;%</span> <span class="fu">mutate</span>(<span class="at">MSE=</span>MSE<span class="sc">*</span>scale_factor)</span></code></pre></div>
+<pre><code>## # A tibble: 4 × 2
+##   Model                  MSE
+##   &lt;chr&gt;                &lt;dbl&gt;
+## 1 RV_hat_har           0.113
+## 2 RV_hat_har_AV        0.110
+## 3 RV_hat_har_sGARCH    0.109
+## 4 RV_hat_har_GJR_GARCH 0.109</code></pre>
+<div class="sourceCode" id="cb42"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb42-1"><a href="appendix.html#cb42-1" tabindex="-1"></a>ordered_qlike</span></code></pre></div>
+<pre><code>## # A tibble: 4 × 2
+##   Model               QLIKE
+##   &lt;chr&gt;               &lt;dbl&gt;
+## 1 q_RV_hat_har        -19.3
+## 2 q_RV_hat_har_AV     -19.2
+## 3 q_RV_hat_har_sGARCH -18.9
+## 4 q_RV_hat_har_GJR    -18.9</code></pre>
+<div class="sourceCode" id="cb44"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb44-1"><a href="appendix.html#cb44-1" tabindex="-1"></a>custom_labels <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;HAR&quot;</span>, <span class="st">&quot;HAR AV&quot;</span>,<span class="st">&quot;HAR GJR-GARCH&quot;</span>,<span class="st">&quot;HAR GARCH&quot;</span>)</span>
+<span id="cb44-2"><a href="appendix.html#cb44-2" tabindex="-1"></a></span>
+<span id="cb44-3"><a href="appendix.html#cb44-3" tabindex="-1"></a>mse_plot<span class="ot">&lt;-</span><span class="fu">ggplot</span>(ordered_mse,<span class="fu">aes</span>(<span class="at">x=</span>Model,<span class="at">y=</span>MSE,<span class="at">fill=</span>Model))<span class="sc">+</span></span>
+<span id="cb44-4"><a href="appendix.html#cb44-4" tabindex="-1"></a>  <span class="fu">geom_bar</span>(<span class="at">stat=</span><span class="st">&quot;identity&quot;</span>,<span class="at">width=</span><span class="fl">0.8</span>)<span class="sc">+</span></span>
+<span id="cb44-5"><a href="appendix.html#cb44-5" tabindex="-1"></a>   <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Model Comparison by MSE&quot;</span>,<span class="at">caption =</span> <span class="st">&quot;Source :Author&quot;</span>) <span class="sc">+</span></span>
+<span id="cb44-6"><a href="appendix.html#cb44-6" tabindex="-1"></a>   <span class="fu">scale_x_discrete</span>(<span class="at">labels =</span> custom_labels) <span class="sc">+</span> </span>
+<span id="cb44-7"><a href="appendix.html#cb44-7" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>)<span class="sc">+</span></span>
+<span id="cb44-8"><a href="appendix.html#cb44-8" tabindex="-1"></a>  <span class="fu">theme</span>(</span>
+<span id="cb44-9"><a href="appendix.html#cb44-9" tabindex="-1"></a>    </span>
+<span id="cb44-10"><a href="appendix.html#cb44-10" tabindex="-1"></a>    <span class="at">axis.text.y =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb44-11"><a href="appendix.html#cb44-11" tabindex="-1"></a>    <span class="at">plot.caption=</span><span class="fu">element_text</span>(<span class="at">h=</span><span class="fl">0.5</span>)</span>
+<span id="cb44-12"><a href="appendix.html#cb44-12" tabindex="-1"></a>  )</span></code></pre></div>
+<div id="packages-used" class="section level2 unnumbered hasAnchor">
+<h2>Packages used<a href="appendix.html#packages-used" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>tidyverse <span class="citation">(<a href="#ref-R-tidyverse">Wickham 2023</a>)</span>, ggplot2 <span class="citation">(<a href="#ref-R-ggplot2">Wickham et al. 2025</a>)</span>, rugarch <span class="citation">(<a href="#ref-R-rugarch">Galanos 2025</a>)</span>,
+tseries <span class="citation">(<a href="#ref-R-tseries">Trapletti and Hornik 2024</a>)</span>, roll <span class="citation">(<a href="#ref-R-roll">Foster 2025</a>)</span>, MCS <span class="citation">(<a href="#ref-R-MCS">Mauro Bernardi 2017</a>)</span>, rsample <span class="citation">(<a href="#ref-R-rsample">Frick et al. 2025</a>)</span>,
+e1071 <span class="citation">(<a href="#ref-R-e1071">Meyer et al. 2024</a>)</span>, knitr <span class="citation">(<a href="#ref-R-knitr">Xie 2025</a>)</span>, and kableExtra <span class="citation">(<a href="#ref-R-kableExtra">Zhu 2024</a>)</span>.</p>
+
+<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div class="csl-entry">
+Andersen, Torben G, Tim Bollerslev, Francis X Diebold, and Paul Labys. 2003. <span>“Modeling and Forecasting Realized Volatility.”</span> <em>Econometrica</em> 71 (2): 579–625.
+</div>
+<div class="csl-entry">
+Bali, Turan G., and K. Ozgur Demirtas. 2008. <span>“Testing Mean Reversion in Financial Market Volatility; Evidence from s&amp;p 500 Index Futures.”</span> <em>Journal of Futures Markets</em> 28 (January): 1–33. <a href="https://doi.org/10.1002/fut.20273">https://doi.org/10.1002/fut.20273</a>.
+</div>
+<div class="csl-entry">
+Barndorff-Nielsen, Ole E, and Neil Shephard. 2002. <span>“Econometric Analysis of Realized Volatility and Its Use in Estimating Stochastic Volatility Models.”</span> <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em> 64 (2): 253–80.
+</div>
+<div class="csl-entry">
+Black, Fischer. 1976. <span>“Studies of Stock Price Volatility Changes.”</span> In <em>Proceedings of the 1976 Meetings of the American Statistical Association, Business and Economic Statistics Section</em>, 177–81.
+</div>
+<div class="csl-entry">
+Bollerslev, Tim. 1987. <span>“A Conditionally Heteroskedastic Time Series Model for Speculative Prices and Rates of Return.”</span> <em>Source: The Review of Economics and Statistics</em>. Vol. 69. <a href="https://about.jstor.org/terms">https://about.jstor.org/terms</a>.
+</div>
+<div class="csl-entry">
+Clements, Adam, and Daniel P. A. Preve. 2021. <span>“A Practical Guide to Harnessing the HAR Volatility Model.”</span> <em>Journal of Banking and Finance</em> 133 (December). <a href="https://doi.org/10.1016/j.jbankfin.2021.106285">https://doi.org/10.1016/j.jbankfin.2021.106285</a>.
+</div>
+<div class="csl-entry">
+Corsi, Fulvio. 2009. <span>“A Simple Approximate Long-Memory Model of Realized Volatility.”</span> <em>Journal of Financial Econometrics</em> 7: 174–96. <a href="https://doi.org/10.1093/jjfinec/nbp001">https://doi.org/10.1093/jjfinec/nbp001</a>.
+</div>
+<div class="csl-entry">
+Dickey, David A., and Wayne A. Fuller. 1979. <span>“Distribution of the Estimators for Autoregressive Time Series with a Unit Root.”</span> <em>Journal of the American Statistical Association</em> 74 (366): 427–31.
+</div>
+<div class="csl-entry">
+Engle, Robert F. 1982. <span>“Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation.”</span> <em>Econometrica</em> 50 (4): 987–1007. <a href="https://doi.org/10.2307/1912773">https://doi.org/10.2307/1912773</a>.
+</div>
+<div class="csl-entry">
+Foster, Jason. 2025. <em>Roll: Rolling and Expanding Statistics</em>. <a href="https://github.com/jasonjfoster/roll">https://github.com/jasonjfoster/roll</a>.
+</div>
+<div class="csl-entry">
+Frick, Hannah, Fanny Chow, Max Kuhn, Michael Mahoney, Julia Silge, and Hadley Wickham. 2025. <em>Rsample: General Resampling Infrastructure</em>. <a href="https://rsample.tidymodels.org">https://rsample.tidymodels.org</a>.
+</div>
+<div class="csl-entry">
+Galanos, Alexios. 2025. <em>Rugarch: Univariate GARCH Models</em>. <a href="https://github.com/alexiosg/rugarch">https://github.com/alexiosg/rugarch</a>.
+</div>
+<div class="csl-entry">
+Glosten, Lawrence R., Ravi Jagannathan, and David E. Runkle. 1993. <span>“On the Relation Between the Expected Value and the Volatility of the Nominal Excess Return on Stocks.”</span> <em>The Journal of Finance</em> 48: 1779–1801. <a href="https://doi.org/10.1111/j.1540-6261.1993.tb05128.x">https://doi.org/10.1111/j.1540-6261.1993.tb05128.x</a>.
+</div>
+<div class="csl-entry">
+Jarque, Carlos M., and Anil K. Bera. 1980. <span>“Efficient Tests for Normality, Homoscedasticity and Serial Independence of Regression Residuals.”</span> <em>Economics Letters</em> 6 (3): 255–59. https://doi.org/<a href="https://doi.org/10.1016/0165-1765(80)90024-5">https://doi.org/10.1016/0165-1765(80)90024-5</a>.
+</div>
+<div class="csl-entry">
+Ling, Shiqing, and Michael McAleer. 2003. <span>“Asymptotic Theory for a Vector ARMA-GARCH Model.”</span> <em>Econometric Theory</em> 19 (2): 280–310.
+</div>
+<div class="csl-entry">
+Ljung, Greta M., and George E. P. Box. 1978. <span>“On a Measure of Lack of Fit in Time Series Models.”</span> <em>Biometrika</em> 65 (2): 297–303.
+</div>
+<div class="csl-entry">
+Mauro Bernardi, Leopoldo Catania &amp;. 2017. <em>MCS: Model Confidence Set Procedure</em>. <a href="https://doi.org/10.32614/CRAN.package.MCS">https://doi.org/10.32614/CRAN.package.MCS</a>.
+</div>
+<div class="csl-entry">
+Meyer, David, Evgenia Dimitriadou, Kurt Hornik, Andreas Weingessel, and Friedrich Leisch. 2024. <em>E1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien</em>. <a href="https://doi.org/10.32614/CRAN.package.e1071">https://doi.org/10.32614/CRAN.package.e1071</a>.
+</div>
+<div class="csl-entry">
+Müller, Ulrich A., Michel M. Dacorogna, Richard B. Olsen, Olivier V. Pictet, Matthias Schwarz, and Claude Morgenegg. 1990. <span>“Statistical Study of Foreign Exchange Rates, Empirical Evidence of a Price Change Scaling Law, and Intraday Analysis.”</span> <em>Journal of Banking &amp; Finance</em> 14 (6): 1189–1208.
+</div>
+<div class="csl-entry">
+Nelson, Daniel B. 1991. <span>“Conditional Heteroskedasticity in Asset Returns: A New Approach.”</span> <em>Econometrica: Journal of the Econometric Society</em>, 347–70.
+</div>
+<div class="csl-entry">
+Romano, Joseph P., and Michael Wolf. 2017. <span>“Resurrecting Weighted Least Squares.”</span> <em>Journal of Econometrics</em> 197 (March): 1–19. <a href="https://doi.org/10.1016/j.jeconom.2016.10.003">https://doi.org/10.1016/j.jeconom.2016.10.003</a>.
+</div>
+<div class="csl-entry">
+Sharma, Prateek, and Vipul. 2015. <span>“Forecasting Stock Index Volatility with GARCH Models: International Evidence.”</span> <em>Studies in Economics and Finance</em> 32 (October): 445–63. <a href="https://doi.org/10.1108/SEF-11-2014-0212">https://doi.org/10.1108/SEF-11-2014-0212</a>.
+</div>
+<div class="csl-entry">
+Taylor, Stephen J. 1986. <em>Modelling Financial Time Series</em>. Chichester: Wiley.
+</div>
+<div class="csl-entry">
+Trapletti, Adrian, and Kurt Hornik. 2024. <em>Tseries: Time Series Analysis and Computational Finance</em>. <a href="https://doi.org/10.32614/CRAN.package.tseries">https://doi.org/10.32614/CRAN.package.tseries</a>.
+</div>
+<div class="csl-entry">
+Vo, Minh. 2024. <span>“Measuring and Forecasting Stock Market Volatilities with High-Frequency Data.”</span> <em>Computational Economics</em> 65 (June): 3503–44. <a href="https://doi.org/10.1007/s10614-024-10674-6">https://doi.org/10.1007/s10614-024-10674-6</a>.
+</div>
+<div class="csl-entry">
+Wickham, Hadley. 2023. <em>Tidyverse: Easily Install and Load the Tidyverse</em>. <a href="https://tidyverse.tidyverse.org">https://tidyverse.tidyverse.org</a>.
+</div>
+<div class="csl-entry">
+Wickham, Hadley, Winston Chang, Lionel Henry, Thomas Lin Pedersen, Kohske Takahashi, Claus Wilke, Kara Woo, Hiroaki Yutani, Dewey Dunnington, and Teun van den Brand. 2025. <em>Ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics</em>. <a href="https://ggplot2.tidyverse.org">https://ggplot2.tidyverse.org</a>.
+</div>
+<div class="csl-entry">
+Wooldridge, Jeffrey M. 2016. <em>Introductory Econometrics a Modern Approach</em>. South-Western cengage learning.
+</div>
+<div class="csl-entry">
+Xie, Yihui. 2025. <em>Knitr: A General-Purpose Package for Dynamic Report Generation in r</em>. <a href="https://yihui.org/knitr/">https://yihui.org/knitr/</a>.
+</div>
+<div class="csl-entry">
+Zhu, Hao. 2024. <em>kableExtra: Construct Complex Table with Kable and Pipe Syntax</em>. <a href="http://haozhu233.github.io/kableExtra/">http://haozhu233.github.io/kableExtra/</a>.
+</div>
+</div>
+</div>
+</div>
+<h3>References</h3>
+<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="ref-R-roll" class="csl-entry">
+Foster, Jason. 2025. <em>Roll: Rolling and Expanding Statistics</em>. <a href="https://github.com/jasonjfoster/roll">https://github.com/jasonjfoster/roll</a>.
+</div>
+<div id="ref-R-rsample" class="csl-entry">
+Frick, Hannah, Fanny Chow, Max Kuhn, Michael Mahoney, Julia Silge, and Hadley Wickham. 2025. <em>Rsample: General Resampling Infrastructure</em>. <a href="https://rsample.tidymodels.org">https://rsample.tidymodels.org</a>.
+</div>
+<div id="ref-R-rugarch" class="csl-entry">
+Galanos, Alexios. 2025. <em>Rugarch: Univariate GARCH Models</em>. <a href="https://github.com/alexiosg/rugarch">https://github.com/alexiosg/rugarch</a>.
+</div>
+<div id="ref-R-MCS" class="csl-entry">
+Mauro Bernardi, Leopoldo Catania &amp;. 2017. <em>MCS: Model Confidence Set Procedure</em>. <a href="https://doi.org/10.32614/CRAN.package.MCS">https://doi.org/10.32614/CRAN.package.MCS</a>.
+</div>
+<div id="ref-R-e1071" class="csl-entry">
+Meyer, David, Evgenia Dimitriadou, Kurt Hornik, Andreas Weingessel, and Friedrich Leisch. 2024. <em>E1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien</em>. <a href="https://doi.org/10.32614/CRAN.package.e1071">https://doi.org/10.32614/CRAN.package.e1071</a>.
+</div>
+<div id="ref-R-tseries" class="csl-entry">
+Trapletti, Adrian, and Kurt Hornik. 2024. <em>Tseries: Time Series Analysis and Computational Finance</em>. <a href="https://doi.org/10.32614/CRAN.package.tseries">https://doi.org/10.32614/CRAN.package.tseries</a>.
+</div>
+<div id="ref-R-tidyverse" class="csl-entry">
+Wickham, Hadley. 2023. <em>Tidyverse: Easily Install and Load the Tidyverse</em>. <a href="https://tidyverse.tidyverse.org">https://tidyverse.tidyverse.org</a>.
+</div>
+<div id="ref-R-ggplot2" class="csl-entry">
+Wickham, Hadley, Winston Chang, Lionel Henry, Thomas Lin Pedersen, Kohske Takahashi, Claus Wilke, Kara Woo, Hiroaki Yutani, Dewey Dunnington, and Teun van den Brand. 2025. <em>Ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics</em>. <a href="https://ggplot2.tidyverse.org">https://ggplot2.tidyverse.org</a>.
+</div>
+<div id="ref-R-knitr" class="csl-entry">
+Xie, Yihui. 2025. <em>Knitr: A General-Purpose Package for Dynamic Report Generation in r</em>. <a href="https://yihui.org/knitr/">https://yihui.org/knitr/</a>.
+</div>
+<div id="ref-R-kableExtra" class="csl-entry">
+Zhu, Hao. 2024. <em>kableExtra: Construct Complex Table with Kable and Pipe Syntax</em>. <a href="http://haozhu233.github.io/kableExtra/">http://haozhu233.github.io/kableExtra/</a>.
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="conclusions.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/appendix.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.pdf", "_main.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

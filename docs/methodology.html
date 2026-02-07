@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 3 Methodology | Honours Project</title>
+  <meta name="description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  <meta name="generator" content="bookdown 0.44 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 3 Methodology | Honours Project" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 3 Methodology | Honours Project" />
+  
+  <meta name="twitter:description" content="<p>This is a minimal example of using the bookdown package to write a book.
+set in the _output.yml file.
+The HTML output format for this example is bookdown::gitbook,</p>" />
+  
+
+<meta name="author" content="Muthusi Charles Mudau" />
+
+
+<meta name="date" content="2026-02-07" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="literature-review.html"/>
+<link rel="next" href="data-analysis.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">A Minimal Book Example</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="abstract.html"><a href="abstract.html"><i class="fa fa-check"></i>Abstract</a></li>
+<li class="chapter" data-level="" data-path="acknowledgements.html"><a href="acknowledgements.html"><i class="fa fa-check"></i>Acknowledgements</a></li>
+<li class="chapter" data-level="1" data-path="introduction.html"><a href="introduction.html"><i class="fa fa-check"></i><b>1</b> Introduction</a></li>
+<li class="chapter" data-level="2" data-path="literature-review.html"><a href="literature-review.html"><i class="fa fa-check"></i><b>2</b> Literature Review</a></li>
+<li class="chapter" data-level="3" data-path="methodology.html"><a href="methodology.html"><i class="fa fa-check"></i><b>3</b> Methodology</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="methodology.html"><a href="methodology.html#data"><i class="fa fa-check"></i><b>3.1</b> Data</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="methodology.html"><a href="methodology.html#realized-variance"><i class="fa fa-check"></i><b>3.1.1</b> Realized Variance</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="methodology.html"><a href="methodology.html#har-model"><i class="fa fa-check"></i><b>3.2</b> HAR Model</a></li>
+<li class="chapter" data-level="3.3" data-path="methodology.html"><a href="methodology.html#ordinary-least-squares-and-diagnostic-testing"><i class="fa fa-check"></i><b>3.3</b> Ordinary Least Squares and Diagnostic Testing</a>
+<ul>
+<li class="chapter" data-level="3.3.1" data-path="methodology.html"><a href="methodology.html#autocorrelation-test"><i class="fa fa-check"></i><b>3.3.1</b> Autocorrelation Test</a></li>
+</ul></li>
+<li class="chapter" data-level="3.4" data-path="methodology.html"><a href="methodology.html#weighted-least-squares"><i class="fa fa-check"></i><b>3.4</b> Weighted Least Squares</a></li>
+<li class="chapter" data-level="3.5" data-path="methodology.html"><a href="methodology.html#garch-models"><i class="fa fa-check"></i><b>3.5</b> Garch Models</a>
+<ul>
+<li class="chapter" data-level="3.5.1" data-path="methodology.html"><a href="methodology.html#standard-garch-model"><i class="fa fa-check"></i><b>3.5.1</b> Standard Garch Model</a></li>
+<li class="chapter" data-level="3.5.2" data-path="methodology.html"><a href="methodology.html#gjr-garch-model"><i class="fa fa-check"></i><b>3.5.2</b> GJR-Garch Model</a></li>
+<li class="chapter" data-level="3.5.3" data-path="methodology.html"><a href="methodology.html#avgarch-model"><i class="fa fa-check"></i><b>3.5.3</b> AVGarch Model</a></li>
+</ul></li>
+<li class="chapter" data-level="3.6" data-path="methodology.html"><a href="methodology.html#loss-measures-used"><i class="fa fa-check"></i><b>3.6</b> Loss Measures Used</a>
+<ul>
+<li class="chapter" data-level="3.6.1" data-path="methodology.html"><a href="methodology.html#the-mean-squares-error"><i class="fa fa-check"></i><b>3.6.1</b> The Mean Squares Error</a></li>
+<li class="chapter" data-level="3.6.2" data-path="methodology.html"><a href="methodology.html#quasi-likelihood-loss-function"><i class="fa fa-check"></i><b>3.6.2</b> Quasi Likelihood Loss Function</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="data-analysis.html"><a href="data-analysis.html"><i class="fa fa-check"></i><b>4</b> Data Analysis</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="data-analysis.html"><a href="data-analysis.html#data-characteristics"><i class="fa fa-check"></i><b>4.1</b> Data characteristics</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="results.html"><a href="results.html"><i class="fa fa-check"></i><b>5</b> Results</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="results.html"><a href="results.html#fitting-garch-models"><i class="fa fa-check"></i><b>5.1</b> Fitting GARCH Models</a></li>
+<li class="chapter" data-level="5.2" data-path="results.html"><a href="results.html#fitting-har-models"><i class="fa fa-check"></i><b>5.2</b> Fitting HAR Models</a></li>
+<li class="chapter" data-level="5.3" data-path="results.html"><a href="results.html#results-1"><i class="fa fa-check"></i><b>5.3</b> Results</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="conclusions.html"><a href="conclusions.html"><i class="fa fa-check"></i><b>6</b> Conclusions</a></li>
+<li class="chapter" data-level="" data-path="appendix.html"><a href="appendix.html"><i class="fa fa-check"></i>Appendix</a>
+<ul>
+<li class="chapter" data-level="" data-path="appendix.html"><a href="appendix.html#packages-used"><i class="fa fa-check"></i>Packages used</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Honours Project</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="methodology" class="section level1 hasAnchor" number="3">
+<h1><span class="header-section-number">Chapter 3</span> Methodology<a href="methodology.html#methodology" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>This chapter details the empirical framework for investigating GARCH-weighted WLS estimation of the HAR model. We present the data source and realised variance calculation, then examine OLS assumptions and diagnostic tests before introducing weighted least squares and the GARCH specifications generating its weights.</p>
+<div id="data" class="section level2 hasAnchor" number="3.1">
+<h2><span class="header-section-number">3.1</span> Data<a href="methodology.html#data" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The Standard and Poor’s 500 (S&amp;P 500) is a stock market index that tracks the stock performance of 500 large companies listed in the United States. Returns from the S&amp;P 500 index were used to estimate a series of realized volatility (RV) that will be used in this study. The data were sourced from the Oxford-Man Institute’s Realized Library of Realized Variance. The dataset consists of 5,552 daily observations of RV, spanning from 2 February 2000 to 25 February 2022, where each daily RV measure is computed from returns sampled at 5-minute intervals.</p>
+<div id="realized-variance" class="section level3 hasAnchor" number="3.1.1">
+<h3><span class="header-section-number">3.1.1</span> Realized Variance<a href="methodology.html#realized-variance" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The S&amp;P 500 index price follows the diffusion <span class="math display">\[dP_t=\mu_tdt+\sigma_tdW_t.\]</span> Integrated volatility (the unobserved daily target) is defined as
+<span class="math display">\[
+IV_t^{(d)}=\int^t_{t-1}\sigma^2(\omega)d\omega.
+\]</span></p>
+<p>Realised variance, computed from 5-minute intraday returns, provides a consistent estimator of integrated volatility <span class="citation">(<a href="#ref-barndorff2002econometric">Barndorff-Nielsen and Shephard 2002</a>)</span>.</p>
+<p>Let <span class="math inline">\(\ M\ = \\frac{1}{∆}\)</span> be the sampling frequency, where <span class="math inline">\(∆\)</span> is the size of one period within day t, which is a return. The <span class="math inline">\(i^{th}\)</span> return for a single period in day t is given by
+<span class="math display">\[r_{t,i}=P_{t-1+i\Delta}-P_{t-1+\left(i-1\right)\Delta},\ where\ i=1,2,\ldots,M.\]</span>
+The summation of these returns within the active part of the day t will then give us the log return of an instrument for the day, given by
+<span class="math display">\[r_t=\sum_{i=1}^{M}r_{t,i}.\]</span>
+Daily realize variance : <span class="math display">\[RV_t=\sum_{i=1}^{M}r_{t,i}^2.\]</span>
+The higher the sampling frequency, the more accurate the RV is at estimating the Integrated volatility.The following subsections explore relevant time series tests on RV.</p>
+<div id="test-for-stationarity" class="section level4 hasAnchor" number="3.1.1.1">
+<h4><span class="header-section-number">3.1.1.1</span> Test for Stationarity<a href="methodology.html#test-for-stationarity" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Before estimating the HAR model, the first thing to do is to check if the time series of RV is stationary. If a time series of RV is stationary, the unconditional mean and the unconditional variance are time invariant, (constant over time). The Augmented Dicky Fuller test <span class="citation">Dickey and Fuller (<a href="#ref-DickeyFuller1979">1979</a>)</span> will be used in this study to test for stationarity in RV, where the null hypothesis suggests that the time series has a unit root and the alternative hypothesis states that the time series has no root. Having a unit root means its non-stationary.</p>
+</div>
+<div id="normality-test" class="section level4 hasAnchor" number="3.1.1.2">
+<h4><span class="header-section-number">3.1.1.2</span> Normality Test<a href="methodology.html#normality-test" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>To assess whether the realized volatility series follows a normal distribution, the Jarque-Bera test <span class="citation">(<a href="#ref-JARQUE1980">Jarque and Bera 1980</a>)</span> will be employed. This test evaluates normality by examining the skewness and kurtosis of the distribution, with the null hypothesis stating that the data is normally distributed. The test statistic is defined as
+<span class="math display">\[
+JB = \frac{n}{6}\left[S^2 + \frac{(K-3)^2}{4}\right].
+\]</span>
+where n is the sample size, S is skewness, and K is kurtosis. Under the null hypothesis, the test statistic follows a chi-squared distribution with two degrees of freedom. Rejection of the null hypothesis indicates significant departures from normality, suggesting the presence of heavy tails or asymmetry in the realized volatility distribution.</p>
+</div>
+</div>
+</div>
+<div id="har-model" class="section level2 hasAnchor" number="3.2">
+<h2><span class="header-section-number">3.2</span> HAR Model<a href="methodology.html#har-model" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The HAR Model forecasts RV for a financial instrument. It is straightforward to estimate compared to other volatility forecasting models with long-memory properties, such as FIGARCH and ARFIMA, which use fractional differencing. The HAR Model can mimic these long-memory properties by incorporating volatility from different time horizons, defined as follows:
+<span class="math display">\[
+RV_t=\beta_0+\beta_1RV_{t-1}^{\left(d\right)}+\beta_2RV_{t-1}^{\left(w\right)}+\beta_3RV_{t-1}^{\left(m\right)}+u_t,
+\]</span>
+where <span class="math inline">\(u_t\sim N(0,\sigma^2_t)\)</span>, <span class="math inline">\(RV_{t-1}^{(d)}=RV_{t-1}\)</span>,
+<span class="math inline">\(RV_{t-1}^{(w)}=\frac{1}{5}\sum_{i=1}^{5}{RV_{t-i}}\)</span> and <span class="math inline">\(RV_{t-1}^{(m)}=\frac{1}{22}\sum_{i=1}^{22}{RV_{t-i}}\)</span>, represent RV observed the previous day, week and month respectively. .
+The HAR model is estimated using the Ordinary Least Squares method (OLS). With <span class="math inline">\(\beta_j\ (j=0,1,2,3)\)</span> represents the OLS coefficients to be estimated and tells us the impact each time horizon has on the conditional volatility.</p>
+</div>
+<div id="ordinary-least-squares-and-diagnostic-testing" class="section level2 hasAnchor" number="3.3">
+<h2><span class="header-section-number">3.3</span> Ordinary Least Squares and Diagnostic Testing<a href="methodology.html#ordinary-least-squares-and-diagnostic-testing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The benchmark HAR model used in this research will be estimated using the OLS. We estimate the parameters <span class="math inline">\(\beta_j\ (j=0,1,2,3)\)</span> by minimizing the sum of squares for error
+<span class="math display">\[\min_{\beta_0,\beta_1,\beta_2,\beta_3}{\sum_{t=23}^{n}\left(RV_t-\beta_0-\beta_1RV_{t-1}^{\left(d\right)}-\beta_2RV_{t-1}^{\left(w\right)}-\beta_3RV_{t-1}^{\left(m\right)}\right)^2}.
+\]</span>
+For OLS to be efficient, several assumptions must be met: there should be no pattern in the residuals of the fitted model, the error term should be normally and independently distributed, and should be homoskedastic <span class="citation">(<a href="#ref-wooldridge2016">Wooldridge 2016</a>)</span>. However, due to the characteristics of realized variance, such as volatility clustering, negative skewness, and fat tails caused by outliers, these OLS assumptions are often violated. These characteristics lead to non-normally distributed and heteroskedastic residuals in the fitted HAR model, rendering OLS inefficient as an estimator.</p>
+<div id="autocorrelation-test" class="section level3 hasAnchor" number="3.3.1">
+<h3><span class="header-section-number">3.3.1</span> Autocorrelation Test<a href="methodology.html#autocorrelation-test" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>To test for independence in the error term of the HAR model, we use the Ljung-Box test <span class="citation">Ljung and Box (<a href="#ref-LjungBox1978">1978</a>)</span> to detect autocorrelations in the residuals of the fitted HAR model. This test uses a test statistic to determine whether the correlation between lags is significantly different from zero. The test statistic is given by:
+<span class="math display">\[Q=n\left(n+2\right)\sum_{k=1}^{h}\frac{\widehat{\rho_k^2}}{n-k}
+\]</span>
+Where
+<span class="math display">\[
+Q\sim\chi^2\left(h\right)
+\]</span>
+and
+<span class="math display">\[\widehat{\rho_k}=\frac{\sum_{t=k+1}^{n}\left(X_t-\bar{X}\right)\left(X_{t-k}-\bar{X}\right)}{\sum_{t=1}^{n}\left(X_t-\bar{X}\right)^2},
+\]</span></p>
+<p>n is the sample size, h is the number of lags, <span class="math inline">\(\widehat{\rho_k}\)</span> is the autocorrelation of period <span class="math inline">\(X_t\)</span> and lag <span class="math inline">\(k\)</span> and <span class="math inline">\(\bar{X}\)</span> is the mean of all residuals.</p>
+<div id="normality-test-1" class="section level4 hasAnchor" number="3.3.1.1">
+<h4><span class="header-section-number">3.3.1.1</span> Normality Test<a href="methodology.html#normality-test-1" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Jarque-Bera test <span class="citation">(<a href="#ref-JARQUE1980">Jarque and Bera 1980</a>)</span> will also be employed to test for normality in the residuals.
+<span class="math display">\[
+JB = \frac{n}{6}\left[S^2 + \frac{(K-3)^2}{4}\right].
+\]</span></p>
+</div>
+</div>
+</div>
+<div id="weighted-least-squares" class="section level2 hasAnchor" number="3.4">
+<h2><span class="header-section-number">3.4</span> Weighted Least Squares<a href="methodology.html#weighted-least-squares" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>WLS improves estimation efficiency when errors exhibit heteroscedasticity (time-varying variance). The estimator assigns weights inversely proportional to estimated conditional variance: observations with high predicted variance receive lower weights (because these forecasts are less reliable), whilst observations with low predicted variance receive higher weights (because these are more stable). Misspecified GARCH models producing poorly calibrated weights can undermine WLS effectiveness. The WLS estimator is given by:
+<span class="math display">\[\min_{\beta_0,\beta_1,\beta_2,\beta_3}{\sum_{t=23}^{n}{\ w_t\left(RV_t-\beta_0-\beta_1RV_{t-1}^{\left(d\right)}-\beta_2RV_{t-1}^{\left(w\right)}-\beta_3RV_{t-1}^{\left(m\right)}\right)}^2},
+\]</span>
+Where <span class="math inline">\(w_t=\frac{1}{\widehat{\sigma_t^2}}\)</span> is the positive weight that is assigned to an individual observation and <span class="math inline">\(\widehat{\sigma_t^2}\)</span> is the conditional variance estimated by different variations of the GARCH model.</p>
+</div>
+<div id="garch-models" class="section level2 hasAnchor" number="3.5">
+<h2><span class="header-section-number">3.5</span> Garch Models<a href="methodology.html#garch-models" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>GARCH models are widely used to model the time-varying volatility observed in financial return series. They extend the ARCH framework by allowing volatility to depend on both past shocks and past conditional variance. These models are important for accurately forecasting risk and capturing key features of financial market dynamics. This subsection presents the Standard GARCH, GJR-GARCH, and AVGARCH models used in this study.</p>
+<div id="standard-garch-model" class="section level3 hasAnchor" number="3.5.1">
+<h3><span class="header-section-number">3.5.1</span> Standard Garch Model<a href="methodology.html#standard-garch-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The Standard GARCH model of <span class="citation">Bollerslev (<a href="#ref-Bollerslev1987">1987</a>)</span>, (sGARCH) was designed to capture the time varying conditional variance in financial markets, an extension to the ARCH model of <span class="citation">Engle (<a href="#ref-Engle1982">1982</a>)</span> that forecasts the conditional variance using only the lagged shocks from the previous period. The GARH model uses the squared values of both the shock and the conditional variance from the previous period, implying that the conditional variance is caused by both the previous period’s shock and persistence of the previous period’s conditional variance. The sGARCH model is defined as
+<span class="math display">\[
+\sigma_t^2=\omega+\alpha\varepsilon_{t-1}^2+\beta\sigma_{t-1\ }^2,
+\]</span>
+Where <span class="math inline">\(\sigma_t^2\)</span> is the forecasted conditional variance at time t. <span class="math inline">\(\omega,\ \alpha,\ \beta\)</span> are parameters to be estimated using the maximum likelihood estimator. <span class="math inline">\(\varepsilon_{t-1}^2\ and\ \sigma_{t-1\ }^2\)</span> are the magnitude of the shock and the persistence of the conditional variance from the previous period respectively, see figure <a href="methodology.html#fig:garch-fig">3.1</a></p>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:garch-fig"></span>
+<img src="curve_garch.png" alt="How the Standard GARCH Model treats positive and negative news symmetrically" width="85%" />
+<p class="caption">
+Figure 3.1: How the Standard GARCH Model treats positive and negative news symmetrically
+</p>
+</div>
+</div>
+<div id="gjr-garch-model" class="section level3 hasAnchor" number="3.5.2">
+<h3><span class="header-section-number">3.5.2</span> GJR-Garch Model<a href="methodology.html#gjr-garch-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The GJR-GARCH Model of <span class="citation">Glosten, Jagannathan, and Runkle (<a href="#ref-Glosten1993">1993</a>)</span> handles the leverage effect through the use of an indicator function. For a negative shock,the indicator function makes sure that conditional volatility is increased more compared to a negative shock.
+<span class="math display">\[
+\sigma^2_t=\omega+\alpha\epsilon^2_{t-1}+\gamma I(\epsilon^2_{t-1}&lt;0)+\beta\sigma^2_{t-1},
+\]</span></p>
+<p>where
+<span class="math display">\[
+I(\epsilon^2_{t-1}&lt;0)=
+\begin{cases}
+1, &amp; \text{if }  \epsilon^2_{t-1}&lt;0,\\
+0, &amp; \text{otherwise}.
+\end{cases}
+\]</span>
+<span class="math inline">\(\gamma\)</span> is the asymmetry coefficient.
+If the shock from the previous period is positive (good news), the asymmetry coefficient has no effect on forecasting the conditional volatility.</p>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:gjr-fig"></span>
+<img src="curve_gjr.png" alt="How the GJR-GARCH Model treats positive and negative news asymmetrically" width="85%" />
+<p class="caption">
+Figure 3.2: How the GJR-GARCH Model treats positive and negative news asymmetrically
+</p>
+</div>
+</div>
+<div id="avgarch-model" class="section level3 hasAnchor" number="3.5.3">
+<h3><span class="header-section-number">3.5.3</span> AVGarch Model<a href="methodology.html#avgarch-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The asymmetric volatility GARCH model is an extension of the standard GARCH model that distinguishes between the magnitude and the sign of a shock, see figure <a href="methodology.html#fig:avgarch-fig">3.3</a>. It is given by
+<span class="math display">\[\sigma_t^2=\omega+\alpha\left(\left|\varepsilon_{t-1}\right|-\gamma\varepsilon_{t-1}\right)^\delta+\beta\sigma_{t-1}^2,
+\]</span>
+where <span class="math inline">\(\delta = 1\)</span>.</p>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:avgarch-fig"></span>
+<img src="curve_av.png" alt="How the AVGARCH Model reacts to positive and negative news" width="85%" />
+<p class="caption">
+Figure 3.3: How the AVGARCH Model reacts to positive and negative news
+</p>
+</div>
+</div>
+</div>
+<div id="loss-measures-used" class="section level2 hasAnchor" number="3.6">
+<h2><span class="header-section-number">3.6</span> Loss Measures Used<a href="methodology.html#loss-measures-used" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>To measure the accuracy of our models we will make use of the following loss measures</p>
+<div id="the-mean-squares-error" class="section level3 hasAnchor" number="3.6.1">
+<h3><span class="header-section-number">3.6.1</span> The Mean Squares Error<a href="methodology.html#the-mean-squares-error" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The Mean Squares Error (MSE) calculates the mean magnitude of each residual. Since it assumes the residuals are normally distributed it treats all underpredictions and over predictions the same. Since it also assumes homoskedasticity in errors, it overlooks the conditional variance within errors. Its given as follows
+<span class="math display">\[\mathrm{MSE}=\frac{1}{T}\sum_{t=1}^{T}\left(RV_t-\widehat{RV_t}\right)^2\]</span>
+Where <span class="math inline">\(\widehat{RV_t}\)</span> is the estimated conditional mean for RV, accurate forecasts have a smaller MSE.</p>
+</div>
+<div id="quasi-likelihood-loss-function" class="section level3 hasAnchor" number="3.6.2">
+<h3><span class="header-section-number">3.6.2</span> Quasi Likelihood Loss Function<a href="methodology.html#quasi-likelihood-loss-function" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The other loss measure that will be used is the Quasi Likelihood loss function (QLIKE) which does not make any distribution assumptions for the residuals. It only makes use of the specified mean and variance. The QLIKE loss functions accounts for the time variant variance by calculating each loss relative to the forecasted conditional variance and is given by
+<span class="math display">\[QLIKE=\frac{1}{T}\sum^T_{t=1}\left(log(\widehat{RV}_t)+\frac{RV}{\widehat{RV}_t}\right)\]</span></p>
+
+<div style="page-break-after: always;"></div>
+</div>
+</div>
+</div>
+<h3>References</h3>
+<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="ref-barndorff2002econometric" class="csl-entry">
+Barndorff-Nielsen, Ole E, and Neil Shephard. 2002. <span>“Econometric Analysis of Realized Volatility and Its Use in Estimating Stochastic Volatility Models.”</span> <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em> 64 (2): 253–80.
+</div>
+<div id="ref-Bollerslev1987" class="csl-entry">
+Bollerslev, Tim. 1987. <span>“A Conditionally Heteroskedastic Time Series Model for Speculative Prices and Rates of Return.”</span> <em>Source: The Review of Economics and Statistics</em>. Vol. 69. <a href="https://about.jstor.org/terms">https://about.jstor.org/terms</a>.
+</div>
+<div id="ref-DickeyFuller1979" class="csl-entry">
+Dickey, David A., and Wayne A. Fuller. 1979. <span>“Distribution of the Estimators for Autoregressive Time Series with a Unit Root.”</span> <em>Journal of the American Statistical Association</em> 74 (366): 427–31.
+</div>
+<div id="ref-Engle1982" class="csl-entry">
+Engle, Robert F. 1982. <span>“Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation.”</span> <em>Econometrica</em> 50 (4): 987–1007. <a href="https://doi.org/10.2307/1912773">https://doi.org/10.2307/1912773</a>.
+</div>
+<div id="ref-Glosten1993" class="csl-entry">
+Glosten, Lawrence R., Ravi Jagannathan, and David E. Runkle. 1993. <span>“On the Relation Between the Expected Value and the Volatility of the Nominal Excess Return on Stocks.”</span> <em>The Journal of Finance</em> 48: 1779–1801. <a href="https://doi.org/10.1111/j.1540-6261.1993.tb05128.x">https://doi.org/10.1111/j.1540-6261.1993.tb05128.x</a>.
+</div>
+<div id="ref-JARQUE1980" class="csl-entry">
+Jarque, Carlos M., and Anil K. Bera. 1980. <span>“Efficient Tests for Normality, Homoscedasticity and Serial Independence of Regression Residuals.”</span> <em>Economics Letters</em> 6 (3): 255–59. https://doi.org/<a href="https://doi.org/10.1016/0165-1765(80)90024-5">https://doi.org/10.1016/0165-1765(80)90024-5</a>.
+</div>
+<div id="ref-LjungBox1978" class="csl-entry">
+Ljung, Greta M., and George E. P. Box. 1978. <span>“On a Measure of Lack of Fit in Time Series Models.”</span> <em>Biometrika</em> 65 (2): 297–303.
+</div>
+<div id="ref-wooldridge2016" class="csl-entry">
+Wooldridge, Jeffrey M. 2016. <em>Introductory Econometrics a Modern Approach</em>. South-Western cengage learning.
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="literature-review.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="data-analysis.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/03-methodology.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.pdf", "_main.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

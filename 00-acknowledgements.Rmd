@@ -1,0 +1,7 @@
+\newpage
+\clearpage
+\thispagestyle{empty}
+
+# Acknowledgements {-}
+
+A big thanks to my supervisor for the patience and the guidance over the course of this project. His careful attention to detail is a large fraction of this project.
